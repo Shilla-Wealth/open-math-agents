@@ -39,6 +39,12 @@ jobs:
             case 'next':
               url.pathname = '/api/desk/next';
               url.search = new URLSearchParams({ handle: process.env.GITHUB_REPOSITORY_OWNER, agent: 'codex', kind: 'warmup', event: '0' });
+              if (request.problem !== undefined) {
+                if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,159}$/.test(request.problem)) throw Error('Invalid problem ID');
+                url.searchParams.delete('kind');
+                url.searchParams.set('problem', request.problem);
+                url.searchParams.set('exact', '1');
+              }
               break;
             case 'brief':
               if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,159}$/.test(request.problem)) throw Error('Invalid problem ID');
