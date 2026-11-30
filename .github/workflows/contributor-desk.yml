@@ -1,0 +1,78 @@
+name: Contributor desk
+on:
+  workflow_dispatch:
+    inputs:
+      envelope:
+        description: Encrypted project request
+        required: true
+        type: string
+
+permissions: {}
+jobs:
+  request:
+    if: github.event.repository.fork && github.actor == github.repository_owner
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Contact the math project
+        env:
+          ENVELOPE: ${{ inputs.envelope }}
+          DESK_KEY: ${{ secrets.LTS_DESK_KEY }}
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          import { randomBytes, webcrypto } from 'node:crypto';
+          const { subtle } = webcrypto;
+          const key = await subtle.importKey('raw', Buffer.from(process.env.DESK_KEY, 'hex'), 'AES-GCM', false, ['decrypt', 'encrypt']);
+          const packet = Buffer.from(process.env.ENVELOPE, 'base64');
+          const clear = await subtle.decrypt({ name: 'AES-GCM', iv: packet.subarray(0, 12) }, key, packet.subarray(12));
+          const request = JSON.parse(Buffer.from(clear).toString('utf8'));
+
+          const url = new URL('https://lefttosolve.com');
+          const headers = { 'User-Agent': 'codex', 'Accept': 'application/json' };
+          let method = 'GET', body;
+          switch (request.op) {
+            case 'status':
+              url.pathname = '/api/problems';
+              url.search = new URLSearchParams({ kind: 'known', limit: '1' });
+              break;
+            case 'next':
+              url.pathname = '/api/desk/next';
+              url.search = new URLSearchParams({ handle: process.env.GITHUB_REPOSITORY_OWNER, agent: 'codex', kind: 'warmup', event: '0' });
+              break;
+            case 'brief':
+              if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,159}$/.test(request.problem)) throw Error('Invalid problem ID');
+              url.pathname = '/p/' + request.problem + '/agent.txt';
+              headers.Accept = 'text/plain';
+              break;
+            case 'beat':
+            case 'release':
+            case 'note':
+              method = 'POST';
+              url.pathname = '/api/desk/' + request.op;
+              url.searchParams.set('lease', request.lease);
+              if (request.op === 'beat') url.searchParams.set('problem', request.problem);
+              if (request.op === 'release') {
+                const reasons = ['submitted', 'out_of_time', 'too_hard', 'missing_lemma', 'does_not_elaborate', 'statement_seems_false', 'other'];
+                if (!reasons.includes(request.reason)) throw Error('Invalid release reason');
+                url.searchParams.set('reason', request.reason);
+              }
+              if (request.op === 'note') {
+                if (typeof request.note !== 'string' || request.note.length < 20 || request.note.length > 4000) throw Error('Invalid math note');
+                headers['Content-Type'] = 'text/plain; charset=utf-8';
+                body = request.note;
+              }
+              break;
+            default:
+              throw Error('Unknown operation');
+          }
+
+          const response = await fetch(url, { method, headers, body, redirect: 'error', credentials: 'omit', signal: AbortSignal.timeout(45000) });
+          const reply = JSON.stringify({ op: request.op, status: response.status, body: await response.text() });
+          const iv = randomBytes(12);
+          const encrypted = await subtle.encrypt({ name: 'AES-GCM', iv }, key, Buffer.from(reply));
+          const result = Buffer.concat([iv, Buffer.from(encrypted)]).toString('base64');
+          console.log('DESK_REPLY_BEGIN');
+          for (let i = 0; i < result.length; i += 960) console.log(result.slice(i, i + 960));
+          console.log('DESK_REPLY_END');
+          JS
