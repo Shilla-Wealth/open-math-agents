@@ -1,0 +1,575 @@
+{
+  "cases": [
+    {
+      "a": 2,
+      "q": 3,
+      "b": -1,
+      "epsilon": 1,
+      "p": 7,
+      "dyadic_exponent": 1,
+      "q_exponent_in_a": 0,
+      "A": 6,
+      "B": -2,
+      "n": 40,
+      "kind": "strict_isolation",
+      "strict_threshold": 7,
+      "support_threshold": 5,
+      "C_a_b": -1,
+      "canonical_valuation": 1,
+      "aliases": [
+        {
+          "a": 6,
+          "offset": -2,
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "a": 2,
+      "q": 3,
+      "b": 1,
+      "epsilon": 1,
+      "p": 11,
+      "dyadic_exponent": 1,
+      "q_exponent_in_a": 0,
+      "A": 6,
+      "B": 4,
+      "n": 70,
+      "kind": "strict_isolation",
+      "strict_threshold": 11,
+      "support_threshold": 8,
+      "C_a_b": -1,
+      "canonical_valuation": 1,
+      "aliases": [
+        {
+          "a": 6,
+          "offset": 4,
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "q": 3,
+      "b": 3,
+      "epsilon": 1,
+      "p": 23,
+      "dyadic_exponent": 2,
+      "q_exponent_in_a": 0,
+      "A": 12,
+      "B": 10,
+      "n": 286,
+      "kind": "strict_isolation",
+      "strict_threshold": 23,
+      "support_threshold": 17,
+      "C_a_b": 1,
+      "canonical_valuation": -1,
+      "aliases": [
+        {
+          "a": 12,
+          "offset": 10,
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "q": 3,
+      "b": -3,
+      "epsilon": 1,
+      "p": 19,
+      "dyadic_exponent": 2,
+      "q_exponent_in_a": 0,
+      "A": 12,
+      "B": -8,
+      "n": 220,
+      "kind": "strict_isolation",
+      "strict_threshold": 19,
+      "support_threshold": 14,
+      "C_a_b": 1,
+      "canonical_valuation": -1,
+      "aliases": [
+        {
+          "a": 12,
+          "offset": -8,
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "a": 8,
+      "q": 3,
+      "b": 1,
+      "epsilon": -1,
+      "p": 29,
+      "dyadic_exponent": 3,
+      "q_exponent_in_a": 0,
+      "A": 24,
+      "B": 2,
+      "n": 698,
+      "kind": "strict_isolation",
+      "strict_threshold": 27,
+      "support_threshold": 15,
+      "C_a_b": -2,
+      "canonical_valuation": 2,
+      "aliases": [
+        {
+          "a": 24,
+          "offset": 2,
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "a": 8,
+      "q": 3,
+      "b": 7,
+      "epsilon": 1,
+      "p": 47,
+      "dyadic_exponent": 3,
+      "q_exponent_in_a": 0,
+      "A": 24,
+      "B": 22,
+      "n": 1150,
+      "kind": "strict_isolation",
+      "strict_threshold": 47,
+      "support_threshold": 35,
+      "C_a_b": -1,
+      "canonical_valuation": 1,
+      "aliases": [
+        {
+          "a": 24,
+          "offset": 22,
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "a": 16,
+      "q": 5,
+      "b": 1,
+      "epsilon": 1,
+      "p": 89,
+      "dyadic_exponent": 4,
+      "q_exponent_in_a": 0,
+      "A": 80,
+      "B": 6,
+      "n": 7126,
+      "kind": "strict_isolation",
+      "strict_threshold": 87,
+      "support_threshold": 47,
+      "C_a_b": -2,
+      "canonical_valuation": 2,
+      "aliases": [
+        {
+          "a": 80,
+          "offset": 6,
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "a": 16,
+      "q": 5,
+      "b": 15,
+      "epsilon": -1,
+      "p": 157,
+      "dyadic_exponent": 4,
+      "q_exponent_in_a": 0,
+      "A": 80,
+      "B": 74,
+      "n": 12634,
+      "kind": "strict_isolation",
+      "strict_threshold": 155,
+      "support_threshold": 115,
+      "C_a_b": 1,
+      "canonical_valuation": -1,
+      "aliases": [
+        {
+          "a": 80,
+          "offset": 74,
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "q": 3,
+      "b": 3,
+      "epsilon": 1,
+      "p": 17,
+      "dyadic_exponent": 2,
+      "q_exponent_in_a": 0,
+      "A": 12,
+      "B": 10,
+      "n": 214,
+      "kind": "support_isolation",
+      "strict_threshold": 23,
+      "support_threshold": 17,
+      "C_a_b": 1,
+      "canonical_valuation": -1,
+      "aliases": [
+        {
+          "a": 12,
+          "offset": 10,
+          "coefficient": -1
+        },
+        {
+          "a": 13,
+          "offset": -7,
+          "coefficient": 0
+        }
+      ]
+    },
+    {
+      "a": 32,
+      "q": 7,
+      "b": 31,
+      "epsilon": 1,
+      "p": 331,
+      "dyadic_exponent": 5,
+      "q_exponent_in_a": 0,
+      "A": 224,
+      "B": 218,
+      "n": 74362,
+      "kind": "support_isolation",
+      "strict_threshold": 443,
+      "support_threshold": 331,
+      "C_a_b": -1,
+      "canonical_valuation": 1,
+      "aliases": [
+        {
+          "a": 224,
+          "offset": 218,
+          "coefficient": 1
+        },
+        {
+          "a": 225,
+          "offset": -113,
+          "coefficient": 0
+        }
+      ]
+    },
+    {
+      "a": 32,
+      "q": 7,
+      "b": 27,
+      "epsilon": 1,
+      "p": 227,
+      "dyadic_exponent": 5,
+      "q_exponent_in_a": 0,
+      "A": 224,
+      "B": 190,
+      "n": 51038,
+      "kind": "sign_only",
+      "strict_threshold": 415,
+      "support_threshold": 303,
+      "C_a_b": 1,
+      "canonical_valuation": -2,
+      "aliases": [
+        {
+          "a": 224,
+          "offset": 190,
+          "coefficient": -1
+        },
+        {
+          "a": 225,
+          "offset": -37,
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "a": 32,
+      "q": 7,
+      "b": 25,
+      "epsilon": -1,
+      "p": 227,
+      "dyadic_exponent": 5,
+      "q_exponent_in_a": 0,
+      "A": 224,
+      "B": 174,
+      "n": 51022,
+      "kind": "overweakening_counterexample",
+      "strict_threshold": 399,
+      "support_threshold": 287,
+      "C_a_b": -1,
+      "canonical_valuation": 0,
+      "aliases": [
+        {
+          "a": 224,
+          "offset": 174,
+          "coefficient": 1
+        },
+        {
+          "a": 225,
+          "offset": -53,
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "a": 6,
+      "q": 3,
+      "b": 1,
+      "epsilon": 1,
+      "p": 23,
+      "dyadic_exponent": 1,
+      "q_exponent_in_a": 1,
+      "A": 18,
+      "B": 4,
+      "n": 418,
+      "kind": "strict_isolation",
+      "strict_threshold": 23,
+      "support_threshold": 14,
+      "C_a_b": -2,
+      "canonical_valuation": 2,
+      "aliases": [
+        {
+          "a": 18,
+          "offset": 4,
+          "coefficient": 2
+        }
+      ]
+    },
+    {
+      "a": 6,
+      "q": 3,
+      "b": 5,
+      "epsilon": 1,
+      "p": 37,
+      "dyadic_exponent": 1,
+      "q_exponent_in_a": 1,
+      "A": 18,
+      "B": 16,
+      "n": 682,
+      "kind": "strict_isolation",
+      "strict_threshold": 35,
+      "support_threshold": 26,
+      "C_a_b": 0,
+      "canonical_valuation": 0,
+      "aliases": [
+        {
+          "a": 18,
+          "offset": 16,
+          "coefficient": 0
+        }
+      ]
+    },
+    {
+      "a": 12,
+      "q": 3,
+      "b": 1,
+      "epsilon": -1,
+      "p": 41,
+      "dyadic_exponent": 2,
+      "q_exponent_in_a": 1,
+      "A": 36,
+      "B": 2,
+      "n": 1478,
+      "kind": "strict_isolation",
+      "strict_threshold": 39,
+      "support_threshold": 21,
+      "C_a_b": -3,
+      "canonical_valuation": 3,
+      "aliases": [
+        {
+          "a": 36,
+          "offset": 2,
+          "coefficient": 3
+        }
+      ]
+    }
+  ],
+  "case_count": 15,
+  "endpoint_cases": [
+    {
+      "A": 4,
+      "p": 5,
+      "v2_A": 2,
+      "odd_part": 1,
+      "Omega_odd_part": 0,
+      "H": 3,
+      "B": -3,
+      "n": 17,
+      "protected_second_offset": false,
+      "lambda_A": 1,
+      "canonical_valuation": 1,
+      "aliases": [
+        {
+          "a": 3,
+          "offset": 2,
+          "coefficient": 0
+        },
+        {
+          "a": 4,
+          "offset": -3,
+          "coefficient": 1
+        }
+      ],
+      "positive_even_v2_hypothesis": true
+    },
+    {
+      "A": 16,
+      "p": 17,
+      "v2_A": 4,
+      "odd_part": 1,
+      "Omega_odd_part": 0,
+      "H": 15,
+      "B": -15,
+      "n": 257,
+      "protected_second_offset": false,
+      "lambda_A": 1,
+      "canonical_valuation": 2,
+      "aliases": [
+        {
+          "a": 15,
+          "offset": 2,
+          "coefficient": 1
+        },
+        {
+          "a": 16,
+          "offset": -15,
+          "coefficient": 1
+        }
+      ],
+      "positive_even_v2_hypothesis": true
+    },
+    {
+      "A": 28,
+      "p": 29,
+      "v2_A": 2,
+      "odd_part": 7,
+      "Omega_odd_part": 1,
+      "H": 22,
+      "B": -22,
+      "n": 790,
+      "protected_second_offset": false,
+      "lambda_A": -1,
+      "canonical_valuation": -2,
+      "aliases": [
+        {
+          "a": 27,
+          "offset": 7,
+          "coefficient": -1
+        },
+        {
+          "a": 28,
+          "offset": -22,
+          "coefficient": -1
+        }
+      ],
+      "positive_even_v2_hypothesis": true
+    },
+    {
+      "A": 28,
+      "p": 29,
+      "v2_A": 2,
+      "odd_part": 7,
+      "Omega_odd_part": 1,
+      "H": 22,
+      "B": -20,
+      "n": 792,
+      "protected_second_offset": true,
+      "lambda_A": -1,
+      "canonical_valuation": -1,
+      "aliases": [
+        {
+          "a": 27,
+          "offset": 9,
+          "coefficient": 0
+        },
+        {
+          "a": 28,
+          "offset": -20,
+          "coefficient": -1
+        }
+      ],
+      "positive_even_v2_hypothesis": true
+    },
+    {
+      "A": 144,
+      "p": 149,
+      "v2_A": 4,
+      "odd_part": 9,
+      "Omega_odd_part": 2,
+      "H": 139,
+      "B": -139,
+      "n": 21317,
+      "protected_second_offset": false,
+      "lambda_A": 1,
+      "canonical_valuation": 2,
+      "aliases": [
+        {
+          "a": 143,
+          "offset": 10,
+          "coefficient": 1
+        },
+        {
+          "a": 144,
+          "offset": -139,
+          "coefficient": 1
+        }
+      ],
+      "positive_even_v2_hypothesis": true
+    },
+    {
+      "A": 144,
+      "p": 149,
+      "v2_A": 4,
+      "odd_part": 9,
+      "Omega_odd_part": 2,
+      "H": 139,
+      "B": -137,
+      "n": 21319,
+      "protected_second_offset": true,
+      "lambda_A": 1,
+      "canonical_valuation": 3,
+      "aliases": [
+        {
+          "a": 143,
+          "offset": 12,
+          "coefficient": 2
+        },
+        {
+          "a": 144,
+          "offset": -137,
+          "coefficient": 1
+        }
+      ],
+      "positive_even_v2_hypothesis": true
+    },
+    {
+      "A": 224,
+      "p": 227,
+      "v2_A": 5,
+      "odd_part": 7,
+      "Omega_odd_part": 1,
+      "H": 218,
+      "B": 218,
+      "n": 51066,
+      "protected_second_offset": false,
+      "lambda_A": 1,
+      "canonical_valuation": -2,
+      "aliases": [
+        {
+          "a": 224,
+          "offset": 218,
+          "coefficient": 1
+        },
+        {
+          "a": 225,
+          "offset": -9,
+          "coefficient": -3
+        }
+      ],
+      "positive_even_v2_hypothesis": false
+    }
+  ],
+  "endpoint_case_count": 7,
+  "canonical_method": "Forward integer scalar recurrence; no imported kernel or author-checker code.",
+  "coefficient_method": "Complete finite Laurent polynomial recurrence.",
+  "exactly_verified": true,
+  "range_extension": false,
+  "warning": "Finite checks support the accompanying all-parameter proof; this is not a proof of unrestricted A277439."
+}

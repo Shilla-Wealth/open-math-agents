@@ -1,0 +1,809 @@
+{
+  "squarefree_H2": {
+    "n": 298350,
+    "m": 298351,
+    "factorization_m": {
+      "61": 1,
+      "67": 1,
+      "73": 1
+    },
+    "opposite_neighbor": 298349,
+    "opposite_neighbor_prime": true,
+    "trial_division_through": 546,
+    "H2_composite_neighbor_bound": true,
+    "proper_divisors": [
+      61,
+      67,
+      73,
+      4087,
+      4453,
+      4891
+    ],
+    "own_prime_valuations": {
+      "73": -1,
+      "67": 1,
+      "61": 0
+    },
+    "p73_divisor_contributions": [
+      0,
+      0,
+      1,
+      -4,
+      1,
+      1
+    ],
+    "cofactor": 4087,
+    "unique_alias": 56,
+    "offset": -1,
+    "C56_minus1": -4,
+    "D_numerator": "102994010156738306738642012306781258394440297751169543244089204831476353787629545720090405107",
+    "D_denominator": "47222565245615306611452931150422026553465681852593176634262668581792613230890855795314906541793996366726804233996288501187894570799242483754336535684917571951784650208624772126861419084799025594476232415742567952048271104455219532005376000000000000000000000",
+    "D_numerator_bits": 306,
+    "D_denominator_bits": 853,
+    "D_prime_valuations": {
+      "2": -374,
+      "3": -63,
+      "5": -21,
+      "7": 20,
+      "11": -9,
+      "13": 15,
+      "17": -18,
+      "19": -5,
+      "23": -2,
+      "29": 7,
+      "31": -1,
+      "37": -3,
+      "43": -1,
+      "47": 5,
+      "53": -6,
+      "67": 1,
+      "71": 1,
+      "73": -1,
+      "79": 1,
+      "89": 3,
+      "97": -1,
+      "101": -1,
+      "103": 1,
+      "109": 1,
+      "113": 1,
+      "127": 1,
+      "131": -2,
+      "139": -1,
+      "149": -1,
+      "151": 1,
+      "163": -4,
+      "181": 2,
+      "223": -2,
+      "227": -3,
+      "233": 1,
+      "271": -1,
+      "409": 1,
+      "557": 2,
+      "1021": 1,
+      "1223": -1
+    },
+    "c_n_p73_valuation": 1,
+    "c_n_p67_valuation": -1,
+    "canonical_scalar_and_vector_agree": true,
+    "scope": "A negative largest-own-prime valuation at an actual H2 neighbor product; not a conjecture counterexample."
+  },
+  "principal_replacement": {
+    "n": 148,
+    "actual_child_set": [
+      3,
+      7,
+      21,
+      49
+    ],
+    "retained_set": [
+      3,
+      7,
+      21
+    ],
+    "S148": "120393/360448000",
+    "c49": "91/307200",
+    "even_candidate_roots": [
+      62,
+      64,
+      104,
+      106
+    ],
+    "odd_candidate_roots": [
+      41,
+      43,
+      83,
+      85
+    ],
+    "ratios": [
+      {
+        "k": 62,
+        "parity": "even",
+        "child_multiset": [
+          3,
+          7,
+          9,
+          21
+        ],
+        "added_multiset": [
+          9
+        ],
+        "added_p7_valuation": 0,
+        "ratio": "207360/91",
+        "ratio_prime_valuations": {
+          "2": 9,
+          "3": 4,
+          "5": 1,
+          "7": -1,
+          "13": -1
+        },
+        "ratio_integral": false
+      },
+      {
+        "k": 64,
+        "parity": "even",
+        "child_multiset": [
+          3,
+          5,
+          7,
+          9,
+          13,
+          21
+        ],
+        "added_multiset": [
+          5,
+          9,
+          13
+        ],
+        "added_p7_valuation": -1,
+        "ratio": "28800/49",
+        "ratio_prime_valuations": {
+          "2": 7,
+          "3": 2,
+          "5": 2,
+          "7": -2
+        },
+        "ratio_integral": false
+      },
+      {
+        "k": 104,
+        "parity": "even",
+        "child_multiset": [
+          3,
+          5,
+          7,
+          15,
+          21,
+          35
+        ],
+        "added_multiset": [
+          5,
+          15,
+          35
+        ],
+        "added_p7_valuation": 0,
+        "ratio": "400000/4641",
+        "ratio_prime_valuations": {
+          "2": 7,
+          "3": -1,
+          "5": 5,
+          "7": -1,
+          "13": -1,
+          "17": -1
+        },
+        "ratio_integral": false
+      },
+      {
+        "k": 106,
+        "parity": "even",
+        "child_multiset": [
+          3,
+          5,
+          7,
+          15,
+          21,
+          35
+        ],
+        "added_multiset": [
+          5,
+          15,
+          35
+        ],
+        "added_p7_valuation": 0,
+        "ratio": "400000/4641",
+        "ratio_prime_valuations": {
+          "2": 7,
+          "3": -1,
+          "5": 5,
+          "7": -1,
+          "13": -1,
+          "17": -1
+        },
+        "ratio_integral": false
+      },
+      {
+        "k": 41,
+        "parity": "odd",
+        "child_multiset": [
+          2,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          14,
+          20,
+          21
+        ],
+        "added_multiset": [
+          2,
+          2,
+          4,
+          5,
+          6,
+          8,
+          10,
+          14,
+          20
+        ],
+        "added_p7_valuation": 0,
+        "ratio": "1342177280000/273",
+        "ratio_prime_valuations": {
+          "2": 31,
+          "3": -1,
+          "5": 4,
+          "7": -1,
+          "13": -1
+        },
+        "ratio_integral": false
+      },
+      {
+        "k": 43,
+        "parity": "odd",
+        "child_multiset": [
+          2,
+          2,
+          3,
+          4,
+          6,
+          7,
+          11,
+          14,
+          21,
+          22
+        ],
+        "added_multiset": [
+          2,
+          2,
+          4,
+          6,
+          11,
+          14,
+          22
+        ],
+        "added_p7_valuation": 0,
+        "ratio": "1522532352/91",
+        "ratio_prime_valuations": {
+          "2": 22,
+          "3": 1,
+          "7": -1,
+          "11": 2,
+          "13": -1
+        },
+        "ratio_integral": false
+      },
+      {
+        "k": 83,
+        "parity": "odd",
+        "child_multiset": [
+          2,
+          2,
+          3,
+          4,
+          6,
+          7,
+          12,
+          14,
+          21,
+          28,
+          41,
+          42
+        ],
+        "added_multiset": [
+          2,
+          2,
+          4,
+          6,
+          12,
+          14,
+          28,
+          41,
+          42
+        ],
+        "added_p7_valuation": 1,
+        "ratio": "147783680/117",
+        "ratio_prime_valuations": {
+          "2": 16,
+          "3": -2,
+          "5": 1,
+          "11": 1,
+          "13": -1,
+          "41": 1
+        },
+        "ratio_integral": false
+      },
+      {
+        "k": 85,
+        "parity": "odd",
+        "child_multiset": [
+          2,
+          2,
+          3,
+          4,
+          6,
+          7,
+          12,
+          14,
+          21,
+          28,
+          42,
+          43
+        ],
+        "added_multiset": [
+          2,
+          2,
+          4,
+          6,
+          12,
+          14,
+          28,
+          42,
+          43
+        ],
+        "added_p7_valuation": 1,
+        "ratio": "4508876800000/11583",
+        "ratio_prime_valuations": {
+          "2": 25,
+          "3": -4,
+          "5": 5,
+          "11": -1,
+          "13": -1,
+          "43": 1
+        },
+        "ratio_integral": false
+      }
+    ],
+    "even_claim_verified": true,
+    "all_parities_multiset_extension_verified": true,
+    "scope": "No unconditionally integral replacement ratio while retaining these children and reducing the maximum; S148 is not1, so this does not refute a descent conditional on a unit original product."
+  },
+  "unconditional_replacement": {
+    "S148_prime_valuations": {
+      "13": 1,
+      "7": 3
+    },
+    "v13_c_nonzero_below_49": {
+      "13": 1,
+      "25": -1,
+      "26": 1,
+      "27": -1,
+      "38": -1,
+      "39": 1,
+      "40": -1
+    },
+    "allowed_odd_neighbor_cofactors": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47
+    ],
+    "allowed_even_neighbor_cofactors": [
+      2,
+      4,
+      6
+    ],
+    "even_candidates": [
+      38,
+      40,
+      64,
+      66,
+      90,
+      92,
+      116,
+      118,
+      142,
+      144,
+      168,
+      222,
+      300,
+      378,
+      402,
+      480,
+      558,
+      612
+    ],
+    "odd_candidates": [
+      25,
+      27,
+      51,
+      53,
+      77,
+      79
+    ],
+    "all_24_candidates": [
+      {
+        "k": 38,
+        "parity": "even",
+        "child_multiset": [
+          3,
+          13
+        ],
+        "v13_S": 1,
+        "v7_S": -1,
+        "v7_ratio_to_S148": -4
+      },
+      {
+        "k": 40,
+        "parity": "even",
+        "child_multiset": [
+          3,
+          13
+        ],
+        "v13_S": 1,
+        "v7_S": -1,
+        "v7_ratio_to_S148": -4
+      },
+      {
+        "k": 64,
+        "parity": "even",
+        "child_multiset": [
+          3,
+          5,
+          7,
+          9,
+          13,
+          21
+        ],
+        "v13_S": 1,
+        "v7_S": 1,
+        "v7_ratio_to_S148": -2
+      },
+      {
+        "k": 66,
+        "parity": "even",
+        "child_multiset": [
+          5,
+          13
+        ],
+        "v13_S": 1,
+        "v7_S": -1,
+        "v7_ratio_to_S148": -4
+      },
+      {
+        "k": 90,
+        "parity": "even",
+        "child_multiset": [
+          7,
+          13
+        ],
+        "v13_S": 1,
+        "v7_S": 0,
+        "v7_ratio_to_S148": -3
+      },
+      {
+        "k": 92,
+        "parity": "even",
+        "child_multiset": [
+          3,
+          7,
+          13,
+          31
+        ],
+        "v13_S": 1,
+        "v7_S": 1,
+        "v7_ratio_to_S148": -2
+      },
+      {
+        "k": 116,
+        "parity": "even",
+        "child_multiset": [
+          3,
+          5,
+          9,
+          13,
+          23,
+          39
+        ],
+        "v13_S": 2,
+        "v7_S": 0,
+        "v7_ratio_to_S148": -3
+      },
+      {
+        "k": 118,
+        "parity": "even",
+        "child_multiset": [
+          3,
+          7,
+          9,
+          13,
+          17,
+          39
+        ],
+        "v13_S": 2,
+        "v7_S": 1,
+        "v7_ratio_to_S148": -2
+      },
+      {
+        "k": 142,
+        "parity": "even",
+        "child_multiset": [
+          3,
+          11,
+          13,
+          47
+        ],
+        "v13_S": 1,
+        "v7_S": -1,
+        "v7_ratio_to_S148": -4
+      },
+      {
+        "k": 144,
+        "parity": "even",
+        "child_multiset": [
+          5,
+          11,
+          13,
+          29
+        ],
+        "v13_S": 1,
+        "v7_S": -2,
+        "v7_ratio_to_S148": -5
+      },
+      {
+        "k": 168,
+        "parity": "even",
+        "child_multiset": [
+          13
+        ],
+        "v13_S": 1,
+        "v7_S": -1,
+        "v7_ratio_to_S148": -4
+      },
+      {
+        "k": 222,
+        "parity": "even",
+        "child_multiset": [
+          13,
+          17
+        ],
+        "v13_S": 1,
+        "v7_S": -1,
+        "v7_ratio_to_S148": -4
+      },
+      {
+        "k": 300,
+        "parity": "even",
+        "child_multiset": [
+          7,
+          13,
+          23,
+          43
+        ],
+        "v13_S": 1,
+        "v7_S": -2,
+        "v7_ratio_to_S148": -5
+      },
+      {
+        "k": 378,
+        "parity": "even",
+        "child_multiset": [
+          13,
+          29
+        ],
+        "v13_S": 1,
+        "v7_S": -2,
+        "v7_ratio_to_S148": -5
+      },
+      {
+        "k": 402,
+        "parity": "even",
+        "child_multiset": [
+          13,
+          31
+        ],
+        "v13_S": 1,
+        "v7_S": 0,
+        "v7_ratio_to_S148": -3
+      },
+      {
+        "k": 480,
+        "parity": "even",
+        "child_multiset": [
+          13,
+          37
+        ],
+        "v13_S": 1,
+        "v7_S": -1,
+        "v7_ratio_to_S148": -4
+      },
+      {
+        "k": 558,
+        "parity": "even",
+        "child_multiset": [
+          13,
+          43
+        ],
+        "v13_S": 1,
+        "v7_S": -3,
+        "v7_ratio_to_S148": -6
+      },
+      {
+        "k": 612,
+        "parity": "even",
+        "child_multiset": [
+          13,
+          47
+        ],
+        "v13_S": 1,
+        "v7_S": -1,
+        "v7_ratio_to_S148": -4
+      },
+      {
+        "k": 25,
+        "parity": "odd",
+        "child_multiset": [
+          2,
+          2,
+          3,
+          4,
+          6,
+          8,
+          12,
+          13
+        ],
+        "v13_S": 1,
+        "v7_S": -1,
+        "v7_ratio_to_S148": -4
+      },
+      {
+        "k": 27,
+        "parity": "odd",
+        "child_multiset": [
+          2,
+          2,
+          4,
+          7,
+          13,
+          14
+        ],
+        "v13_S": 1,
+        "v7_S": 1,
+        "v7_ratio_to_S148": -2
+      },
+      {
+        "k": 51,
+        "parity": "odd",
+        "child_multiset": [
+          2,
+          2,
+          4,
+          5,
+          10,
+          13,
+          25,
+          26
+        ],
+        "v13_S": 1,
+        "v7_S": 0,
+        "v7_ratio_to_S148": -3
+      },
+      {
+        "k": 53,
+        "parity": "odd",
+        "child_multiset": [
+          2,
+          2,
+          3,
+          4,
+          6,
+          9,
+          13,
+          18,
+          26,
+          27
+        ],
+        "v13_S": 1,
+        "v7_S": -2,
+        "v7_ratio_to_S148": -5
+      },
+      {
+        "k": 77,
+        "parity": "odd",
+        "child_multiset": [
+          2,
+          2,
+          3,
+          4,
+          6,
+          13,
+          19,
+          26,
+          38,
+          39
+        ],
+        "v13_S": 2,
+        "v7_S": 1,
+        "v7_ratio_to_S148": -2
+      },
+      {
+        "k": 79,
+        "parity": "odd",
+        "child_multiset": [
+          2,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          13,
+          16,
+          20,
+          26,
+          39,
+          40
+        ],
+        "v13_S": 2,
+        "v7_S": 0,
+        "v7_ratio_to_S148": -3
+      }
+    ],
+    "maximum_candidate_v7": 1,
+    "empty_child_multisets_excluded_by_v13": true,
+    "exactly_verified": true,
+    "claim": "For every k>2 whose actual denominator children are all<49, S(k)/S(148) is nonintegral, with no retention requirement and with both parities allowed.",
+    "scope": "An unconditional replacement bridge fails; this is not a counterexample to a statement assuming S(148)=1, since that assumption is false."
+  },
+  "elementary_replacement": {
+    "n": 28,
+    "actual_children": [
+      3,
+      9
+    ],
+    "S28": "81/80",
+    "v3_S28": 4,
+    "v3_c_below_9": {
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": -1,
+      "6": 1,
+      "7": -1,
+      "8": -1
+    },
+    "positive_indices": [
+      3,
+      6
+    ],
+    "maximum_replacement_v3": 2,
+    "claim": "For every k>2 with all actual children<9, S(k)/S(28) is nonintegral:3 and6 each occur at most once, since gcd(k-1,k+1) divides2.",
+    "exactly_verified": true,
+    "scope": "Unconditional replacement bridge only; S28=81/80 is not1."
+  },
+  "original_conjecture_solved": false,
+  "verification_method": "Independent forward canonical scalar/vector propagation and exhaustive trial primality checks."
+}

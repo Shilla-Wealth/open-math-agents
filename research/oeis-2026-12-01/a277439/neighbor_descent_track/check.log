@@ -1,0 +1,574 @@
+{
+  "status": "Exact auxiliary theorems and bridge counterexamples; A277439 unsolved",
+  "finite_implementation_audit": {
+    "even_root_ceiling": 2000,
+    "gap_cases": 938,
+    "prime_max_cases": 441,
+    "half_prime_cases": 225,
+    "negative_quarter_cases": 109,
+    "positive_quarter_cases": 102,
+    "small_quarter_cases": 3,
+    "original_verification_bound_extended": false
+  },
+  "small_half_prime_exceptions": {
+    "26": "27/32",
+    "28": "81/80"
+  },
+  "quarter_band_small_exceptions": {
+    "49": {
+      "owning_primes": [
+        3,
+        5,
+        7
+      ],
+      "all_candidate_roots": [
+        146,
+        148,
+        244,
+        246,
+        342,
+        344
+      ],
+      "rejected_larger_child_roots": {
+        "244": 81,
+        "344": 115
+      },
+      "retained_coordinate_certificates": [
+        {
+          "root": 146,
+          "prime": 13,
+          "valuation": 1,
+          "S": "18473/3604480000"
+        },
+        {
+          "root": 148,
+          "prime": 13,
+          "valuation": 1,
+          "S": "120393/360448000"
+        },
+        {
+          "root": 246,
+          "prime": 13,
+          "valuation": 2,
+          "S": "157339/3947231969280"
+        },
+        {
+          "root": 342,
+          "prime": 13,
+          "valuation": 1,
+          "S": "1520519/203843174400000"
+        }
+      ]
+    },
+    "55": {
+      "owning_primes": [
+        3,
+        5
+      ],
+      "all_candidate_roots": [
+        164,
+        166,
+        274,
+        276
+      ],
+      "rejected_larger_child_roots": {
+        "274": 91
+      },
+      "retained_coordinate_certificates": [
+        {
+          "root": 164,
+          "prime": 13,
+          "valuation": 1,
+          "S": "3893175/1565247143936"
+        },
+        {
+          "root": 166,
+          "prime": 13,
+          "valuation": 1,
+          "S": "3893175/1565247143936"
+        },
+        {
+          "root": 276,
+          "prime": 11,
+          "valuation": 2,
+          "S": "15125/577895399424"
+        }
+      ]
+    }
+  },
+  "first_structurally_admissible_composite_maximum": 99,
+  "elementary_replacement_counterexample": {
+    "root": 28,
+    "children": [
+      3,
+      9
+    ],
+    "H2": true,
+    "S": "81/80",
+    "S_v3": 4,
+    "smaller_term_v3": {
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": -1,
+      "6": 1,
+      "7": -1,
+      "8": -1
+    },
+    "smaller_actual_product_v3_upper_bound": 2,
+    "reason_for_unit_capacities": "Neither 3 nor 6 can divide both neighbors because their gcd divides 2"
+  },
+  "replacement_counterexample": {
+    "root": 148,
+    "children": [
+      3,
+      7,
+      21,
+      49
+    ],
+    "retained": [
+      3,
+      7,
+      21
+    ],
+    "H2": true,
+    "maximum_term": "91/307200",
+    "S": "120393/360448000",
+    "S_valuations": {
+      "3": 3,
+      "2": -18,
+      "7": 3,
+      "5": -3,
+      "11": -1,
+      "13": 1
+    },
+    "exhaustive_replacements": [
+      {
+        "root": 62,
+        "children": [
+          3,
+          7,
+          9,
+          21
+        ],
+        "added": [
+          9
+        ],
+        "S": "107163/140800",
+        "ratio": "207360/91",
+        "ratio_v7": -1
+      },
+      {
+        "root": 64,
+        "children": [
+          3,
+          5,
+          7,
+          9,
+          13,
+          21
+        ],
+        "added": [
+          5,
+          9,
+          13
+        ],
+        "S": "22113/112640",
+        "ratio": "28800/49",
+        "ratio_v7": -2
+      },
+      {
+        "root": 104,
+        "children": [
+          3,
+          5,
+          7,
+          15,
+          21,
+          35
+        ],
+        "added": [
+          5,
+          15,
+          35
+        ],
+        "S": "11025/382976",
+        "ratio": "400000/4641",
+        "ratio_v7": -1
+      },
+      {
+        "root": 106,
+        "children": [
+          3,
+          5,
+          7,
+          15,
+          21,
+          35
+        ],
+        "added": [
+          5,
+          15,
+          35
+        ],
+        "S": "11025/382976",
+        "ratio": "400000/4641",
+        "ratio_v7": -1
+      }
+    ],
+    "stronger_scope": "All roots k>2 whose actual denominator children are below 49, with either parity and no retention requirement",
+    "cofactor_classification": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47
+    ],
+    "complete_positive_v13_candidates": [
+      {
+        "root": 25,
+        "children_with_multiplicity": [
+          2,
+          2,
+          3,
+          4,
+          6,
+          8,
+          12,
+          13
+        ],
+        "S_v13": 1,
+        "S_v7": -1,
+        "ratio": "184549376000/21609"
+      },
+      {
+        "root": 27,
+        "children_with_multiplicity": [
+          2,
+          2,
+          4,
+          7,
+          13,
+          14
+        ],
+        "S_v13": 1,
+        "S_v7": 1,
+        "ratio": "576716800/11907"
+      },
+      {
+        "root": 38,
+        "children_with_multiplicity": [
+          3,
+          13
+        ],
+        "S_v13": 1,
+        "S_v7": -1,
+        "ratio": "90112000/64827"
+      },
+      {
+        "root": 40,
+        "children_with_multiplicity": [
+          3,
+          13
+        ],
+        "S_v13": 1,
+        "S_v7": -1,
+        "ratio": "90112000/64827"
+      },
+      {
+        "root": 51,
+        "children_with_multiplicity": [
+          2,
+          2,
+          4,
+          5,
+          10,
+          13,
+          25,
+          26
+        ],
+        "S_v13": 1,
+        "S_v7": 0,
+        "ratio": "450560000000/20253807"
+      },
+      {
+        "root": 53,
+        "children_with_multiplicity": [
+          2,
+          2,
+          3,
+          4,
+          6,
+          9,
+          13,
+          18,
+          26,
+          27
+        ],
+        "S_v13": 1,
+        "S_v7": -2,
+        "ratio": "1401421824000/16807"
+      },
+      {
+        "root": 64,
+        "children_with_multiplicity": [
+          3,
+          5,
+          7,
+          9,
+          13,
+          21
+        ],
+        "S_v13": 1,
+        "S_v7": 1,
+        "ratio": "28800/49"
+      },
+      {
+        "root": 66,
+        "children_with_multiplicity": [
+          5,
+          13
+        ],
+        "S_v13": 1,
+        "S_v7": -1,
+        "ratio": "450560000/583443"
+      },
+      {
+        "root": 77,
+        "children_with_multiplicity": [
+          2,
+          2,
+          3,
+          4,
+          6,
+          13,
+          19,
+          26,
+          38,
+          39
+        ],
+        "S_v13": 2,
+        "S_v7": 1,
+        "ratio": "89030656/147"
+      },
+      {
+        "root": 79,
+        "children_with_multiplicity": [
+          2,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          13,
+          16,
+          20,
+          26,
+          39,
+          40
+        ],
+        "S_v13": 2,
+        "S_v7": 0,
+        "ratio": "6141803233280000/19551"
+      },
+      {
+        "root": 90,
+        "children_with_multiplicity": [
+          7,
+          13
+        ],
+        "S_v13": 1,
+        "S_v7": 0,
+        "ratio": "22528000/83349"
+      },
+      {
+        "root": 92,
+        "children_with_multiplicity": [
+          3,
+          7,
+          13,
+          31
+        ],
+        "S_v13": 1,
+        "S_v7": 1,
+        "ratio": "13640/35721"
+      },
+      {
+        "root": 116,
+        "children_with_multiplicity": [
+          3,
+          5,
+          9,
+          13,
+          23,
+          39
+        ],
+        "S_v13": 2,
+        "S_v7": 0,
+        "ratio": "1816425/1668352"
+      },
+      {
+        "root": 118,
+        "children_with_multiplicity": [
+          3,
+          7,
+          9,
+          13,
+          17,
+          39
+        ],
+        "S_v13": 2,
+        "S_v7": 1,
+        "ratio": "109395/238336"
+      },
+      {
+        "root": 142,
+        "children_with_multiplicity": [
+          3,
+          11,
+          13,
+          47
+        ],
+        "S_v13": 1,
+        "S_v7": -1,
+        "ratio": "7819625/120772701"
+      },
+      {
+        "root": 144,
+        "children_with_multiplicity": [
+          5,
+          11,
+          13,
+          29
+        ],
+        "S_v13": 1,
+        "S_v7": -2,
+        "ratio": "143728640/110270727"
+      },
+      {
+        "root": 168,
+        "children_with_multiplicity": [
+          13
+        ],
+        "S_v13": 1,
+        "S_v7": -1,
+        "ratio": "180224000/194481"
+      },
+      {
+        "root": 222,
+        "children_with_multiplicity": [
+          13,
+          17
+        ],
+        "S_v13": 1,
+        "S_v7": -1,
+        "ratio": "478720000/15752961"
+      },
+      {
+        "root": 300,
+        "children_with_multiplicity": [
+          7,
+          13,
+          23,
+          43
+        ],
+        "S_v13": 1,
+        "S_v7": -2,
+        "ratio": "618125000/10916801973"
+      },
+      {
+        "root": 378,
+        "children_with_multiplicity": [
+          13,
+          29
+        ],
+        "S_v13": 1,
+        "S_v7": -2,
+        "ratio": "209059840/12252303"
+      },
+      {
+        "root": 402,
+        "children_with_multiplicity": [
+          13,
+          31
+        ],
+        "S_v13": 1,
+        "S_v7": 0,
+        "ratio": "218240/250047"
+      },
+      {
+        "root": 480,
+        "children_with_multiplicity": [
+          13,
+          37
+        ],
+        "S_v13": 1,
+        "S_v7": -1,
+        "ratio": "41676800000/897918777"
+      },
+      {
+        "root": 558,
+        "children_with_multiplicity": [
+          13,
+          43
+        ],
+        "S_v13": 1,
+        "S_v7": -3,
+        "ratio": "5504000000/771895089"
+      },
+      {
+        "root": 612,
+        "children_with_multiplicity": [
+          13,
+          47
+        ],
+        "S_v13": 1,
+        "S_v7": -1,
+        "ratio": "56870000/120772701"
+      }
+    ]
+  },
+  "next_band_cancellation": {
+    "root": 276,
+    "children": [
+      5,
+      11,
+      25,
+      55
+    ],
+    "H2": true,
+    "prime": 13,
+    "term_valuations": {
+      "5": 0,
+      "11": 0,
+      "25": -1,
+      "55": 1
+    },
+    "S": "15125/577895399424",
+    "S_valuations": {
+      "5": 3,
+      "2": -22,
+      "3": -9,
+      "11": 2,
+      "7": -1
+    },
+    "c25": "175/19968",
+    "c55": "715/18289152"
+  },
+  "failures": []
+}

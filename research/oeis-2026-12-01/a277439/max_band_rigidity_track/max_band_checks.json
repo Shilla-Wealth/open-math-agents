@@ -1,0 +1,1501 @@
+{
+  "status": "All exact checks passed; written infinite deductions, no new Lean theorem or interval scan.",
+  "dyadic_kernel_comparisons": 496,
+  "prime_power_extension_comparisons": 600,
+  "general_primitive_identity_comparisons": 756,
+  "scalar_boundary_cases": [
+    {
+      "label": "positive-offset strict threshold equality",
+      "a": 2,
+      "q": 3,
+      "b": 1,
+      "epsilon": 1,
+      "p": 11,
+      "A": 6,
+      "B": 4,
+      "n": 70,
+      "central_child_coefficient": -1,
+      "root_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "canonical_valuation": 1,
+      "strict_band_threshold": 11,
+      "strict_bound_holds": true,
+      "support_bound_holds": true
+    },
+    {
+      "label": "negative-offset strict threshold equality",
+      "a": 2,
+      "q": 3,
+      "b": -1,
+      "epsilon": 1,
+      "p": 7,
+      "A": 6,
+      "B": -2,
+      "n": 40,
+      "central_child_coefficient": -1,
+      "root_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "canonical_valuation": 1,
+      "strict_band_threshold": 7,
+      "strict_bound_holds": true,
+      "support_bound_holds": true
+    },
+    {
+      "label": "positive endpoint at strict threshold",
+      "a": 4,
+      "q": 3,
+      "b": 3,
+      "epsilon": 1,
+      "p": 23,
+      "A": 12,
+      "B": 10,
+      "n": 286,
+      "central_child_coefficient": 1,
+      "root_coefficients": [
+        0,
+        -1,
+        0
+      ],
+      "canonical_valuation": -1,
+      "strict_band_threshold": 23,
+      "strict_bound_holds": true,
+      "support_bound_holds": true
+    },
+    {
+      "label": "negative endpoint at strict threshold",
+      "a": 4,
+      "q": 3,
+      "b": -3,
+      "epsilon": 1,
+      "p": 19,
+      "A": 12,
+      "B": -8,
+      "n": 220,
+      "central_child_coefficient": 1,
+      "root_coefficients": [
+        0,
+        -1,
+        0
+      ],
+      "canonical_valuation": -1,
+      "strict_band_threshold": 19,
+      "strict_bound_holds": true,
+      "support_bound_holds": true
+    },
+    {
+      "label": "weaker support bound; strict uniqueness fails",
+      "a": 8,
+      "q": 3,
+      "b": 7,
+      "epsilon": 1,
+      "p": 37,
+      "A": 24,
+      "B": 22,
+      "n": 910,
+      "central_child_coefficient": -1,
+      "root_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "canonical_valuation": 1,
+      "strict_band_threshold": 47,
+      "strict_bound_holds": false,
+      "support_bound_holds": true
+    },
+    {
+      "label": "negative weaker support bound",
+      "a": 8,
+      "q": 3,
+      "b": -7,
+      "epsilon": 1,
+      "p": 37,
+      "A": 24,
+      "B": -20,
+      "n": 868,
+      "central_child_coefficient": -1,
+      "root_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "canonical_valuation": 1,
+      "strict_band_threshold": 43,
+      "strict_bound_holds": false,
+      "support_bound_holds": true
+    },
+    {
+      "label": "positive child coefficient with reinforcing alias",
+      "a": 4,
+      "q": 7,
+      "b": -3,
+      "epsilon": -1,
+      "p": 29,
+      "A": 28,
+      "B": -22,
+      "n": 790,
+      "central_child_coefficient": 1,
+      "root_coefficients": [
+        -1,
+        -1,
+        0
+      ],
+      "canonical_valuation": -2,
+      "strict_band_threshold": 49,
+      "strict_bound_holds": false,
+      "support_bound_holds": false
+    },
+    {
+      "label": "actual H2 root 1484",
+      "a": 8,
+      "q": 3,
+      "b": 7,
+      "epsilon": -1,
+      "p": 61,
+      "A": 24,
+      "B": 20,
+      "n": 1484,
+      "central_child_coefficient": -1,
+      "root_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "canonical_valuation": 1,
+      "strict_band_threshold": 45,
+      "strict_bound_holds": true,
+      "support_bound_holds": true
+    },
+    {
+      "label": "actual H2 root 1486",
+      "a": 8,
+      "q": 3,
+      "b": 7,
+      "epsilon": 1,
+      "p": 61,
+      "A": 24,
+      "B": 22,
+      "n": 1486,
+      "central_child_coefficient": -1,
+      "root_coefficients": [
+        0,
+        1,
+        0
+      ],
+      "canonical_valuation": 1,
+      "strict_band_threshold": 47,
+      "strict_bound_holds": true,
+      "support_bound_holds": true
+    },
+    {
+      "label": "actual H2 nonintegral root 358",
+      "a": 4,
+      "q": 3,
+      "b": 3,
+      "epsilon": 1,
+      "p": 29,
+      "A": 12,
+      "B": 10,
+      "n": 358,
+      "central_child_coefficient": 1,
+      "root_coefficients": [
+        0,
+        -1,
+        0
+      ],
+      "canonical_valuation": -1,
+      "strict_band_threshold": 23,
+      "strict_bound_holds": true,
+      "support_bound_holds": true
+    },
+    {
+      "label": "coprime prime-power extension",
+      "a": 6,
+      "q": 3,
+      "b": 1,
+      "epsilon": 1,
+      "p": 23,
+      "A": 18,
+      "B": 4,
+      "n": 418,
+      "central_child_coefficient": -2,
+      "root_coefficients": [
+        0,
+        2,
+        0
+      ],
+      "canonical_valuation": 2,
+      "strict_band_threshold": 23,
+      "strict_bound_holds": true,
+      "support_bound_holds": true
+    },
+    {
+      "label": "extension does not inherit dyadic endpoint",
+      "a": 6,
+      "q": 3,
+      "b": 5,
+      "epsilon": 1,
+      "p": 37,
+      "A": 18,
+      "B": 16,
+      "n": 682,
+      "central_child_coefficient": 0,
+      "root_coefficients": [
+        0,
+        0,
+        0
+      ],
+      "canonical_valuation": 0,
+      "strict_band_threshold": 35,
+      "strict_bound_holds": true,
+      "support_bound_holds": true
+    },
+    {
+      "label": "actual maximum with general smooth coefficient",
+      "a": 12,
+      "q": 5,
+      "b": 1,
+      "epsilon": 1,
+      "p": 67,
+      "A": 60,
+      "B": 6,
+      "n": 4026,
+      "central_child_coefficient": -3,
+      "root_coefficients": [
+        0,
+        3,
+        0
+      ],
+      "canonical_valuation": 3,
+      "strict_band_threshold": 67,
+      "strict_bound_holds": true,
+      "support_bound_holds": true
+    },
+    {
+      "label": "nonzero child coefficient can cancel below isolation",
+      "a": 32,
+      "q": 7,
+      "b": 25,
+      "epsilon": -1,
+      "p": 227,
+      "A": 224,
+      "B": 174,
+      "n": 51022,
+      "central_child_coefficient": -1,
+      "root_coefficients": [
+        0,
+        1,
+        -1
+      ],
+      "canonical_valuation": 0,
+      "strict_band_threshold": 399,
+      "strict_bound_holds": false,
+      "support_bound_holds": false
+    }
+  ],
+  "endpoint_cases": [
+    {
+      "A": 4,
+      "s": 2,
+      "u": 1,
+      "H": 3,
+      "p": 5,
+      "B": -3,
+      "n": 17,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 4,
+      "s": 2,
+      "u": 1,
+      "H": 3,
+      "p": 5,
+      "B": 3,
+      "n": 23,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 12,
+      "s": 2,
+      "u": 3,
+      "H": 10,
+      "p": 13,
+      "B": -10,
+      "n": 146,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 12,
+      "s": 2,
+      "u": 3,
+      "H": 10,
+      "p": 13,
+      "B": -8,
+      "n": 148,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 12,
+      "s": 2,
+      "u": 3,
+      "H": 10,
+      "p": 13,
+      "B": 8,
+      "n": 164,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 12,
+      "s": 2,
+      "u": 3,
+      "H": 10,
+      "p": 13,
+      "B": 10,
+      "n": 166,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 16,
+      "s": 4,
+      "u": 1,
+      "H": 15,
+      "p": 17,
+      "B": -15,
+      "n": 257,
+      "liouville": 1,
+      "kernel_terms": [
+        1,
+        1,
+        0
+      ],
+      "valuation": 2
+    },
+    {
+      "A": 16,
+      "s": 4,
+      "u": 1,
+      "H": 15,
+      "p": 17,
+      "B": 15,
+      "n": 287,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 20,
+      "s": 2,
+      "u": 5,
+      "H": 16,
+      "p": 23,
+      "B": -16,
+      "n": 444,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 20,
+      "s": 2,
+      "u": 5,
+      "H": 16,
+      "p": 23,
+      "B": -14,
+      "n": 446,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 20,
+      "s": 2,
+      "u": 5,
+      "H": 16,
+      "p": 23,
+      "B": 14,
+      "n": 474,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 20,
+      "s": 2,
+      "u": 5,
+      "H": 16,
+      "p": 23,
+      "B": 16,
+      "n": 476,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 28,
+      "s": 2,
+      "u": 7,
+      "H": 22,
+      "p": 29,
+      "B": -22,
+      "n": 790,
+      "liouville": -1,
+      "kernel_terms": [
+        -1,
+        -1,
+        0
+      ],
+      "valuation": -2
+    },
+    {
+      "A": 28,
+      "s": 2,
+      "u": 7,
+      "H": 22,
+      "p": 29,
+      "B": -20,
+      "n": 792,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 28,
+      "s": 2,
+      "u": 7,
+      "H": 22,
+      "p": 29,
+      "B": 20,
+      "n": 832,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 28,
+      "s": 2,
+      "u": 7,
+      "H": 22,
+      "p": 29,
+      "B": 22,
+      "n": 834,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 36,
+      "s": 2,
+      "u": 9,
+      "H": 31,
+      "p": 37,
+      "B": -31,
+      "n": 1301,
+      "liouville": 1,
+      "kernel_terms": [
+        2,
+        1,
+        0
+      ],
+      "valuation": 3
+    },
+    {
+      "A": 36,
+      "s": 2,
+      "u": 9,
+      "H": 31,
+      "p": 37,
+      "B": -29,
+      "n": 1303,
+      "liouville": 1,
+      "kernel_terms": [
+        1,
+        1,
+        0
+      ],
+      "valuation": 2
+    },
+    {
+      "A": 36,
+      "s": 2,
+      "u": 9,
+      "H": 31,
+      "p": 37,
+      "B": 29,
+      "n": 1361,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 36,
+      "s": 2,
+      "u": 9,
+      "H": 31,
+      "p": 37,
+      "B": 31,
+      "n": 1363,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 44,
+      "s": 2,
+      "u": 11,
+      "H": 34,
+      "p": 47,
+      "B": -34,
+      "n": 2034,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 44,
+      "s": 2,
+      "u": 11,
+      "H": 34,
+      "p": 47,
+      "B": -32,
+      "n": 2036,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 44,
+      "s": 2,
+      "u": 11,
+      "H": 34,
+      "p": 47,
+      "B": 32,
+      "n": 2100,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 44,
+      "s": 2,
+      "u": 11,
+      "H": 34,
+      "p": 47,
+      "B": 34,
+      "n": 2102,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        -2
+      ],
+      "valuation": -3
+    },
+    {
+      "A": 48,
+      "s": 4,
+      "u": 3,
+      "H": 46,
+      "p": 53,
+      "B": -46,
+      "n": 2498,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 48,
+      "s": 4,
+      "u": 3,
+      "H": 46,
+      "p": 53,
+      "B": -44,
+      "n": 2500,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 48,
+      "s": 4,
+      "u": 3,
+      "H": 46,
+      "p": 53,
+      "B": 44,
+      "n": 2588,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 48,
+      "s": 4,
+      "u": 3,
+      "H": 46,
+      "p": 53,
+      "B": 46,
+      "n": 2590,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 52,
+      "s": 2,
+      "u": 13,
+      "H": 40,
+      "p": 53,
+      "B": -40,
+      "n": 2716,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 52,
+      "s": 2,
+      "u": 13,
+      "H": 40,
+      "p": 53,
+      "B": -38,
+      "n": 2718,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 52,
+      "s": 2,
+      "u": 13,
+      "H": 40,
+      "p": 53,
+      "B": 38,
+      "n": 2794,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 52,
+      "s": 2,
+      "u": 13,
+      "H": 40,
+      "p": 53,
+      "B": 40,
+      "n": 2796,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 60,
+      "s": 2,
+      "u": 15,
+      "H": 51,
+      "p": 61,
+      "B": -51,
+      "n": 3609,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 60,
+      "s": 2,
+      "u": 15,
+      "H": 51,
+      "p": 61,
+      "B": -49,
+      "n": 3611,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        2,
+        0
+      ],
+      "valuation": 2
+    },
+    {
+      "A": 60,
+      "s": 2,
+      "u": 15,
+      "H": 51,
+      "p": 61,
+      "B": 49,
+      "n": 3709,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        2,
+        0
+      ],
+      "valuation": 2
+    },
+    {
+      "A": 60,
+      "s": 2,
+      "u": 15,
+      "H": 51,
+      "p": 61,
+      "B": 51,
+      "n": 3711,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 64,
+      "s": 6,
+      "u": 1,
+      "H": 63,
+      "p": 67,
+      "B": -63,
+      "n": 4225,
+      "liouville": 1,
+      "kernel_terms": [
+        3,
+        1,
+        0
+      ],
+      "valuation": 4
+    },
+    {
+      "A": 64,
+      "s": 6,
+      "u": 1,
+      "H": 63,
+      "p": 67,
+      "B": 63,
+      "n": 4351,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        1
+      ],
+      "valuation": 2
+    },
+    {
+      "A": 68,
+      "s": 2,
+      "u": 17,
+      "H": 52,
+      "p": 71,
+      "B": -52,
+      "n": 4776,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 68,
+      "s": 2,
+      "u": 17,
+      "H": 52,
+      "p": 71,
+      "B": -50,
+      "n": 4778,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 68,
+      "s": 2,
+      "u": 17,
+      "H": 52,
+      "p": 71,
+      "B": 50,
+      "n": 4878,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 68,
+      "s": 2,
+      "u": 17,
+      "H": 52,
+      "p": 71,
+      "B": 52,
+      "n": 4880,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 80,
+      "s": 4,
+      "u": 5,
+      "H": 76,
+      "p": 83,
+      "B": -76,
+      "n": 6564,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 80,
+      "s": 4,
+      "u": 5,
+      "H": 76,
+      "p": 83,
+      "B": -74,
+      "n": 6566,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 80,
+      "s": 4,
+      "u": 5,
+      "H": 76,
+      "p": 83,
+      "B": 74,
+      "n": 6714,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 80,
+      "s": 4,
+      "u": 5,
+      "H": 76,
+      "p": 83,
+      "B": 76,
+      "n": 6716,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        -2
+      ],
+      "valuation": -3
+    },
+    {
+      "A": 84,
+      "s": 2,
+      "u": 21,
+      "H": 71,
+      "p": 89,
+      "B": -71,
+      "n": 7405,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 84,
+      "s": 2,
+      "u": 21,
+      "H": 71,
+      "p": 89,
+      "B": -69,
+      "n": 7407,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 84,
+      "s": 2,
+      "u": 21,
+      "H": 71,
+      "p": 89,
+      "B": 69,
+      "n": 7545,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 84,
+      "s": 2,
+      "u": 21,
+      "H": 71,
+      "p": 89,
+      "B": 71,
+      "n": 7547,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        1
+      ],
+      "valuation": 2
+    },
+    {
+      "A": 100,
+      "s": 2,
+      "u": 25,
+      "H": 81,
+      "p": 101,
+      "B": -81,
+      "n": 10019,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 100,
+      "s": 2,
+      "u": 25,
+      "H": 81,
+      "p": 101,
+      "B": -79,
+      "n": 10021,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 100,
+      "s": 2,
+      "u": 25,
+      "H": 81,
+      "p": 101,
+      "B": 79,
+      "n": 10179,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 100,
+      "s": 2,
+      "u": 25,
+      "H": 81,
+      "p": 101,
+      "B": 81,
+      "n": 10181,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 112,
+      "s": 4,
+      "u": 7,
+      "H": 106,
+      "p": 113,
+      "B": -106,
+      "n": 12550,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 112,
+      "s": 4,
+      "u": 7,
+      "H": 106,
+      "p": 113,
+      "B": -104,
+      "n": 12552,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 112,
+      "s": 4,
+      "u": 7,
+      "H": 106,
+      "p": 113,
+      "B": 104,
+      "n": 12760,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 112,
+      "s": 4,
+      "u": 7,
+      "H": 106,
+      "p": 113,
+      "B": 106,
+      "n": 12762,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 144,
+      "s": 4,
+      "u": 9,
+      "H": 139,
+      "p": 149,
+      "B": -139,
+      "n": 21317,
+      "liouville": 1,
+      "kernel_terms": [
+        1,
+        1,
+        0
+      ],
+      "valuation": 2
+    },
+    {
+      "A": 144,
+      "s": 4,
+      "u": 9,
+      "H": 139,
+      "p": 149,
+      "B": -137,
+      "n": 21319,
+      "liouville": 1,
+      "kernel_terms": [
+        2,
+        1,
+        0
+      ],
+      "valuation": 3
+    },
+    {
+      "A": 144,
+      "s": 4,
+      "u": 9,
+      "H": 139,
+      "p": 149,
+      "B": 137,
+      "n": 21593,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 144,
+      "s": 4,
+      "u": 9,
+      "H": 139,
+      "p": 149,
+      "B": 139,
+      "n": 21595,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 180,
+      "s": 2,
+      "u": 45,
+      "H": 156,
+      "p": 181,
+      "B": -156,
+      "n": 32424,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 180,
+      "s": 2,
+      "u": 45,
+      "H": 156,
+      "p": 181,
+      "B": -154,
+      "n": 32426,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -2,
+        0
+      ],
+      "valuation": -2
+    },
+    {
+      "A": 180,
+      "s": 2,
+      "u": 45,
+      "H": 156,
+      "p": 181,
+      "B": 154,
+      "n": 32734,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -2,
+        0
+      ],
+      "valuation": -2
+    },
+    {
+      "A": 180,
+      "s": 2,
+      "u": 45,
+      "H": 156,
+      "p": 181,
+      "B": 156,
+      "n": 32736,
+      "liouville": -1,
+      "kernel_terms": [
+        0,
+        -1,
+        0
+      ],
+      "valuation": -1
+    },
+    {
+      "A": 196,
+      "s": 2,
+      "u": 49,
+      "H": 155,
+      "p": 197,
+      "B": -155,
+      "n": 38457,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 196,
+      "s": 2,
+      "u": 49,
+      "H": 155,
+      "p": 197,
+      "B": -153,
+      "n": 38459,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 196,
+      "s": 2,
+      "u": 49,
+      "H": 155,
+      "p": 197,
+      "B": 153,
+      "n": 38765,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    },
+    {
+      "A": 196,
+      "s": 2,
+      "u": 49,
+      "H": 155,
+      "p": 197,
+      "B": 155,
+      "n": 38767,
+      "liouville": 1,
+      "kernel_terms": [
+        0,
+        1,
+        0
+      ],
+      "valuation": 1
+    }
+  ],
+  "endpoint_scalar_comparisons": 70,
+  "actual_H2_cases": [
+    {
+      "n": 1484,
+      "maximum_child": 495,
+      "neighbor_factors": {
+        "1483": [
+          1483
+        ],
+        "1485": [
+          3,
+          3,
+          3,
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "n": 1486,
+      "maximum_child": 495,
+      "neighbor_factors": {
+        "1485": [
+          3,
+          3,
+          3,
+          5,
+          11
+        ],
+        "1487": [
+          1487
+        ]
+      }
+    },
+    {
+      "n": 358,
+      "maximum_child": 119,
+      "neighbor_factors": {
+        "357": [
+          3,
+          7,
+          17
+        ],
+        "359": [
+          359
+        ]
+      }
+    },
+    {
+      "n": 4026,
+      "maximum_child": 805,
+      "neighbor_factors": {
+        "4025": [
+          5,
+          5,
+          7,
+          23
+        ],
+        "4027": [
+          4027
+        ]
+      }
+    }
+  ],
+  "odd_two_adic_exponent_failure": {
+    "A": 8,
+    "H": 7,
+    "p": 11,
+    "n": 95,
+    "kernel_terms": [
+      -1,
+      1
+    ],
+    "valuation": 0
+  },
+  "scalar_recursion_states": 3331,
+  "reproduction": "python research/oeis-2026-12-01/a277439/max_band_rigidity_track/verify_max_band.py"
+}

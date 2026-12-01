@@ -1,0 +1,163 @@
+{
+  "support_certificate": {
+    "support_size": 31,
+    "binary_capacity_rounds": 4,
+    "removed_indices": [
+      179,
+      235,
+      357,
+      445,
+      611,
+      667,
+      669
+    ],
+    "remaining_indices": 24,
+    "prime_weights": 20,
+    "maximum_remaining_column_value": -1,
+    "saved_unit_relation_reverified": true,
+    "exactly_verified": true
+  },
+  "seed99_certificate": {
+    "seed": [
+      99
+    ],
+    "limit": 5001,
+    "blocks": 762,
+    "companions": 732,
+    "singletons": 30,
+    "prime_rows": 283,
+    "capacity_rows": 1026,
+    "original_rows": 1309,
+    "rounding_cuts": [
+      {
+        "source_row": 20,
+        "source_prime": 73,
+        "divisor": 2,
+        "round_down_blocks": [
+          [
+            577,
+            1155
+          ]
+        ]
+      },
+      {
+        "source_row": 7,
+        "source_prime": 19,
+        "divisor": 4,
+        "round_down_blocks": [
+          [
+            19
+          ],
+          [
+            323
+          ],
+          [
+            723
+          ]
+        ]
+      },
+      {
+        "source_row": 7,
+        "source_prime": 19,
+        "divisor": 5,
+        "round_down_blocks": [
+          [
+            19
+          ],
+          [
+            323
+          ],
+          [
+            723
+          ]
+        ]
+      },
+      {
+        "source_row": 37,
+        "source_prime": 163,
+        "divisor": 2,
+        "round_down_blocks": [
+          [
+            163
+          ]
+        ]
+      },
+      {
+        "source_row": 7,
+        "source_prime": 19,
+        "divisor": 4,
+        "round_down_blocks": [
+          [
+            323
+          ],
+          [
+            339
+          ],
+          [
+            723
+          ]
+        ]
+      },
+      {
+        "source_row": 22,
+        "source_prime": 83,
+        "divisor": 3,
+        "round_down_blocks": [
+          [
+            333
+          ]
+        ]
+      },
+      {
+        "source_row": 41,
+        "source_prime": 181,
+        "divisor": 2,
+        "round_down_blocks": [
+          [
+            723
+          ]
+        ]
+      },
+      {
+        "source_row": 40,
+        "source_prime": 179,
+        "divisor": 2,
+        "round_down_blocks": [
+          [
+            357
+          ]
+        ]
+      }
+    ],
+    "branch_blocks": [
+      [
+        323
+      ]
+    ],
+    "leaves": [
+      {
+        "fixed": {
+          "145": 0
+        },
+        "weighted_lower": 761,
+        "binary_upper": 124,
+        "strict_margin": 637,
+        "nonzero_weights": 69
+      },
+      {
+        "fixed": {
+          "145": 1
+        },
+        "weighted_lower": 271,
+        "binary_upper": 268,
+        "strict_margin": 3,
+        "nonzero_weights": 79
+      }
+    ],
+    "exactly_verified": true,
+    "scope": "Declared disjoint block pool only; not every odd binary set through 5001."
+  },
+  "arithmetic": "Exact Python integers; forward canonical divisor propagation.",
+  "original_conjecture_solved": false,
+  "range_extension": false
+}

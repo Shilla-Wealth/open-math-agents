@@ -1,0 +1,164 @@
+{
+  "indices": [
+    19,
+    29,
+    47,
+    61,
+    83,
+    99,
+    131,
+    163,
+    165,
+    179,
+    181,
+    187,
+    223,
+    235,
+    251,
+    261,
+    323,
+    325,
+    333,
+    337,
+    339,
+    357,
+    445,
+    451,
+    483,
+    501,
+    611,
+    667,
+    669,
+    675,
+    723
+  ],
+  "capacity_rounds": [
+    [
+      {
+        "n": 611,
+        "prime": 61,
+        "negative_size": 2,
+        "positive_capacity": 1
+      },
+      {
+        "n": 669,
+        "prime": 67,
+        "negative_size": 2,
+        "positive_capacity": 1
+      }
+    ],
+    [
+      {
+        "n": 445,
+        "prime": 37,
+        "negative_size": 3,
+        "positive_capacity": 2
+      },
+      {
+        "n": 667,
+        "prime": 37,
+        "negative_size": 3,
+        "positive_capacity": 2
+      }
+    ],
+    [
+      {
+        "n": 179,
+        "prime": 89,
+        "negative_size": 1,
+        "positive_capacity": 0
+      },
+      {
+        "n": 357,
+        "prime": 89,
+        "negative_size": 1,
+        "positive_capacity": 0
+      }
+    ],
+    [
+      {
+        "n": 235,
+        "prime": 59,
+        "negative_size": 1,
+        "positive_capacity": 0
+      }
+    ]
+  ],
+  "remaining_indices": [
+    19,
+    29,
+    47,
+    61,
+    83,
+    99,
+    131,
+    163,
+    165,
+    181,
+    187,
+    223,
+    251,
+    261,
+    323,
+    325,
+    333,
+    337,
+    339,
+    451,
+    483,
+    501,
+    675,
+    723
+  ],
+  "prime_weights": {
+    "2": 97,
+    "3": 65,
+    "5": 127,
+    "7": 297,
+    "11": 197,
+    "13": 1440,
+    "17": 577,
+    "19": 509,
+    "23": 1048,
+    "29": 674,
+    "47": 2173,
+    "61": 174,
+    "83": 502,
+    "113": 3632,
+    "163": 470,
+    "167": 2098,
+    "181": 3717,
+    "241": 4459,
+    "251": 4376,
+    "337": 4067
+  },
+  "column_weighted_values": {
+    "19": -7,
+    "29": -7,
+    "47": -7,
+    "61": -8,
+    "83": -6,
+    "99": -6,
+    "131": -3828,
+    "163": -9,
+    "165": -6,
+    "181": -8,
+    "187": -8,
+    "223": -3939,
+    "251": -8,
+    "261": -3890,
+    "323": -9,
+    "325": -11,
+    "333": -7,
+    "337": -3146,
+    "339": -3,
+    "451": -13,
+    "483": -3,
+    "501": -3,
+    "675": -7,
+    "723": -1
+  },
+  "maximum_column_value": -1,
+  "scope": "No nonempty binary subset of precisely this saved 31-index support has an integral product.",
+  "solver_role": "Proposed prime weights only; all weights and inequalities must be verified exactly."
+}

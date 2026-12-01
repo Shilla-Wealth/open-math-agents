@@ -1,0 +1,287 @@
+{
+  "p": 1622617,
+  "q": 6977,
+  "external_prime": 13751,
+  "m": 78986608690393,
+  "n": 78986608690392,
+  "opposite_prime": 78986608690391,
+  "primality": {
+    "method": "Eratosthenes sieve plus exhaustive prime division",
+    "sieve_and_trial_bound": 8887441,
+    "opposite_prime_divisors_tested": 595437,
+    "p_q_r_sieve_verified": true,
+    "opposite_verified": true
+  },
+  "dependency_nodes": 45180,
+  "dependency_edges_with_multiplicity": 867066,
+  "no_support_pruning": true,
+  "coordinate_order": [
+    1622617,
+    6977,
+    13751
+  ],
+  "character_prime_order": [
+    1622617,
+    6977,
+    78986608690391
+  ],
+  "child_records": [
+    {
+      "index": 6977,
+      "valuations": [
+        0,
+        1,
+        0
+      ],
+      "characters": [
+        1,
+        1,
+        -1
+      ],
+      "nonzero_source_count": 94,
+      "odd_source_count": 75,
+      "maximum_coefficient_bits": 6,
+      "source_expansion_sha256": "413d5d391b5561b758f05622ef760840e79124c21169c5fd5d2200c2c1e4d154"
+    },
+    {
+      "index": 1622617,
+      "valuations": [
+        1,
+        0,
+        -2
+      ],
+      "characters": [
+        -1,
+        1,
+        1
+      ],
+      "nonzero_source_count": 927,
+      "odd_source_count": 687,
+      "maximum_coefficient_bits": 12,
+      "source_expansion_sha256": "e3fc4168b9bc58895d2fce546f35c7ce53a782540567fe479015f540367518bb"
+    },
+    {
+      "index": 48678529,
+      "valuations": [
+        -2,
+        2,
+        -3
+      ],
+      "characters": [
+        -1,
+        -1,
+        1
+      ],
+      "nonzero_source_count": 4079,
+      "odd_source_count": 2765,
+      "maximum_coefficient_bits": 16,
+      "source_expansion_sha256": "c7ca46fbc420a1ef72a52db7eb8d6897ff083026afab02725470d3106397bda1"
+    },
+    {
+      "index": 11320998809,
+      "valuations": [
+        1,
+        -3,
+        -44
+      ],
+      "characters": [
+        -1,
+        -1,
+        1
+      ],
+      "nonzero_source_count": 31942,
+      "odd_source_count": 21634,
+      "maximum_coefficient_bits": 20,
+      "source_expansion_sha256": "64ce04730a8330a6da34d08e7d56825a3f89df11866880643a68d7a8bc112953"
+    }
+  ],
+  "D_source_evaluation": {
+    "valuations": [
+      0,
+      0,
+      -49
+    ],
+    "characters": [
+      -1,
+      1,
+      -1
+    ],
+    "nonzero_source_count": 32536,
+    "odd_source_count": 22121,
+    "maximum_coefficient_bits": 21,
+    "source_expansion_sha256": "eacd675955c701a980f437f2d323cae8efe9c0407813a3133a4313c342c15813"
+  },
+  "D_character_product": 1,
+  "opposite_prime_valuation_zero_by_source_bound": true,
+  "root_residue_mod_external": 10,
+  "c_root_external_valuation": 49,
+  "H2": true,
+  "p_squared": 2632885928689,
+  "q_squared": 48678529,
+  "child_neighbor_factorizations": {
+    "6977": {
+      "-1": [
+        [
+          2,
+          6
+        ],
+        [
+          109,
+          1
+        ]
+      ],
+      "1": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1163,
+          1
+        ]
+      ]
+    },
+    "1622617": {
+      "-1": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          41,
+          1
+        ],
+        [
+          97,
+          1
+        ]
+      ],
+      "1": [
+        [
+          2,
+          1
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          13751,
+          1
+        ]
+      ]
+    },
+    "48678529": {
+      "-1": [
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          109,
+          1
+        ],
+        [
+          1163,
+          1
+        ]
+      ],
+      "1": [
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          229,
+          1
+        ],
+        [
+          733,
+          1
+        ]
+      ]
+    },
+    "11320998809": {
+      "-1": [
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          349,
+          1
+        ],
+        [
+          997,
+          1
+        ]
+      ],
+      "1": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          317,
+          1
+        ],
+        [
+          3491,
+          1
+        ]
+      ]
+    }
+  },
+  "seconds": 2.72711175600125,
+  "all_claimed_coordinates_and_characters_verified": true,
+  "original_conjecture_solved": false,
+  "scope": "Exact failure of own-prime survival and of the product-character bridge at an actual H2 root. The external prime excludes this root; no full large Fraction is constructed."
+}

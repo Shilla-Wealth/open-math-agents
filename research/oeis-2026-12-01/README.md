@@ -205,7 +205,7 @@ the valuation reduces to a single exact kernel coefficient. This is
 one rigorously audited written certificate, not a universal proof or
 an interval extension to that large index.
 
-## Latest A277439 continuation
+## Parallel A277439 continuation: integral relations and divisor closure
 
 A new [divisor-closure theorem](a277439/primitive_divisor_track/README.md)
 proves that if M is next to a multiple of a prime ell and M<ell^2,
@@ -329,6 +329,69 @@ has the existing source-modulus responses as its cyclotomic exponents.
 Its symmetric version crosses the unit value at the actual H2 input 26,
 as independently verified with rational arithmetic. Formal nonconstancy
 therefore does not provide the desired specialization obstruction.
+
+## Current A277439 continuation: families and actual neighboring ideals
+
+The new [family theorem](a277439/max_band_rigidity_track/README.md) retains
+possible adjacent coefficients and proves that their signs reinforce the
+central one. Write `A=2^s*u`, with `u` odd and `s` a positive even integer,
+and let `H=h(A)` be the exact support endpoint. For **every prime p>A**,
+
+    lambda(A) * v_p(c(A*p +/- H)) >= 1.
+
+If `u>1`, the same conclusion holds at offsets `+/-(H-2)`. None of these
+indices is divisible by p, so all are excluded from the fixed-point
+equality. There is no restriction on the odd part u. The
+[independent review](a277439/max_band_rigidity_track/INDEPENDENT_REVIEW.md)
+checks the proof and 22 targeted scalar cases, including genuine adjacent
+contributions and counterexamples to weakened hypotheses. The note also
+gives an exact prime-companion family and a use of actual maximality to
+remove a residual gcd correction. These are reviewed written deductions,
+not new Lean modules or a complete proof.
+
+The [actual-neighbor analysis](a277439/neighbor_descent_track/README.md)
+proves a gap below the largest denominator child M. Its
+[quarter-band argument](a277439/neighbor_descent_track/quarter_band_exclusions.md)
+excludes every maximum of the forms `2p+/-1`, `4p+/-1`, and `4p+/-3`,
+with all small-prime cases handled. An additional
+[unit-conditioned theorem](a277439/neighbor_descent_track/UNIT_REDUCTION.md)
+shows that, when `p>=11`, `M<5p`, and `n+1<p^2`, the complete p-coordinate
+vanishes exactly when all eight possible support positions are absent.
+These statements have a separate
+[coordinating review](a277439/neighbor_descent_track/COORDINATING_REVIEW.md).
+They constrain a hypothetical counterexample but do not construct a
+smaller unit product. Unconditional replacement is decisively false at
+roots 28 and 148, as independently checked in the
+[principal-gap review](a277439/principal_gap_review/README.md).
+
+A new [actual H2 example](a277439/global_obstruction_track/README.md)
+refutes the remaining prime-opposite own-coordinate shortcut. At
+`n=78986608690392`, one neighbor is prime and the other is
+`1622617*6977^2`, yet all neighboring own-prime coordinates vanish.
+The external prime 13751 has denominator valuation -49 and excludes the
+input. The product of the three normalized own-prime characters is +1,
+also rejecting the proposed constant-negative character. A complete
+[independent source-expansion audit](a277439/principal_gap_review/LARGE_COUPLING_REVIEW.md)
+reproduces the valuation and character tables. This is a counterexample
+to auxiliary claims, not to A277439. A separate
+[squarefree example](a277439/cofactor_sign_extension/README.md) shows
+that even largest-own-prime nonnegativity can fail with a prime opposite.
+
+The [finite binary certificates](a277439/binary_compression_track/README.md)
+exclude all nonempty subsets of the saved 31-index relation, and every
+repair of seed 99 from a declared 762-block pool through 5001. The second
+certificate uses integer rounding and a two-case split where the
+ordinary linear relaxation is feasible. Exact integer checkers verify
+the contradiction margins. These statements do not cover all binary
+odd sets through 5001.
+
+**The original conjecture remains unsolved.** The new family arguments
+require a prime above sqrt(n); such a witness cannot exist at every input,
+as `S(26)=27/32` already shows. The unit-conditioned selection constraints
+also do not supply the missing induction step. The
+[research state](a277439/RESEARCH_STATE.md) records both limitations and
+the nine Lean-checked modules, including DivisorClosure preserved from
+parallel checkpoint `7d254bf2`.
 
 ## Evidence and reproduction
 

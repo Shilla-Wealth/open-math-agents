@@ -1,0 +1,19 @@
+{
+  "status": "Exact audit of written band noncancellation theorems; unrestricted descent remains open",
+  "even_root_ceiling": 2000,
+  "original_conjecture_range_extended": false,
+  "upper_band_prime_root_pairs": 18963,
+  "five_band_prime_root_pairs": 37914,
+  "five_band_selected_types": {
+    "source": 785,
+    "coefficient2": 561,
+    "coefficient4": 331
+  },
+  "five_band_coordinate_values": {
+    "1": 876,
+    "0": 36237,
+    "-1": 715,
+    "2": 86
+  },
+  "failures": []
+}

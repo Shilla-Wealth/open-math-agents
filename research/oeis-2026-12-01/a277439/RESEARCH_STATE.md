@@ -4,6 +4,111 @@ Updated 1 December 2026. **The original conjecture remains unsolved.**
 The objective is its exact canonical Lean statement, or a checked
 counterexample. None of the partial results below constitutes completion.
 
+## Current continuation: complete-coordinate families and actual neighboring ideals
+
+This checkpoint adds reviewed written arguments and exact certificates.
+It also preserves parallel checkpoint `7d254bf2`, which delivered the
+ninth checked Lean module, DivisorClosure. The nine proof modules are
+unchanged by the family and neighboring-ideal work described here.
+No expanded original-conjecture verification interval is claimed.
+
+### A new family theorem permits, rather than discards, adjacent aliases
+
+Let `A=2^s*u`, with `u` odd and `s` a positive even integer, and let
+`H=h(A)` be the reviewed descending-prime-factor support endpoint. For
+every prime `p>A`,
+
+    lambda(A) * v_p(c(A*p +/- H)) >= 1.
+
+If `u>1`, this also holds at offsets `+/-(H-2)`. The prime `p` divides
+none of these indices, so every displayed input satisfies `c(n)!=n`.
+The odd part `u` is arbitrary. The proof retains the only possible
+adjacent aliases `A-1,A+1`: their odd-kernel signs agree with the central
+endpoint sign. This gives a complete prime-coordinate obstruction,
+not merely a nonzero individual coefficient. The simpler corollary
+
+    n=q*(4^t*p +/- (4^t-1)) +/- 1,  p>q*4^t,
+
+for odd primes `p,q` and `t>=1`, has `v_p(c(n))<=-1` for all four sign
+choices. The family includes actual H2 inputs.
+
+The same note proves exact isolation at `n=q*(a*p+b)+epsilon` for
+dyadic `a`, odd `b`, and `|b|<a`, under the sharp threshold
+`p>=q*a+|q*b+epsilon+1|`. The exact valuation is `-C(a,b)`.
+Actual maximality additionally removes the opposite correction for
+primitive, q-smooth coefficients. Every hypothesis and the possible
+remaining gcd correction are explicit in `max_band_rigidity_track/`.
+The coordinating proof review and a separate review agree; 22 targeted
+independent scalar checks include nonzero adjacent contributions and
+failures of overweak conditions. At `A=8,p=11,n=95`, the nonzero endpoint
+does cancel, showing why the sign condition cannot be omitted.
+
+These family arguments all use `n<p^2`. They cannot supply every original
+input by simply finding a larger prime: at the actual H2 root 26,
+`S(26)=27/32`, so every nonzero denominator coordinate is below `sqrt(26)`.
+Generalization to lower prime sources or an equality-dependent reduction
+remains necessary.
+
+### Structural conditions on a hypothetical even unit counterexample
+
+For the actual child set with maximum `M` and owning neighbor `q*M`,
+every other child is at most `(q*M+2)/(q+2)`. A unit product has composite
+`M`, and no maximum of the forms `2p+/-1`, `4p+/-1`, or `4p+/-3` for
+prime `p` is possible. The first value not excluded by those structural
+conditions is 99; all small-prime exceptions are classified exactly.
+
+More generally, if `p>=11`, `M<5p`, and `n+1<p^2`, the actual denominator
+has zero p-coordinate exactly when it contains none of
+`p,3p,2p+/-1,4p+/-1,4p+/-3`. The proof uses odd cofactor parity and strict
+remainder bounds to forbid opposite-sign types from coexisting. For a
+unit counterexample with `M>=729`, this forces all eight positions absent
+for every prime `p>M/5`. These are proved selection constraints, not a
+descent to a smaller unit root. See `neighbor_descent_track/`, including
+`UNIT_REDUCTION.md` and the separate `COORDINATING_REVIEW.md`.
+
+Unconditional integer-multiplier replacement is false even at `n=28`:
+`S(28)=81/80` has 3-coordinate four, while every actual product whose
+children are below 9 has that coordinate at most two. The analogous
+all-parities assertion at `n=148` is independently classified through
+24 possible replacements. Neither starting product is a unit, so these
+examples do not refute a descent that genuinely uses the unit hypothesis.
+
+### Decisive failures of the remaining own-prime and character shortcuts
+
+At the actual H2 root `n=78986608690392`, the lower neighbor
+`78986608690391` is prime and the upper neighbor is `1622617*6977^2`.
+Both own coordinates of its four-term proper-divisor product vanish.
+Thus even a prime opposite neighbor does not rescue simultaneous
+own-prime survival. Its external prime 13751 has denominator coordinate
+`-49`, and `n mod 13751=10`, so this input is rigorously excluded.
+The normalized characters at the three neighboring primes are
+`(-1,+1,-1)`, whose product is `+1`. The proposed constant-negative
+combined character therefore fails too. A full source-DAG expansion
+independently reproduces every valuation and character, with exact
+primality checks. See `global_obstruction_track/` and
+`principal_gap_review/LARGE_COUPLING_REVIEW.md`.
+
+A smaller actual H2 root, `n=298350`, has prime lower neighbor and
+squarefree upper neighbor `61*67*73`. Its own coordinates at `(73,67,61)`
+are `(-1,1,0)`. Largest-own-prime nonnegativity fails even in this
+squarefree setting. Literal rational and independent forward-vector
+computations agree; see `cofactor_sign_extension/` and
+`principal_gap_review/`.
+
+### Exact finite compression certificates
+
+Every nonempty binary subset of the saved 31-index positive unit
+relation has a nonintegral c-product, by four capacity-elimination
+rounds and an exact nonnegative prime-weight separator. Also, seed
+`{99}` cannot be repaired by any disjoint selection from the declared
+762-block pool through 5001: 732 prime-companion pairs and the other
+30 saved-support singletons. Eight valid integer rounding cuts and one
+split on singleton 323 give contradiction margins 637 and 3. The
+unrounded linear relaxation is feasible, so this certificate uses
+actual binary information. A separate forward canonical implementation
+verifies every integer inequality. This covers only the stated pool,
+not all binary sets through 5001. See `binary_compression_track/`.
+
 ## Checked in Lean
 
 - `LargePrime.lean`: positivity, exact valuation recurrence, support bound,
@@ -324,7 +429,7 @@ no reduction of arbitrary neighboring divisor sets to it. See
 `binary_descent_second_track/CARRY_CONSTRUCTION.md` and the separate
 review in `paired_arithmetic_second_track/`.
 
-## Latest continuation: integral relations and divisor closure
+## Parallel continuation: integral relations and divisor closure
 
 This pass began from remote checkpoint `003ba7bb6a37c2e1e301d41c744aa7bc6ddd3784`.
 It developed exact integer relations, a source-closure theorem, and a
