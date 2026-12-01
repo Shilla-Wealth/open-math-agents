@@ -11,7 +11,7 @@ new relative to all prior research.
 
 | Target | Work completed | What remains |
 | --- | --- | --- |
-| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Nine Lean-verified modules, including the global valuation identity, exact cofactor reduction, prime-square obstructions and divisor closure**; reviewed near-square and cancellation classifications; consecutive scan through 100,000,000 | Prove a global obstruction in the remaining small-prime-factor case |
+| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Nine individually Lean-verified modules**, plus reviewed prime-basis neighbor families and an exact seven-band cancellation classification; consecutive scan through 100,000,000 | Prove a global obstruction in the remaining small-prime-factor case |
 | [A398769](https://lefttosolve.com/p/oeis-a398769) | No counterexample through 23 decimal digits, also excluding 24 digits by parity; the 5/7-only branch checked through 10,000,000 digits | A bound valid for arbitrary digit length |
 | [A401001](https://lefttosolve.com/p/oeis-a401001) | Exhaustive scan through 100,000,000, plus 1,005,879 selected structured candidates up to 10^18; no counterexample | A structural obstruction or a counterexample outside the tested sets |
 
@@ -19,9 +19,58 @@ The structured A401001 search is not exhaustive through 10^18 and overlaps
 the ordinary scan. The 5/7-only A398769 bound does not apply to the mixed
 3/9 branch.
 
+## Latest A277439 continuation
+
+This pass began at checkpoint `2a695d6f` and preserves the parallel
+checkpoint `a226a7a2` received before saving. It adds reviewed written
+proofs and exact independent checks. **The original theorem remains open.**
+The nine existing Lean modules and the original verification interval are
+unchanged. The [current state](a277439/RESEARCH_STATE.md) records the complete
+scope and the [coordinating review](a277439/continuation_review/README.md)
+records the proof audits.
+
+In the integral multiplicative basis `2,c(r)` for odd primes r, the new
+[square-coordinate theorem](a277439/unit_constraint_track/PRIME_BASIS_SQUARE.md)
+proves that the `c(p)`-coordinate of `D(p^3)` is in `{2,3}`, and that of
+`D(p^2*q)` is in `{3,4}` for odd primes q<p. These positive coordinates
+exclude an original root with one of those neighbors when the other
+neighbor is **prime or semiprime**, including a prime square. The latter
+case extends the earlier prime-opposite families. The independent audit
+includes literal rational reconstruction, and the proof handles prime
+stops in its contracted recurrence explicitly.
+
+An [exact support reconstruction](a277439/unit_constraint_track/README.md)
+uses the composite children to recover their owning neighboring divisor
+ideals and the unique required prime completion. Together with the new
+families, it rules out a non-twin even unit support with at most one
+composite child. With exactly two, only a `p^4` branch or a `p*q^2` branch
+with q<p remains, opposite a prime or semiprime. These forms remain open
+in general.
+
+The [seven-band theorem](a277439/odd_root_pair_track/band_extension_review.md)
+classifies all coordinate cancellation under `p>=11`, `M<7p`, and
+`n+1<p^2`, where M is the largest actual child of an even root. Zero
+total coordinate means either no individually nonzero child or exactly
+the same-branch pair `{2p+epsilon,6p+3*epsilon}`, epsilon=+/-1, with
+coordinates -1,+1. The exact H2 example n=568 shows why this exception
+is necessary. The pair cancels one coordinate and is not a rational
+unit.
+
+The continuation also certifies failures that prevent overstating these
+results. The unrestricted odd-root residual sign reverses at `3^9`;
+that example is H1 and does not settle H2-only positivity. Both own
+prime-basis coordinates vanish at the saved branch `373649*1933^2`, so
+changing basis does not prove unrestricted own-prime detection. Finally,
+`c(3)c(5)c(7)c(15)=(15/32)^2` refutes generic nonsquareness for odd
+divisor-closed products. The actual H2 squareclass-span candidate is
+still explicitly unproved. These results and their limits are preserved
+in the [odd-root](a277439/odd_root_pair_track/README.md),
+[own-basis](a277439/unit_constraint_track/OWN_BASIS_LIMIT.md), and
+[squareclass](a277439/squareclass_global_track/README.md) notes.
+
 ## Most promising mathematical development
 
-### Latest continuation: exact source and divisor-closure reductions
+### Parallel continuation retained: exact source and divisor-closure reductions
 
 The [current research state](a277439/RESEARCH_STATE.md) records the latest
 reviewed deductions and their remaining obligations. The nine checked Lean

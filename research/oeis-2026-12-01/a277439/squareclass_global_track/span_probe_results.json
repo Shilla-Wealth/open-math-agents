@@ -1,0 +1,834 @@
+{
+  "prefix": {
+    "last_root": 2000,
+    "H2_non_twin_count": 263,
+    "tested_roots": [
+      10,
+      17,
+      26,
+      28,
+      31,
+      44,
+      46,
+      49,
+      55,
+      62,
+      71,
+      74,
+      80,
+      82,
+      97,
+      99,
+      104,
+      106,
+      126,
+      127,
+      136,
+      148,
+      161,
+      164,
+      166,
+      174,
+      181,
+      190,
+      194,
+      196,
+      197,
+      199,
+      209,
+      224,
+      226,
+      230,
+      232,
+      241,
+      242,
+      244,
+      251,
+      272,
+      274,
+      276,
+      287,
+      307,
+      314,
+      316,
+      337,
+      339,
+      350,
+      351,
+      352,
+      358,
+      362,
+      374,
+      379,
+      384,
+      391,
+      398,
+      400,
+      417,
+      419,
+      430,
+      440,
+      441,
+      442,
+      449,
+      456,
+      458,
+      460,
+      485,
+      508,
+      511,
+      524,
+      540,
+      545,
+      551,
+      562,
+      568,
+      571,
+      576,
+      577,
+      586,
+      594,
+      599,
+      606,
+      620,
+      626,
+      645,
+      647,
+      649,
+      662,
+      664,
+      674,
+      676,
+      685,
+      692,
+      701,
+      703,
+      721,
+      727,
+      728,
+      734,
+      740,
+      742,
+      749,
+      758,
+      760,
+      769,
+      781,
+      783,
+      799,
+      820,
+      824,
+      826,
+      846,
+      854,
+      856,
+      876,
+      881,
+      883,
+      911,
+      919,
+      930,
+      936,
+      946,
+      951,
+      967,
+      968,
+      970,
+      976,
+      987,
+      989,
+      991,
+      1013,
+      1014,
+      1022,
+      1025,
+      1030,
+      1034,
+      1052,
+      1055,
+      1057,
+      1070,
+      1079,
+      1084,
+      1086,
+      1088,
+      1090,
+      1101,
+      1103,
+      1104,
+      1121,
+      1124,
+      1126,
+      1128,
+      1130,
+      1151,
+      1154,
+      1172,
+      1177,
+      1182,
+      1189,
+      1214,
+      1216,
+      1217,
+      1224,
+      1236,
+      1241,
+      1249,
+      1275,
+      1276,
+      1288,
+      1301,
+      1304,
+      1306,
+      1308,
+      1310,
+      1322,
+      1351,
+      1366,
+      1374,
+      1376,
+      1405,
+      1407,
+      1422,
+      1424,
+      1426,
+      1427,
+      1429,
+      1444,
+      1446,
+      1448,
+      1450,
+      1451,
+      1457,
+      1471,
+      1480,
+      1481,
+      1484,
+      1486,
+      1494,
+      1519,
+      1520,
+      1522,
+      1548,
+      1565,
+      1567,
+      1572,
+      1574,
+      1580,
+      1582,
+      1596,
+      1611,
+      1614,
+      1616,
+      1618,
+      1626,
+      1664,
+      1665,
+      1666,
+      1673,
+      1681,
+      1682,
+      1700,
+      1701,
+      1724,
+      1735,
+      1749,
+      1754,
+      1784,
+      1786,
+      1793,
+      1799,
+      1812,
+      1814,
+      1846,
+      1849,
+      1860,
+      1861,
+      1862,
+      1871,
+      1874,
+      1876,
+      1880,
+      1886,
+      1888,
+      1891,
+      1912,
+      1921,
+      1923,
+      1934,
+      1937,
+      1952,
+      1954,
+      1977,
+      1979,
+      1988,
+      1994,
+      1996,
+      1999,
+      2000
+    ],
+    "span_membership_failures": [],
+    "scope": "Evidence on an existing prefix only; no universal claim",
+    "H1_failure": {
+      "n": 11,
+      "S": [
+        120,
+        1
+      ],
+      "class_primes": [
+        2,
+        3,
+        5
+      ],
+      "equals_neighbor_class_sum": true
+    },
+    "two_coordinate_separator": {
+      "n": 26,
+      "S": [
+        27,
+        32
+      ],
+      "S_class_primes": [
+        2,
+        3
+      ],
+      "source_classes": [
+        [],
+        [
+          2,
+          13
+        ],
+        [
+          3
+        ]
+      ],
+      "character_primes": [
+        2,
+        13
+      ]
+    }
+  },
+  "source_square_family": {
+    "declared_parameters": [
+      5,
+      7,
+      13,
+      19,
+      31,
+      43,
+      61,
+      73,
+      103,
+      109,
+      139,
+      151
+    ],
+    "scope": "Twelve fixed structured targets, not a parameter or interval search",
+    "records": [
+      {
+        "L": 5,
+        "n": 244,
+        "H2": true,
+        "ordinary_divisor_source_classes": [
+          [],
+          []
+        ],
+        "source_nodes": 18,
+        "S_squareclass_prime_count": 6,
+        "first_S_class_primes": [
+          2,
+          3,
+          11,
+          13,
+          17,
+          41
+        ],
+        "root_integer_classes": [
+          [
+            3
+          ],
+          [
+            61
+          ],
+          [
+            5
+          ]
+        ],
+        "separating_prime": 2,
+        "outside_three_source_span": true
+      },
+      {
+        "L": 7,
+        "n": 846,
+        "H2": true,
+        "ordinary_divisor_source_classes": [
+          [],
+          []
+        ],
+        "source_nodes": 31,
+        "S_squareclass_prime_count": 9,
+        "first_S_class_primes": [
+          2,
+          3,
+          5,
+          11,
+          13,
+          17,
+          31,
+          43,
+          61
+        ],
+        "root_integer_classes": [
+          [
+            5
+          ],
+          [
+            2,
+            47
+          ],
+          [
+            7
+          ]
+        ],
+        "separating_prime": 3,
+        "outside_three_source_span": true
+      },
+      {
+        "L": 13,
+        "n": 6876,
+        "H2": true,
+        "ordinary_divisor_source_classes": [
+          [],
+          []
+        ],
+        "source_nodes": 71,
+        "S_squareclass_prime_count": 15,
+        "first_S_class_primes": [
+          2,
+          3,
+          5,
+          11,
+          17,
+          29,
+          43,
+          53,
+          59,
+          67,
+          79,
+          137
+        ],
+        "root_integer_classes": [
+          [
+            11
+          ],
+          [
+            191
+          ],
+          [
+            13
+          ]
+        ],
+        "separating_prime": 2,
+        "outside_three_source_span": true
+      },
+      {
+        "L": 19,
+        "n": 23274,
+        "H2": true,
+        "ordinary_divisor_source_classes": [
+          [],
+          []
+        ],
+        "source_nodes": 132,
+        "S_squareclass_prime_count": 27,
+        "first_S_class_primes": [
+          13,
+          17,
+          19,
+          23,
+          29,
+          31,
+          37,
+          41,
+          43,
+          53,
+          61,
+          67
+        ],
+        "root_integer_classes": [
+          [
+            17
+          ],
+          [
+            2,
+            3,
+            431
+          ],
+          [
+            19
+          ]
+        ],
+        "separating_prime": 13,
+        "outside_three_source_span": true
+      },
+      {
+        "L": 31,
+        "n": 107910,
+        "H2": true,
+        "ordinary_divisor_source_classes": [
+          [],
+          []
+        ],
+        "source_nodes": 113,
+        "S_squareclass_prime_count": 20,
+        "first_S_class_primes": [
+          2,
+          3,
+          11,
+          17,
+          19,
+          41,
+          43,
+          53,
+          59,
+          61,
+          101,
+          139
+        ],
+        "root_integer_classes": [
+          [
+            29
+          ],
+          [
+            2,
+            5,
+            11,
+            109
+          ],
+          [
+            31
+          ]
+        ],
+        "separating_prime": 3,
+        "outside_three_source_span": true
+      },
+      {
+        "L": 43,
+        "n": 296226,
+        "H2": true,
+        "ordinary_divisor_source_classes": [
+          [],
+          []
+        ],
+        "source_nodes": 305,
+        "S_squareclass_prime_count": 52,
+        "first_S_class_primes": [
+          3,
+          7,
+          17,
+          19,
+          23,
+          37,
+          43,
+          59,
+          61,
+          67,
+          73,
+          79
+        ],
+        "root_integer_classes": [
+          [
+            41
+          ],
+          [
+            2,
+            7,
+            2351
+          ],
+          [
+            43
+          ]
+        ],
+        "separating_prime": 3,
+        "outside_three_source_span": true
+      },
+      {
+        "L": 61,
+        "n": 863820,
+        "H2": true,
+        "ordinary_divisor_source_classes": [
+          [],
+          []
+        ],
+        "source_nodes": 448,
+        "S_squareclass_prime_count": 68,
+        "first_S_class_primes": [
+          7,
+          11,
+          13,
+          17,
+          23,
+          37,
+          53,
+          59,
+          67,
+          71,
+          79,
+          97
+        ],
+        "root_integer_classes": [
+          [
+            59
+          ],
+          [
+            5,
+            4799
+          ],
+          [
+            61
+          ]
+        ],
+        "separating_prime": 7,
+        "outside_three_source_span": true
+      },
+      {
+        "L": 73,
+        "n": 1492776,
+        "H2": true,
+        "ordinary_divisor_source_classes": [
+          [],
+          []
+        ],
+        "source_nodes": 613,
+        "S_squareclass_prime_count": 108,
+        "first_S_class_primes": [
+          2,
+          5,
+          11,
+          13,
+          17,
+          19,
+          29,
+          37,
+          41,
+          59,
+          61,
+          73
+        ],
+        "root_integer_classes": [
+          [
+            71
+          ],
+          [
+            2,
+            3,
+            6911
+          ],
+          [
+            73
+          ]
+        ],
+        "separating_prime": 5,
+        "outside_three_source_span": true
+      },
+      {
+        "L": 103,
+        "n": 4244526,
+        "H2": true,
+        "ordinary_divisor_source_classes": [
+          [],
+          []
+        ],
+        "source_nodes": 930,
+        "S_squareclass_prime_count": 126,
+        "first_S_class_primes": [
+          3,
+          5,
+          7,
+          17,
+          19,
+          29,
+          47,
+          53,
+          59,
+          61,
+          97,
+          101
+        ],
+        "root_integer_classes": [
+          [
+            101
+          ],
+          [
+            2,
+            11,
+            13,
+            17,
+            97
+          ],
+          [
+            103
+          ]
+        ],
+        "separating_prime": 3,
+        "outside_three_source_span": true
+      },
+      {
+        "L": 109,
+        "n": 5038524,
+        "H2": true,
+        "ordinary_divisor_source_classes": [
+          [],
+          []
+        ],
+        "source_nodes": 914,
+        "S_squareclass_prime_count": 138,
+        "first_S_class_primes": [
+          3,
+          11,
+          13,
+          17,
+          23,
+          29,
+          41,
+          47,
+          53,
+          59,
+          61,
+          67
+        ],
+        "root_integer_classes": [
+          [
+            107
+          ],
+          [
+            15551
+          ],
+          [
+            109
+          ]
+        ],
+        "separating_prime": 3,
+        "outside_three_source_span": true
+      },
+      {
+        "L": 139,
+        "n": 10511874,
+        "H2": true,
+        "ordinary_divisor_source_classes": [
+          [],
+          []
+        ],
+        "source_nodes": 1063,
+        "S_squareclass_prime_count": 130,
+        "first_S_class_primes": [
+          2,
+          17,
+          29,
+          41,
+          43,
+          53,
+          59,
+          73,
+          101,
+          103,
+          107,
+          109
+        ],
+        "root_integer_classes": [
+          [
+            137
+          ],
+          [
+            2,
+            23,
+            25391
+          ],
+          [
+            139
+          ]
+        ],
+        "separating_prime": 17,
+        "outside_three_source_span": true
+      },
+      {
+        "L": 151,
+        "n": 13499550,
+        "H2": true,
+        "ordinary_divisor_source_classes": [
+          [],
+          []
+        ],
+        "source_nodes": 1384,
+        "S_squareclass_prime_count": 200,
+        "first_S_class_primes": [
+          7,
+          13,
+          29,
+          37,
+          41,
+          53,
+          59,
+          61,
+          67,
+          71,
+          79,
+          89
+        ],
+        "root_integer_classes": [
+          [
+            149
+          ],
+          [
+            2,
+            131,
+            229
+          ],
+          [
+            151
+          ]
+        ],
+        "separating_prime": 7,
+        "outside_three_source_span": true
+      }
+    ]
+  },
+  "generic_closed_set_failure": {
+    "indices": [
+      3,
+      5,
+      7,
+      15
+    ],
+    "closed_under_proper_divisors_above_one": true,
+    "c_values": [
+      [
+        "3",
+        "2"
+      ],
+      [
+        "5",
+        "6"
+      ],
+      [
+        "7",
+        "24"
+      ],
+      [
+        "135",
+        "224"
+      ]
+    ],
+    "product": [
+      225,
+      1024
+    ],
+    "square_root": [
+      15,
+      32
+    ],
+    "scope": "Refutes generic odd divisor-closed nonsquareness, not the original conjecture"
+  },
+  "universal_span_candidate": "UNPROVED",
+  "original_A277439": "UNPROVED; no counterexample found"
+}

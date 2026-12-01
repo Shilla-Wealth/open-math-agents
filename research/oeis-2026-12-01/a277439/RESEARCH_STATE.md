@@ -4,7 +4,154 @@ Updated 1 December 2026. **The original conjecture remains unsolved.**
 The objective is its exact canonical Lean statement, or a checked
 counterexample. None of the partial results below constitutes completion.
 
-## Current continuation: all-source identities and actual divisor closure
+## Current continuation: prime-basis families and exact seven-band cancellation
+
+This continuation starts from remote checkpoint
+`2a695d6f3619d79e154454d935017e0c58130d8f` and preserves its work.
+Before saving, the concurrent remote checkpoint `a226a7a2` was read
+and integrated in full. It is retained in the next section, including its
+external-example attribution and corrected joint-2/3 limitation. This pass
+adds independently reviewed written theorems, exact failure certificates,
+and reproducible targeted computations. The nine existing
+Lean modules are unchanged; no tenth module or new Lean build is claimed.
+The original conjecture and its unrestricted H2 cancellation gap remain
+open. No original-conjecture verification interval was extended.
+
+### New prime-basis obstruction, including semiprime opposite neighbors
+
+In the previously proved integral multiplicative basis `2,c(r)` for odd
+primes `r`, let `B_p` be the additive coordinate of `c(p)`. For every odd
+prime `p`, the new complete path argument proves
+
+    B_p(c(p^2)) in {1,2},
+    B_p(D(p^3)) in {2,3}.
+
+For distinct odd primes `q<p`, it also proves
+
+    B_p(c(p*q))=1,
+    B_p(D(p^2*q)) in {3,4}.
+
+Consequently an original input is excluded when one neighbor is `p^3`,
+or `p^2*q` with `q<p`, and the opposite neighbor is **prime or semiprime**.
+A prime-square opposite neighbor contributes its prime-index term once.
+This extends the earlier prime-opposite families: the other branch's
+prime-index basis columns have zero `B_p` coordinate even when their
+ordinary p-valuations do not vanish.
+
+The contracted basis recurrence has extra positive factor-prime edges.
+Their affine defect is at least two, so the square endpoint allows only
+one possible original quotient-two path. A prime-index intermediate
+node, including the starting child, stops this path. The p=3 prime cut
+and the Mersenne-exponent parity give the sharp set `{1,2}`. These guards
+are essential. See `unit_constraint_track/PRIME_BASIS_SQUARE.md`, the
+separate `squareclass_global_track/PRIME_BASIS_SQUARE_REVIEW.md`, and
+`continuation_review/README.md`. Independent literal fractions and prime
+column elimination agree on six fixed square boundaries and eleven
+original-root certificates; the general proof does not rely on those tests.
+
+### Equality-dependent reconstruction of actual supports
+
+For an even-root unit candidate, the set C of composite children fixes
+every prime-index coefficient uniquely through the integral basis.
+It must have zero residual height, and every forced prime coefficient
+must be 0 or 1; primes dividing a member of C must have coefficient 1.
+The gcd-connected components of C reconstruct the composite-bearing
+neighbors: a prime-power component with lcm L gives `m=p*L`, while
+a component with at least two prime factors gives `m=L`. Each component
+must equal the full set of proper composite divisors of its recovered m.
+The proof then classifies the possible remaining prime or semiprime
+branch and enforces the gap of exactly two. A nonempty C determines at
+most two possible original roots. See `unit_constraint_track/README.md`.
+
+The new basis families exclude every even non-twin unit support with at
+most one composite child. If there are exactly two composite children,
+the only remaining forms are one branch `p^4` or `p*q^2` with `q<p`,
+opposite a prime or semiprime. Neither remaining form is excluded in
+general. This is a necessary structural reduction, not a descent to a
+smaller original unit root.
+
+The focused `prime_fourth_basis_track/` follow-up proves that no
+contracted path from a proper divisor of `p^3+/-1` can reach a terminal
+divisible by p^2. Every surviving terminal source therefore has
+p-valuation one. Its exact endpoint restrictions still permit signed
+interior paths and prime stops. The remaining scalar equation is
+`B_p(D(p^3-1))+B_p(D(p^3+1))=4+B_p(c(p^2))`; it has not been ruled out.
+Eight predeclared parameters supplied no zero, and the test set was not
+enlarged. This does not exclude the p^4 branch.
+
+### The seven-band exception is completely classified
+
+Let n>2 be even, A its actual child set, M its maximum, and p>=11 prime.
+If `M<7p` and `n+1<p^2`, then `v_p(S(n))=0` exactly when the set of
+selected children with nonzero individual p-coordinate is empty, or is
+
+    {2p+epsilon, 6p+3*epsilon},  epsilon in {-1,1}.
+
+In the latter case both belong to the same neighbor and their coordinates
+are -1,+1. This is the precise correction to a false extension of the
+previous five-band empty-support rule. At the actual H2 input n=568,
+the children 63 and 189 cancel at p=31, with every other child having
+zero 31-coordinate, yet
+
+    S(568)=223090659596439693513/11032761073664000000 != 1.
+
+The classification proves a uniform zero-coordinate family
+`v_p(S(9(2p+/-1)+/-1))=0` for all primes p>=19. It does not make that
+rational denominator a unit. For a hypothetical unit with composite
+M>=2403, the classification applies automatically to every prime p>M/7:
+a selected `2p+/-1` must bring its selected triple, and the other listed
+nonzero positions are forbidden. The proof retains all aliases and
+sources and checks every cofactor bound at p=11. Two independent reviews
+accept it; see `odd_root_pair_track/band_extension_review.md` and
+`unit_constraint_track/ADJACENT_TRACK_REVIEWS.md`.
+
+### Newly checked limitations of the alternative coordinates
+
+The unrestricted odd-root residual sign fails at `n=3^9=19683`:
+`T(c(n))=10`, `T(D(n-1))=-234`, and `T(D(n+1))=233`, hence
+`T(S(n))=-1`. Independent Fraction-first computation agrees. This is
+H1, not H2. The local rules fail too: `T(c(2170))=-3` and
+`T(c(165)c(330))=-13`. Both local patterns embed into actual odd H2
+parents using even L in the existing cubic construction. The full
+parent products were not evaluated. Five explicitly motivated H2
+square-family tests remain positive, so H2-only full-pair positivity
+is still unproved and is not refuted by these examples. The exact
+unresolved paired inequality is in `odd_root_pair_track/README.md`.
+
+Changing to the prime basis does not restore unrestricted simultaneous
+own-prime survival. At the saved branch
+`m=373649*1933^2=1396135378361`, both own basis coordinates vanish:
+the rows at children `[q,p,q^2,pq]` are `[0,1,-2,1]` and `[1,0,2,-3]`.
+A separately implemented exact recurrence confirms them. This does
+not give a unit, nor an original-root counterexample; both possible
+opposite neighbors here have more than two prime factors with multiplicity.
+At the previously saved prime-opposite H2 example
+`(p,q)=(1622617,6977)`, the new own coordinates are `(0,4)`, so the
+second basis coordinate detects it. See `unit_constraint_track/OWN_BASIS_LIMIT.md`.
+That note also proves `B_p(D(p*q^2))=0` whenever odd primes q<p satisfy
+`q^2=10p-1`. In that parameter family the lower opposite neighbor
+`p*q^2-2=(q-2)(q+2)(q^2+5)/10` always has at least three prime factors
+with multiplicity. No infinitude of prime parameter pairs is asserted.
+
+The full squareclass route has a valid Frobenius identity for the proper
+divisor operator, but this operator does not commute with the neighboring
+shift. A generic odd divisor-closed nonsquare claim is false:
+`c(3)c(5)c(7)c(15)=(15/32)^2`. The stronger root-specific candidate that
+`[S(n)]` lies outside the F2-span of `[n-1],[n],[n+1]` throughout H2
+remains unproved. Its frozen evidence covers 263 H2 non-twins in the
+already available prefix through 2000 and declared structured targets.
+Prior large-target nonsquareness is explicitly identified as old work.
+See `squareclass_global_track/README.md`; no twin-prime infinitude or
+general parity descent is assumed.
+
+The complete coordinating review and fixed exact reproductions are in
+`continuation_review/`. The new restrictions still leave the central
+obligation: prove that the full coordinate vector of every nonempty
+actual H2 neighboring-divisor product cannot vanish, or exhibit an exact
+independently checked vanishing product. No such completion is claimed.
+
+
+## Parallel continuation retained: all-source identities and actual divisor closure
 
 This continuation adds reviewed written theorems and independently
 audited exact certificates. **The nine checked Lean modules are unchanged.**
@@ -94,7 +241,10 @@ such supports, not a contradiction or an argument for odd roots.
 
 Own prime-c-basis signs also fail: at n=2400 the only own coefficient
 is -2, and at n=4720 all three are negative. The weaker assertion
-that some own basis coefficient is nonzero remains unproved. The
+that some own basis coefficient is nonzero was left unproved by this
+parallel pass. The later branch-only counterexample in
+`unit_constraint_track/OWN_BASIS_LIMIT.md` refutes the generic ideal
+version; the full actual-H2 version is not decided by that example. The
 existing table of 1832 odd composite neighbors through 5001 has no
 all-zero own-basis example. Two targeted large audits in
 `prime_basis_targeted_continuation/` give own basis coordinates (0,4)

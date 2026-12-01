@@ -1,0 +1,287 @@
+{
+  "scope": "Four pre-existing own-prime-cancellation branches plus the separate saved 3^9 family (ordinary own coordinate 119), six fixed small algorithm comparisons, and the frozen inconclusive 19-prime diagnostic through 71; no general survival claim.",
+  "crosschecks": [
+    {
+      "p": 3,
+      "n": 9,
+      "coefficient": 2
+    },
+    {
+      "p": 5,
+      "n": 25,
+      "coefficient": 2
+    },
+    {
+      "p": 7,
+      "n": 49,
+      "coefficient": 2
+    },
+    {
+      "p": 7,
+      "n": 343,
+      "coefficient": -5
+    },
+    {
+      "p": 17,
+      "n": 289,
+      "coefficient": 2
+    },
+    {
+      "p": 17,
+      "n": 4913,
+      "coefficient": 0
+    }
+  ],
+  "power_cases": [
+    {
+      "p": 7,
+      "k": 4,
+      "m": 2401,
+      "terms": [
+        1,
+        2,
+        -5
+      ],
+      "sum": -2,
+      "composite_or_prime_value_states": 36,
+      "source_prime_states": 8,
+      "saved_case_kind": "prior independently verified ordinary own-prime cancellation"
+    },
+    {
+      "p": 17,
+      "k": 6,
+      "m": 24137569,
+      "terms": [
+        1,
+        2,
+        0,
+        21,
+        -183
+      ],
+      "sum": -159,
+      "composite_or_prime_value_states": 1146,
+      "source_prime_states": 106,
+      "saved_case_kind": "prior independently verified ordinary own-prime cancellation"
+    },
+    {
+      "p": 3,
+      "k": 9,
+      "m": 19683,
+      "terms": [
+        1,
+        2,
+        3,
+        6,
+        3,
+        16,
+        -15,
+        77
+      ],
+      "sum": 93,
+      "composite_or_prime_value_states": 120,
+      "source_prime_states": 18,
+      "saved_case_kind": "separate saved power family; ordinary own coordinate 119"
+    },
+    {
+      "p": 953,
+      "k": 4,
+      "m": 824843587681,
+      "terms": [
+        1,
+        2,
+        -11
+      ],
+      "sum": -8,
+      "composite_or_prime_value_states": 14333,
+      "source_prime_states": 907,
+      "saved_case_kind": "prior independently verified ordinary own-prime cancellation"
+    },
+    {
+      "p": 4327,
+      "k": 4,
+      "m": 350548070339041,
+      "terms": [
+        1,
+        2,
+        -46
+      ],
+      "sum": -43,
+      "composite_or_prime_value_states": 78868,
+      "source_prime_states": 4156,
+      "saved_case_kind": "prior independently verified ordinary own-prime cancellation"
+    }
+  ],
+  "frozen_fourth_power_diagnostic": [
+    {
+      "p": 3,
+      "terms": [
+        1,
+        2,
+        3
+      ],
+      "sum": 6
+    },
+    {
+      "p": 5,
+      "terms": [
+        1,
+        2,
+        1
+      ],
+      "sum": 4
+    },
+    {
+      "p": 7,
+      "terms": [
+        1,
+        2,
+        -5
+      ],
+      "sum": -2
+    },
+    {
+      "p": 11,
+      "terms": [
+        1,
+        2,
+        -1
+      ],
+      "sum": 2
+    },
+    {
+      "p": 13,
+      "terms": [
+        1,
+        2,
+        -7
+      ],
+      "sum": -4
+    },
+    {
+      "p": 17,
+      "terms": [
+        1,
+        2,
+        0
+      ],
+      "sum": 3
+    },
+    {
+      "p": 19,
+      "terms": [
+        1,
+        2,
+        2
+      ],
+      "sum": 5
+    },
+    {
+      "p": 23,
+      "terms": [
+        1,
+        2,
+        2
+      ],
+      "sum": 5
+    },
+    {
+      "p": 29,
+      "terms": [
+        1,
+        2,
+        -19
+      ],
+      "sum": -16
+    },
+    {
+      "p": 31,
+      "terms": [
+        1,
+        2,
+        -4
+      ],
+      "sum": -1
+    },
+    {
+      "p": 37,
+      "terms": [
+        1,
+        2,
+        -1
+      ],
+      "sum": 2
+    },
+    {
+      "p": 41,
+      "terms": [
+        1,
+        2,
+        -12
+      ],
+      "sum": -9
+    },
+    {
+      "p": 43,
+      "terms": [
+        1,
+        2,
+        0
+      ],
+      "sum": 3
+    },
+    {
+      "p": 47,
+      "terms": [
+        1,
+        2,
+        4
+      ],
+      "sum": 7
+    },
+    {
+      "p": 53,
+      "terms": [
+        1,
+        2,
+        -5
+      ],
+      "sum": -2
+    },
+    {
+      "p": 59,
+      "terms": [
+        1,
+        2,
+        -13
+      ],
+      "sum": -10
+    },
+    {
+      "p": 61,
+      "terms": [
+        1,
+        2,
+        -6
+      ],
+      "sum": -3
+    },
+    {
+      "p": 67,
+      "terms": [
+        1,
+        2,
+        -13
+      ],
+      "sum": -10
+    },
+    {
+      "p": 71,
+      "terms": [
+        1,
+        2,
+        -68
+      ],
+      "sum": -65
+    }
+  ]
+}

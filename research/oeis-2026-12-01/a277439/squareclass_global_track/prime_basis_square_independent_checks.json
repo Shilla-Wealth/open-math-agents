@@ -1,0 +1,150 @@
+{
+  "method": "literal Fraction recurrence and literal descending prime-column elimination",
+  "scope": "Six fixed square boundaries and eleven fixed actual roots; no search",
+  "all_match_reviewed_certificate": true,
+  "squares": [
+    {
+      "p": 3,
+      "lower_coordinate": 0,
+      "upper_coordinate": 0,
+      "square_coefficient": 2,
+      "cube_D_coefficient": 3
+    },
+    {
+      "p": 5,
+      "lower_coordinate": 0,
+      "upper_coordinate": 0,
+      "square_coefficient": 2,
+      "cube_D_coefficient": 3
+    },
+    {
+      "p": 7,
+      "lower_coordinate": 0,
+      "upper_coordinate": 0,
+      "square_coefficient": 2,
+      "cube_D_coefficient": 3
+    },
+    {
+      "p": 11,
+      "lower_coordinate": 0,
+      "upper_coordinate": 0,
+      "square_coefficient": 2,
+      "cube_D_coefficient": 3
+    },
+    {
+      "p": 31,
+      "lower_coordinate": 0,
+      "upper_coordinate": 0,
+      "square_coefficient": 2,
+      "cube_D_coefficient": 3
+    },
+    {
+      "p": 127,
+      "lower_coordinate": 0,
+      "upper_coordinate": 0,
+      "square_coefficient": 2,
+      "cube_D_coefficient": 3
+    }
+  ],
+  "roots": [
+    {
+      "n": 26,
+      "p": 3,
+      "basis_coordinate": 3,
+      "S_fraction": [
+        "27",
+        "32"
+      ]
+    },
+    {
+      "n": 124,
+      "p": 5,
+      "basis_coordinate": 3,
+      "S_fraction": [
+        "11275",
+        "41221619712"
+      ]
+    },
+    {
+      "n": 342,
+      "p": 7,
+      "basis_coordinate": 3,
+      "S_fraction": [
+        "1520519",
+        "203843174400000"
+      ]
+    },
+    {
+      "n": 1330,
+      "p": 11,
+      "basis_coordinate": 3,
+      "S_fraction": [
+        "5089813796584517",
+        "50090915147281269558117138432000000"
+      ]
+    },
+    {
+      "n": 1332,
+      "p": 11,
+      "basis_coordinate": 3,
+      "S_fraction": [
+        "65001079",
+        "41584502280523087872000"
+      ]
+    },
+    {
+      "n": 74,
+      "p": 5,
+      "basis_coordinate": 4,
+      "S_fraction": [
+        "5625",
+        "851968"
+      ]
+    },
+    {
+      "n": 76,
+      "p": 5,
+      "basis_coordinate": 4,
+      "S_fraction": [
+        "9625",
+        "54525952"
+      ]
+    },
+    {
+      "n": 146,
+      "p": 7,
+      "basis_coordinate": 4,
+      "S_fraction": [
+        "18473",
+        "3604480000"
+      ]
+    },
+    {
+      "n": 246,
+      "p": 7,
+      "basis_coordinate": 4,
+      "S_fraction": [
+        "157339",
+        "3947231969280"
+      ]
+    },
+    {
+      "n": 362,
+      "p": 11,
+      "basis_coordinate": 4,
+      "S_fraction": [
+        "112106137",
+        "10689314606284800000"
+      ]
+    },
+    {
+      "n": 364,
+      "p": 11,
+      "basis_coordinate": 4,
+      "S_fraction": [
+        "57286236007",
+        "75582113808467862591897600"
+      ]
+    }
+  ]
+}

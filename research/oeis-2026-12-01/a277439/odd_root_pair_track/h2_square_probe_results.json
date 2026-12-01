@@ -1,0 +1,87 @@
+{
+  "status": "The restricted positive-sign candidate survives these five tests; no theorem follows.",
+  "definition": "T(2)=1 and T(c(p))=0 for every odd prime p",
+  "declared_k_values": [
+    27,
+    99,
+    711,
+    723,
+    19683
+  ],
+  "derivation": "H(p)=U(p-1)+U(p+1) for odd prime p; U(m)=sum_(proper d|m)t(d); t(n)=sum_p v_p(n)H(p)-U(n-1)-U(n+1).",
+  "cases": [
+    {
+      "k": 27,
+      "n": 1457,
+      "automatic_H2_bound": {
+        "prime_upper_bound": 28,
+        "square": 784,
+        "strict_threshold": 1458
+      },
+      "T_D_pair": [
+        167,
+        -131
+      ],
+      "T_S": 36
+    },
+    {
+      "k": 99,
+      "n": 19601,
+      "automatic_H2_bound": {
+        "prime_upper_bound": 100,
+        "square": 10000,
+        "strict_threshold": 19602
+      },
+      "T_D_pair": [
+        986,
+        -253
+      ],
+      "T_S": 733
+    },
+    {
+      "k": 711,
+      "n": 1011041,
+      "automatic_H2_bound": {
+        "prime_upper_bound": 712,
+        "square": 506944,
+        "strict_threshold": 1011042
+      },
+      "T_D_pair": [
+        13108,
+        -8875
+      ],
+      "T_S": 4233
+    },
+    {
+      "k": 723,
+      "n": 1045457,
+      "automatic_H2_bound": {
+        "prime_upper_bound": 724,
+        "square": 524176,
+        "strict_threshold": 1045458
+      },
+      "T_D_pair": [
+        7784,
+        -5068
+      ],
+      "T_S": 2716
+    },
+    {
+      "k": 19683,
+      "n": 774840977,
+      "automatic_H2_bound": {
+        "prime_upper_bound": 19684,
+        "square": 387459856,
+        "strict_threshold": 774840978
+      },
+      "T_D_pair": [
+        1088356,
+        -408370
+      ],
+      "T_S": 679986
+    }
+  ],
+  "term_dependency_states": 14340,
+  "prime_weight_dependency_states": 923,
+  "scope": "Exact scalar computations on five declared H2 roots; neither a prefix scan nor a full-rational noncancellation proof."
+}

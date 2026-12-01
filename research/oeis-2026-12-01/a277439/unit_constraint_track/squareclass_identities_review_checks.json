@@ -1,0 +1,41 @@
+{
+  "scope": "One divisor-closed square, one noncommutation witness, and the already saved L5 twin-square source example; no new parameters.",
+  "T": [
+    3,
+    5,
+    7,
+    15
+  ],
+  "T_product": [
+    "225",
+    "1024"
+  ],
+  "PLf6_LPf6": [
+    1,
+    0
+  ],
+  "twin_square_root": 244,
+  "ordinary_source_products": [
+    "59049",
+    "60025"
+  ],
+  "S_squareclass": [
+    2,
+    3,
+    11,
+    13,
+    17,
+    41
+  ],
+  "source_squareclasses": [
+    [
+      3
+    ],
+    [
+      61
+    ],
+    [
+      5
+    ]
+  ]
+}

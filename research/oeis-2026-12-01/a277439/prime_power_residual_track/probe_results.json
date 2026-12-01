@@ -1,0 +1,193 @@
+{
+  "definition": "T(2)=1 and T(c(p))=0 at every odd prime p",
+  "method": "well-founded scalar recurrence on required dependency closure",
+  "declared_parameters": [
+    [
+      3,
+      21
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      17,
+      5
+    ],
+    [
+      47,
+      3
+    ]
+  ],
+  "cases": [
+    {
+      "p": 3,
+      "exponents": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "term_residuals": [
+        0,
+        -2,
+        -6,
+        -19,
+        -2,
+        -123,
+        -75,
+        -311,
+        10,
+        -1732,
+        146,
+        -6718,
+        -4495,
+        -15368,
+        -62922,
+        -163374,
+        150676,
+        -499443,
+        252775,
+        -1453824,
+        103159
+      ],
+      "next_power_D_residuals": [
+        0,
+        -2,
+        -8,
+        -27,
+        -29,
+        -152,
+        -227,
+        -538,
+        -528,
+        -2260,
+        -2114,
+        -8832,
+        -13327,
+        -28695,
+        -91617,
+        -254991,
+        -104315,
+        -603758,
+        -350983,
+        -1804807,
+        -1701648
+      ]
+    },
+    {
+      "p": 5,
+      "exponents": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "term_residuals": [
+        0,
+        -8,
+        -17,
+        -88,
+        -220
+      ],
+      "next_power_D_residuals": [
+        0,
+        -8,
+        -25,
+        -113,
+        -333
+      ]
+    },
+    {
+      "p": 7,
+      "exponents": [
+        1,
+        2,
+        3
+      ],
+      "term_residuals": [
+        0,
+        -7,
+        -46
+      ],
+      "next_power_D_residuals": [
+        0,
+        -7,
+        -53
+      ]
+    },
+    {
+      "p": 17,
+      "exponents": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "term_residuals": [
+        0,
+        -29,
+        -146,
+        -2174,
+        -5417
+      ],
+      "next_power_D_residuals": [
+        0,
+        -29,
+        -175,
+        -2349,
+        -7766
+      ]
+    },
+    {
+      "p": 47,
+      "exponents": [
+        1,
+        2,
+        3
+      ],
+      "term_residuals": [
+        0,
+        -261,
+        -2059
+      ],
+      "next_power_D_residuals": [
+        0,
+        -261,
+        -2320
+      ]
+    }
+  ],
+  "positive_term_failure": {
+    "p": 3,
+    "j": 9,
+    "m": 19683,
+    "T_c": 10
+  },
+  "memoized_term_count": 37824,
+  "elapsed_seconds": 0.6958280569997441,
+  "scope": "Selected prime-power families only; no original-conjecture scan and no universal sign claimed."
+}

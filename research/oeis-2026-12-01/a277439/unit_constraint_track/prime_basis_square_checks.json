@@ -1,0 +1,617 @@
+{
+  "scope": "Six declared square boundaries and eleven declared original roots; exact rational reconstruction and complete integral-basis reduction; no interval scan.",
+  "squares": [
+    {
+      "p": 3,
+      "candidate_chain": [
+        5
+      ],
+      "chain_prime_nodes": [
+        5
+      ],
+      "sides": [
+        {
+          "R": 8,
+          "proper_divisors": [
+            2,
+            4
+          ],
+          "nonzero_children": {},
+          "coordinate": 0
+        },
+        {
+          "R": 10,
+          "proper_divisors": [
+            2,
+            5
+          ],
+          "nonzero_children": {},
+          "coordinate": 0
+        }
+      ],
+      "square_coefficient": 2,
+      "cube_D_coefficient": 3,
+      "square_fraction_bits": [
+        5,
+        6
+      ]
+    },
+    {
+      "p": 5,
+      "candidate_chain": [],
+      "chain_prime_nodes": [],
+      "sides": [
+        {
+          "R": 24,
+          "proper_divisors": [
+            2,
+            3,
+            4,
+            6,
+            8,
+            12
+          ],
+          "nonzero_children": {},
+          "coordinate": 0
+        },
+        {
+          "R": 26,
+          "proper_divisors": [
+            2,
+            13
+          ],
+          "nonzero_children": {},
+          "coordinate": 0
+        }
+      ],
+      "square_coefficient": 2,
+      "cube_D_coefficient": 3,
+      "square_fraction_bits": [
+        8,
+        15
+      ]
+    },
+    {
+      "p": 7,
+      "candidate_chain": [
+        13,
+        25
+      ],
+      "chain_prime_nodes": [
+        13
+      ],
+      "sides": [
+        {
+          "R": 48,
+          "proper_divisors": [
+            2,
+            3,
+            4,
+            6,
+            8,
+            12,
+            16,
+            24
+          ],
+          "nonzero_children": {},
+          "coordinate": 0
+        },
+        {
+          "R": 50,
+          "proper_divisors": [
+            2,
+            5,
+            10,
+            25
+          ],
+          "nonzero_children": {},
+          "coordinate": 0
+        }
+      ],
+      "square_coefficient": 2,
+      "cube_D_coefficient": 3,
+      "square_fraction_bits": [
+        7,
+        19
+      ]
+    },
+    {
+      "p": 11,
+      "candidate_chain": [],
+      "chain_prime_nodes": [],
+      "sides": [
+        {
+          "R": 120,
+          "proper_divisors": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            10,
+            12,
+            15,
+            20,
+            24,
+            30,
+            40,
+            60
+          ],
+          "nonzero_children": {},
+          "coordinate": 0
+        },
+        {
+          "R": 122,
+          "proper_divisors": [
+            2,
+            61
+          ],
+          "nonzero_children": {},
+          "coordinate": 0
+        }
+      ],
+      "square_coefficient": 2,
+      "cube_D_coefficient": 3,
+      "square_fraction_bits": [
+        16,
+        45
+      ]
+    },
+    {
+      "p": 31,
+      "candidate_chain": [
+        61,
+        121,
+        241,
+        481
+      ],
+      "chain_prime_nodes": [
+        61,
+        241
+      ],
+      "sides": [
+        {
+          "R": 960,
+          "proper_divisors": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            10,
+            12,
+            15,
+            16,
+            20,
+            24,
+            30,
+            32,
+            40,
+            48,
+            60,
+            64,
+            80,
+            96,
+            120,
+            160,
+            192,
+            240,
+            320,
+            480
+          ],
+          "nonzero_children": {},
+          "coordinate": 0
+        },
+        {
+          "R": 962,
+          "proper_divisors": [
+            2,
+            13,
+            26,
+            37,
+            74,
+            481
+          ],
+          "nonzero_children": {},
+          "coordinate": 0
+        }
+      ],
+      "square_coefficient": 2,
+      "cube_D_coefficient": 3,
+      "square_fraction_bits": [
+        43,
+        160
+      ]
+    },
+    {
+      "p": 127,
+      "candidate_chain": [
+        253,
+        505,
+        1009,
+        2017,
+        4033,
+        8065
+      ],
+      "chain_prime_nodes": [
+        1009,
+        2017
+      ],
+      "sides": [
+        {
+          "R": 16128,
+          "proper_divisors": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            12,
+            14,
+            16,
+            18,
+            21,
+            24,
+            28,
+            32,
+            36,
+            42,
+            48,
+            56,
+            63,
+            64,
+            72,
+            84,
+            96,
+            112,
+            126,
+            128,
+            144,
+            168,
+            192,
+            224,
+            252,
+            256,
+            288,
+            336,
+            384,
+            448,
+            504,
+            576,
+            672,
+            768,
+            896,
+            1008,
+            1152,
+            1344,
+            1792,
+            2016,
+            2304,
+            2688,
+            4032,
+            5376,
+            8064
+          ],
+          "nonzero_children": {},
+          "coordinate": 0
+        },
+        {
+          "R": 16130,
+          "proper_divisors": [
+            2,
+            5,
+            10,
+            1613,
+            3226,
+            8065
+          ],
+          "nonzero_children": {},
+          "coordinate": 0
+        }
+      ],
+      "square_coefficient": 2,
+      "cube_D_coefficient": 3,
+      "square_fraction_bits": [
+        329,
+        1101
+      ]
+    }
+  ],
+  "original_roots": [
+    {
+      "n": 26,
+      "p": 3,
+      "family": "cube",
+      "selected_neighbor": 27,
+      "other_neighbor": 25,
+      "other_factorization": [
+        [
+          5,
+          2
+        ]
+      ],
+      "other_children": [
+        5
+      ],
+      "basis_coordinate": 3,
+      "ordinary_p_valuation": 3,
+      "S_fraction": [
+        "27",
+        "32"
+      ],
+      "H2": true
+    },
+    {
+      "n": 124,
+      "p": 5,
+      "family": "cube",
+      "selected_neighbor": 125,
+      "other_neighbor": 123,
+      "other_factorization": [
+        [
+          3,
+          1
+        ],
+        [
+          41,
+          1
+        ]
+      ],
+      "other_children": [
+        3,
+        41
+      ],
+      "basis_coordinate": 3,
+      "ordinary_p_valuation": 2,
+      "S_fraction": [
+        "11275",
+        "41221619712"
+      ],
+      "H2": false
+    },
+    {
+      "n": 342,
+      "p": 7,
+      "family": "cube",
+      "selected_neighbor": 343,
+      "other_neighbor": 341,
+      "other_factorization": [
+        [
+          11,
+          1
+        ],
+        [
+          31,
+          1
+        ]
+      ],
+      "other_children": [
+        11,
+        31
+      ],
+      "basis_coordinate": 3,
+      "ordinary_p_valuation": 3,
+      "S_fraction": [
+        "1520519",
+        "203843174400000"
+      ],
+      "H2": false
+    },
+    {
+      "n": 1330,
+      "p": 11,
+      "family": "cube",
+      "selected_neighbor": 1331,
+      "other_neighbor": 1329,
+      "other_factorization": [
+        [
+          3,
+          1
+        ],
+        [
+          443,
+          1
+        ]
+      ],
+      "other_children": [
+        3,
+        443
+      ],
+      "basis_coordinate": 3,
+      "ordinary_p_valuation": 8,
+      "S_fraction": [
+        "5089813796584517",
+        "50090915147281269558117138432000000"
+      ],
+      "H2": false
+    },
+    {
+      "n": 1332,
+      "p": 11,
+      "family": "cube",
+      "selected_neighbor": 1331,
+      "other_neighbor": 1333,
+      "other_factorization": [
+        [
+          31,
+          1
+        ],
+        [
+          43,
+          1
+        ]
+      ],
+      "other_children": [
+        31,
+        43
+      ],
+      "basis_coordinate": 3,
+      "ordinary_p_valuation": 2,
+      "S_fraction": [
+        "65001079",
+        "41584502280523087872000"
+      ],
+      "H2": false
+    },
+    {
+      "n": 74,
+      "p": 5,
+      "family": "repeated_largest",
+      "selected_neighbor": 75,
+      "other_neighbor": 73,
+      "other_factorization": [
+        [
+          73,
+          1
+        ]
+      ],
+      "other_children": [],
+      "basis_coordinate": 4,
+      "ordinary_p_valuation": 4,
+      "S_fraction": [
+        "5625",
+        "851968"
+      ],
+      "H2": true
+    },
+    {
+      "n": 76,
+      "p": 5,
+      "family": "repeated_largest",
+      "selected_neighbor": 75,
+      "other_neighbor": 77,
+      "other_factorization": [
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "other_children": [
+        7,
+        11
+      ],
+      "basis_coordinate": 4,
+      "ordinary_p_valuation": 3,
+      "S_fraction": [
+        "9625",
+        "54525952"
+      ],
+      "H2": false
+    },
+    {
+      "n": 146,
+      "p": 7,
+      "family": "repeated_largest",
+      "selected_neighbor": 147,
+      "other_neighbor": 145,
+      "other_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          29,
+          1
+        ]
+      ],
+      "other_children": [
+        5,
+        29
+      ],
+      "basis_coordinate": 4,
+      "ordinary_p_valuation": 2,
+      "S_fraction": [
+        "18473",
+        "3604480000"
+      ],
+      "H2": false
+    },
+    {
+      "n": 246,
+      "p": 7,
+      "family": "repeated_largest",
+      "selected_neighbor": 245,
+      "other_neighbor": 247,
+      "other_factorization": [
+        [
+          13,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "other_children": [
+        13,
+        19
+      ],
+      "basis_coordinate": 4,
+      "ordinary_p_valuation": 2,
+      "S_fraction": [
+        "157339",
+        "3947231969280"
+      ],
+      "H2": false
+    },
+    {
+      "n": 362,
+      "p": 11,
+      "family": "repeated_largest",
+      "selected_neighbor": 363,
+      "other_neighbor": 361,
+      "other_factorization": [
+        [
+          19,
+          2
+        ]
+      ],
+      "other_children": [
+        19
+      ],
+      "basis_coordinate": 4,
+      "ordinary_p_valuation": 4,
+      "S_fraction": [
+        "112106137",
+        "10689314606284800000"
+      ],
+      "H2": true
+    },
+    {
+      "n": 364,
+      "p": 11,
+      "family": "repeated_largest",
+      "selected_neighbor": 363,
+      "other_neighbor": 365,
+      "other_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          73,
+          1
+        ]
+      ],
+      "other_children": [
+        5,
+        73
+      ],
+      "basis_coordinate": 4,
+      "ordinary_p_valuation": 4,
+      "S_fraction": [
+        "57286236007",
+        "75582113808467862591897600"
+      ],
+      "H2": false
+    }
+  ]
+}

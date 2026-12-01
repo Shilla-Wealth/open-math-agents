@@ -1,0 +1,196 @@
+{
+  "certified_factorization_count": 100464,
+  "declared_cases": [
+    [
+      7,
+      4,
+      2400
+    ],
+    [
+      17,
+      6,
+      24137568
+    ],
+    [
+      953,
+      4,
+      824843587680
+    ],
+    [
+      4327,
+      4,
+      350548070339040
+    ]
+  ],
+  "method": "complete characteristic-two downward canonical source expansion",
+  "node_cap_per_case": 100000,
+  "primality_method": "complete trial division using a certified Eratosthenes sieve",
+  "records": [
+    {
+      "S_witness_parity": 1,
+      "children": [
+        7,
+        49,
+        343
+      ],
+      "first_squareclass_primes": [
+        2,
+        17,
+        19,
+        23
+      ],
+      "is_rational_square": false,
+      "n": 2400,
+      "neighbor_power": {
+        "k": 4,
+        "p": 7
+      },
+      "outside_three_source_span": true,
+      "prime_other_neighbor": 2399,
+      "processed_sources": 24,
+      "seconds": 0.0005329569976311177,
+      "separating_prime": 17,
+      "squareclass_prime_count": 4,
+      "status": "complete",
+      "three_source_parities": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "S_witness_parity": 1,
+      "children": [
+        17,
+        289,
+        4913,
+        83521,
+        1419857
+      ],
+      "first_squareclass_primes": [
+        3,
+        19,
+        31,
+        37,
+        43,
+        61,
+        67,
+        71,
+        73,
+        79,
+        97,
+        103,
+        107,
+        127,
+        131
+      ],
+      "is_rational_square": false,
+      "n": 24137568,
+      "neighbor_power": {
+        "k": 6,
+        "p": 17
+      },
+      "outside_three_source_span": true,
+      "prime_other_neighbor": 24137567,
+      "processed_sources": 676,
+      "seconds": 0.055939079997187946,
+      "separating_prime": 19,
+      "squareclass_prime_count": 98,
+      "status": "complete",
+      "three_source_parities": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "S_witness_parity": 1,
+      "children": [
+        953,
+        908209,
+        865523177
+      ],
+      "first_squareclass_primes": [
+        2,
+        5,
+        13,
+        29,
+        31,
+        43,
+        59,
+        67,
+        73,
+        79,
+        101,
+        103,
+        137,
+        139,
+        163
+      ],
+      "is_rational_square": false,
+      "n": 824843587680,
+      "neighbor_power": {
+        "k": 4,
+        "p": 953
+      },
+      "outside_three_source_span": true,
+      "prime_other_neighbor": 824843587679,
+      "processed_sources": 7677,
+      "seconds": 0.2393956439991598,
+      "separating_prime": 13,
+      "squareclass_prime_count": 855,
+      "status": "complete",
+      "three_source_parities": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "S_witness_parity": 1,
+      "children": [
+        4327,
+        18722929,
+        81014113783
+      ],
+      "first_squareclass_primes": [
+        7,
+        17,
+        19,
+        47,
+        53,
+        59,
+        67,
+        83,
+        89,
+        101,
+        107,
+        109,
+        113,
+        131,
+        137
+      ],
+      "is_rational_square": false,
+      "n": 350548070339040,
+      "neighbor_power": {
+        "k": 4,
+        "p": 4327
+      },
+      "outside_three_source_span": true,
+      "prime_other_neighbor": 350548070339039,
+      "processed_sources": 42930,
+      "seconds": 2.0060801729996456,
+      "separating_prime": 17,
+      "squareclass_prime_count": 4003,
+      "status": "complete",
+      "three_source_parities": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "scope": "four fixed earlier targets; their nonsquareness was already known; new check is exclusion from the three-source span",
+  "seconds_cap_per_case": 120,
+  "trial_sieve_bound": 18722929
+}

@@ -1,0 +1,841 @@
+{
+  "scope": "Eight fixed actual supports, one factorization-only large branch, six exact normal forms; no interval or pool expanded.",
+  "structural_cases": [
+    {
+      "n": 10,
+      "neighbors": {
+        "9": [
+          [
+            3,
+            2
+          ]
+        ],
+        "11": [
+          [
+            11,
+            1
+          ]
+        ]
+      },
+      "support": [
+        3
+      ],
+      "composite_components": [],
+      "selected_primes": [
+        3
+      ],
+      "forced_by_divisibility": [],
+      "free_branch_primes": [
+        3
+      ]
+    },
+    {
+      "n": 26,
+      "neighbors": {
+        "25": [
+          [
+            5,
+            2
+          ]
+        ],
+        "27": [
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "support": [
+        3,
+        5,
+        9
+      ],
+      "composite_components": [
+        {
+          "composites": [
+            9
+          ],
+          "lcm": 9,
+          "root": 27,
+          "complete": true,
+          "primes": [
+            3
+          ]
+        }
+      ],
+      "selected_primes": [
+        3,
+        5
+      ],
+      "forced_by_divisibility": [
+        3
+      ],
+      "free_branch_primes": [
+        5
+      ]
+    },
+    {
+      "n": 98,
+      "neighbors": {
+        "97": [
+          [
+            97,
+            1
+          ]
+        ],
+        "99": [
+          [
+            3,
+            2
+          ],
+          [
+            11,
+            1
+          ]
+        ]
+      },
+      "support": [
+        3,
+        9,
+        11,
+        33
+      ],
+      "composite_components": [
+        {
+          "composites": [
+            9,
+            33
+          ],
+          "lcm": 99,
+          "root": 99,
+          "complete": true,
+          "primes": [
+            3,
+            11
+          ]
+        }
+      ],
+      "selected_primes": [
+        3,
+        11
+      ],
+      "forced_by_divisibility": [
+        3,
+        11
+      ],
+      "free_branch_primes": []
+    },
+    {
+      "n": 296,
+      "neighbors": {
+        "295": [
+          [
+            5,
+            1
+          ],
+          [
+            59,
+            1
+          ]
+        ],
+        "297": [
+          [
+            3,
+            3
+          ],
+          [
+            11,
+            1
+          ]
+        ]
+      },
+      "support": [
+        3,
+        5,
+        9,
+        11,
+        27,
+        33,
+        59,
+        99
+      ],
+      "composite_components": [
+        {
+          "composites": [
+            9,
+            27,
+            33,
+            99
+          ],
+          "lcm": 297,
+          "root": 297,
+          "complete": true,
+          "primes": [
+            3,
+            11
+          ]
+        }
+      ],
+      "selected_primes": [
+        3,
+        5,
+        11,
+        59
+      ],
+      "forced_by_divisibility": [
+        3,
+        11
+      ],
+      "free_branch_primes": [
+        5,
+        59
+      ]
+    },
+    {
+      "n": 298,
+      "neighbors": {
+        "297": [
+          [
+            3,
+            3
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "299": [
+          [
+            13,
+            1
+          ],
+          [
+            23,
+            1
+          ]
+        ]
+      },
+      "support": [
+        3,
+        9,
+        11,
+        13,
+        23,
+        27,
+        33,
+        99
+      ],
+      "composite_components": [
+        {
+          "composites": [
+            9,
+            27,
+            33,
+            99
+          ],
+          "lcm": 297,
+          "root": 297,
+          "complete": true,
+          "primes": [
+            3,
+            11
+          ]
+        }
+      ],
+      "selected_primes": [
+        3,
+        11,
+        13,
+        23
+      ],
+      "forced_by_divisibility": [
+        3,
+        11
+      ],
+      "free_branch_primes": [
+        13,
+        23
+      ]
+    },
+    {
+      "n": 1454,
+      "neighbors": {
+        "1453": [
+          [
+            1453,
+            1
+          ]
+        ],
+        "1455": [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            97,
+            1
+          ]
+        ]
+      },
+      "support": [
+        3,
+        5,
+        15,
+        97,
+        291,
+        485
+      ],
+      "composite_components": [
+        {
+          "composites": [
+            15,
+            291,
+            485
+          ],
+          "lcm": 1455,
+          "root": 1455,
+          "complete": true,
+          "primes": [
+            3,
+            5,
+            97
+          ]
+        }
+      ],
+      "selected_primes": [
+        3,
+        5,
+        97
+      ],
+      "forced_by_divisibility": [
+        3,
+        5,
+        97
+      ],
+      "free_branch_primes": []
+    },
+    {
+      "n": 1456,
+      "neighbors": {
+        "1455": [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            97,
+            1
+          ]
+        ],
+        "1457": [
+          [
+            31,
+            1
+          ],
+          [
+            47,
+            1
+          ]
+        ]
+      },
+      "support": [
+        3,
+        5,
+        15,
+        31,
+        47,
+        97,
+        291,
+        485
+      ],
+      "composite_components": [
+        {
+          "composites": [
+            15,
+            291,
+            485
+          ],
+          "lcm": 1455,
+          "root": 1455,
+          "complete": true,
+          "primes": [
+            3,
+            5,
+            97
+          ]
+        }
+      ],
+      "selected_primes": [
+        3,
+        5,
+        31,
+        47,
+        97
+      ],
+      "forced_by_divisibility": [
+        3,
+        5,
+        97
+      ],
+      "free_branch_primes": [
+        31,
+        47
+      ]
+    },
+    {
+      "n": 311468,
+      "neighbors": {
+        "311467": [
+          [
+            13,
+            2
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            97,
+            1
+          ]
+        ],
+        "311469": [
+          [
+            3,
+            1
+          ],
+          [
+            47,
+            3
+          ]
+        ]
+      },
+      "support": [
+        3,
+        13,
+        19,
+        47,
+        97,
+        141,
+        169,
+        247,
+        1261,
+        1843,
+        2209,
+        3211,
+        6627,
+        16393,
+        23959,
+        103823
+      ],
+      "composite_components": [
+        {
+          "composites": [
+            141,
+            2209,
+            6627,
+            103823
+          ],
+          "lcm": 311469,
+          "root": 311469,
+          "complete": true,
+          "primes": [
+            3,
+            47
+          ]
+        },
+        {
+          "composites": [
+            169,
+            247,
+            1261,
+            1843,
+            3211,
+            16393,
+            23959
+          ],
+          "lcm": 311467,
+          "root": 311467,
+          "complete": true,
+          "primes": [
+            13,
+            19,
+            97
+          ]
+        }
+      ],
+      "selected_primes": [
+        3,
+        13,
+        19,
+        47,
+        97
+      ],
+      "forced_by_divisibility": [
+        3,
+        13,
+        19,
+        47,
+        97
+      ],
+      "free_branch_primes": []
+    }
+  ],
+  "large_branch": {
+    "m": 78986608690393,
+    "reconstruction": {
+      "composites": [
+        48678529,
+        11320998809
+      ],
+      "lcm": 78986608690393,
+      "root": 78986608690393,
+      "complete": true,
+      "primes": [
+        6977,
+        1622617
+      ]
+    },
+    "canonical_values_computed": false
+  },
+  "normal_forms": [
+    {
+      "m": 27,
+      "factorization": [
+        [
+          3,
+          3
+        ]
+      ],
+      "composites": [
+        9
+      ],
+      "height": -2,
+      "beta": {
+        "3": 2,
+        "5": -1
+      },
+      "forced_prime_coefficients": {
+        "3": -2,
+        "5": 1
+      },
+      "required_prime_coefficients": {
+        "3": 1
+      },
+      "closure_mismatches": {
+        "3": -2
+      },
+      "nonbinary": {
+        "3": -2
+      },
+      "D_fraction": [
+        "81",
+        "80"
+      ]
+    },
+    {
+      "m": 99,
+      "factorization": [
+        [
+          3,
+          2
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "composites": [
+        9,
+        33
+      ],
+      "height": -6,
+      "beta": {
+        "3": 7,
+        "5": 1,
+        "11": 1,
+        "17": -1
+      },
+      "forced_prime_coefficients": {
+        "3": -7,
+        "5": -1,
+        "11": -1,
+        "17": 1
+      },
+      "required_prime_coefficients": {
+        "3": 1,
+        "11": 1
+      },
+      "closure_mismatches": {
+        "3": -7,
+        "11": -1
+      },
+      "nonbinary": {
+        "11": -1,
+        "5": -1,
+        "3": -7
+      },
+      "D_fraction": [
+        "2381643",
+        "27852800"
+      ]
+    },
+    {
+      "m": 297,
+      "factorization": [
+        [
+          3,
+          3
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "composites": [
+        9,
+        27,
+        33,
+        99
+      ],
+      "height": -10,
+      "beta": {
+        "3": 13,
+        "5": -1,
+        "7": -4,
+        "11": 2,
+        "13": -1
+      },
+      "forced_prime_coefficients": {
+        "3": -13,
+        "5": 1,
+        "7": 4,
+        "11": -2,
+        "13": 1
+      },
+      "required_prime_coefficients": {
+        "3": 1,
+        "11": 1
+      },
+      "closure_mismatches": {
+        "3": -13,
+        "11": -2
+      },
+      "nonbinary": {
+        "11": -2,
+        "7": 4,
+        "3": -13
+      },
+      "D_fraction": [
+        "171885556953",
+        "1461125120000"
+      ]
+    },
+    {
+      "m": 711,
+      "factorization": [
+        [
+          3,
+          2
+        ],
+        [
+          79,
+          1
+        ]
+      ],
+      "composites": [
+        9,
+        237
+      ],
+      "height": 5,
+      "beta": {
+        "3": 9,
+        "7": 3,
+        "11": 1,
+        "13": 3,
+        "17": -2,
+        "19": -2,
+        "29": -1,
+        "59": -1,
+        "79": 1
+      },
+      "forced_prime_coefficients": {
+        "3": -9,
+        "7": -3,
+        "11": -1,
+        "13": -3,
+        "17": 2,
+        "19": 2,
+        "29": 1,
+        "59": 1,
+        "79": -1
+      },
+      "required_prime_coefficients": {
+        "3": 1,
+        "79": 1
+      },
+      "closure_mismatches": {
+        "3": -9,
+        "79": -1
+      },
+      "nonbinary": {
+        "79": -1,
+        "19": 2,
+        "17": 2,
+        "13": -3,
+        "11": -1,
+        "7": -3,
+        "3": -9
+      },
+      "D_fraction": [
+        "664920099758475",
+        "93299462901858304"
+      ]
+    },
+    {
+      "m": 1455,
+      "factorization": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          97,
+          1
+        ]
+      ],
+      "composites": [
+        15,
+        291,
+        485
+      ],
+      "height": 0,
+      "beta": {
+        "3": -4,
+        "5": -15,
+        "7": 4,
+        "11": -6,
+        "13": 3,
+        "19": 1,
+        "23": 1,
+        "29": -2,
+        "31": 1,
+        "37": -1,
+        "41": -1,
+        "61": 2,
+        "73": -1,
+        "97": 2
+      },
+      "forced_prime_coefficients": {
+        "3": 4,
+        "5": 15,
+        "7": -4,
+        "11": 6,
+        "13": -3,
+        "19": -1,
+        "23": -1,
+        "29": 2,
+        "31": -1,
+        "37": 1,
+        "41": 1,
+        "61": -2,
+        "73": 1,
+        "97": -2
+      },
+      "required_prime_coefficients": {
+        "3": 1,
+        "5": 1,
+        "97": 1
+      },
+      "closure_mismatches": {
+        "3": 4,
+        "5": 15,
+        "97": -2
+      },
+      "nonbinary": {
+        "97": -2,
+        "61": -2,
+        "31": -1,
+        "29": 2,
+        "23": -1,
+        "19": -1,
+        "13": -3,
+        "11": 6,
+        "7": -4,
+        "5": 15,
+        "3": 4
+      },
+      "D_fraction": [
+        "2524414252069521",
+        "86359014201482334227660800"
+      ]
+    },
+    {
+      "m": 2401,
+      "factorization": [
+        [
+          7,
+          4
+        ]
+      ],
+      "composites": [
+        49,
+        343
+      ],
+      "height": -53,
+      "beta": {
+        "3": -17,
+        "7": -3,
+        "11": -1,
+        "13": 2,
+        "17": 3,
+        "19": -3,
+        "23": 1,
+        "43": -2
+      },
+      "forced_prime_coefficients": {
+        "3": 17,
+        "7": 3,
+        "11": 1,
+        "13": -2,
+        "17": -3,
+        "19": 3,
+        "23": -1,
+        "43": 2
+      },
+      "required_prime_coefficients": {
+        "7": 1
+      },
+      "closure_mismatches": {
+        "7": 3
+      },
+      "nonbinary": {
+        "43": 2,
+        "23": -1,
+        "19": 3,
+        "17": -3,
+        "13": -2,
+        "7": 3,
+        "3": 17
+      },
+      "D_fraction": [
+        "477420775",
+        "926323347210346778591232"
+      ]
+    }
+  ],
+  "canonical_vector_states": 75,
+  "literal_fraction_states": 75
+}

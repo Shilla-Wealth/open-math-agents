@@ -1,0 +1,75 @@
+{
+  "scope": "Independent audit of two declared saved cases only",
+  "all_match_reviewed_certificate": true,
+  "factorization_count": 73390,
+  "primality_certification": "Complete trial division through an Eratosthenes sieve",
+  "trial_bound": 106400,
+  "rows": [
+    {
+      "p": 373649,
+      "q": 1933,
+      "m": 1396135378361,
+      "child_order": [
+        1933,
+        373649,
+        3736489,
+        722263517
+      ],
+      "coordinates": [
+        {
+          "target": 373649,
+          "terms": [
+            0,
+            1,
+            -2,
+            1
+          ],
+          "sum": 0
+        },
+        {
+          "target": 1933,
+          "terms": [
+            1,
+            0,
+            2,
+            -3
+          ],
+          "sum": 0
+        }
+      ]
+    },
+    {
+      "p": 1622617,
+      "q": 6977,
+      "m": 78986608690393,
+      "child_order": [
+        6977,
+        1622617,
+        48678529,
+        11320998809
+      ],
+      "coordinates": [
+        {
+          "target": 1622617,
+          "terms": [
+            0,
+            1,
+            -2,
+            1
+          ],
+          "sum": 0
+        },
+        {
+          "target": 6977,
+          "terms": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "sum": 4
+        }
+      ]
+    }
+  ]
+}

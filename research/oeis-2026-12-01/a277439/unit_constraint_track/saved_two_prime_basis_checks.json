@@ -1,0 +1,79 @@
+{
+  "scope": "Only two previously saved simultaneous ordinary own-prime cancellations; no new parameters.",
+  "rows": [
+    {
+      "p": 373649,
+      "q": 1933,
+      "m": 1396135378361,
+      "coordinates": [
+        {
+          "target": 373649,
+          "terms": [
+            0,
+            1,
+            -2,
+            1
+          ],
+          "sum": 0,
+          "value_states": 2808,
+          "source_states": 158
+        },
+        {
+          "target": 1933,
+          "terms": [
+            1,
+            0,
+            2,
+            -3
+          ],
+          "sum": 0,
+          "value_states": 12428,
+          "source_states": 799
+        }
+      ],
+      "opposite_factor_witnesses": {
+        "m_minus_2": [
+          1931,
+          387,
+          1868247
+        ],
+        "m_plus_2": [
+          11,
+          3631,
+          34954943
+        ]
+      }
+    },
+    {
+      "p": 1622617,
+      "q": 6977,
+      "m": 78986608690393,
+      "coordinates": [
+        {
+          "target": 1622617,
+          "terms": [
+            0,
+            1,
+            -2,
+            1
+          ],
+          "sum": 0,
+          "value_states": 7609,
+          "source_states": 325
+        },
+        {
+          "target": 6977,
+          "terms": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "sum": 4,
+          "value_states": 41187,
+          "source_states": 2354
+        }
+      ]
+    }
+  ]
+}
