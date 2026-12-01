@@ -1,0 +1,14 @@
+name: Desk connection check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/desk-check.yml]
+permissions: {}
+jobs:
+  check:
+    if: github.event.repository.fork && github.actor == github.repository_owner
+    runs-on: ubuntu-24.04
+    timeout-minutes: 1
+    steps:
+      - run: echo "GitHub hosted runner is available"
