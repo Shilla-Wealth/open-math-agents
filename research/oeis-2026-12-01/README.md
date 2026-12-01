@@ -11,7 +11,7 @@ new relative to all prior research.
 
 | Target | Work completed | What remains |
 | --- | --- | --- |
-| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Four Lean-verified modules, including the unrestricted global valuation identity**; reviewed weighted-kernel theorem; consecutive scan through 100,000,000; 97 selected large inputs excluded | Prove a global obstruction in the remaining small-prime-factor case |
+| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Six Lean-verified modules, including the unrestricted global valuation identity, two large-input certificates, and the 4p±3 families**; reviewed 20p±14/16 families; consecutive scan through 100,000,000 | Prove a global obstruction in the remaining small-prime-factor case |
 | [A398769](https://lefttosolve.com/p/oeis-a398769) | No counterexample through 23 decimal digits, also excluding 24 digits by parity; the 5/7-only branch checked through 10,000,000 digits | A bound valid for arbitrary digit length |
 | [A401001](https://lefttosolve.com/p/oeis-a401001) | Exhaustive scan through 100,000,000, plus 1,005,879 selected structured candidates up to 10^18; no counterexample | A structural obstruction or a counterexample outside the tested sets |
 
@@ -70,6 +70,17 @@ a small signed-path kernel and exhaustive trial-division primality checks.
 See [the three witnesses and review](a277439/sparse_witness_review.md) and
 [completed target summary](a277439/completed_large_target_summary.json).
 
+Two of those individual large witnesses now have complete Lean proofs in
+[EfficientValuation.lean](a277439/EfficientValuation.lean):
+5,964,153,172,084,899 and 202,605,639,573,839,043. The module proves the
+chosen primes with Lucas certificates, reduces the valuation formula to
+one kernel coefficient for each input, and proves c(n)!=n without an
+unproved primality assumption. The [certificate notes](a277439/efficient_valuation_notes.md)
+and [standalone log](a277439/efficient-valuation-check.log) record the
+exact scope and standard-only axiom audit. These are two individual
+formal certificates; the remaining selected-input computations retain
+their earlier exact-arithmetic status.
+
 The universal lower-strip identity is now checked in
 [ValuationKernel.lean](a277439/ValuationKernel.lean), with an
 [independent review](a277439/independent-track/kernel_review.md). It expresses
@@ -106,6 +117,22 @@ Lean proof or a fixed-index noncancellation theorem. A separate
 [affine-lift argument](a277439/affine_descent_track/README.md) identifies
 protected root multiplicities and precisely exhibits why its real-variable
 specialization argument fails.
+
+The subsequent [coefficient argument](a277439/kernel_polynomial_track/coefficient_bridge.md)
+finds the exact support endpoints and a region where coefficients cannot
+cancel. It proves that **c(20p-16), c(20p-14), c(20p+14), and c(20p+16)
+are nonintegral for every prime p**. For p>=29 the p-valuation is exactly
+-1. The 36 smaller cases have explicit exact certificates checked by a
+separate original-recurrence implementation. The
+[independent family review](a277439/kernel_polynomial_track/FAMILY20_INDEPENDENT_REVIEW.md)
+gives a short self-contained coefficient proof and exhibits H2 index 594.
+These four families are written proofs, not additional Lean theorems.
+
+The two families in [ExtremalFamilies.lean](a277439/ExtremalFamilies.lean)
+are Lean-checked: **c(4p-3)!=4p-3 for every prime p>=7**, and
+**c(4p+3)!=4p+3 for every prime p>=11**. Each has p-valuation one while p
+does not divide its index. The [standalone log](a277439/extremal-families-check.log)
+records exit 0 and the standard-only axiom audit.
 
 Using that formula, a further [reviewed proof](a277439/independent-track/quadratic_family.md)
 excludes **both n=2p^2-1 and n=2p^2+1 for every prime p**. For odd p, every
@@ -188,11 +215,12 @@ For the A277439 proof modules, after preparing the pinned project and placing
 Lean 4.33.1 on PATH, run
 `bash research/oeis-2026-12-01/a277439/verify_lean.sh` from the repository.
 The script stages the canonical statement and builds LargePrime,
-ValuationKernel, KernelParity, and GlobalValuation in dependency order,
-printing their axiom audits. It does not require an OMAResearch library
-entry in the Lake file. The first three modules passed the original full
-script; GlobalValuation subsequently passed an independent standalone
-compile. The revised four-module script has not been rerun as one job.
+ValuationKernel, KernelParity, GlobalValuation, EfficientValuation, and
+ExtremalFamilies in dependency order, printing their axiom audits. It does
+not require an OMAResearch library entry in the Lake file. The first three
+modules passed the original full script; each of the three later modules
+passed its own standalone compile. The revised six-module script has not
+been rerun as one job.
 
 ## Next research priority
 
@@ -240,3 +268,11 @@ a sufficient reduction covering both parities, plus exact upper-prime-band
 capacity constraints. Its stronger nonintegrality assertion is unproved.
 The finite mixed-integer solver reports and timed-out cases in that note
 must not be promoted to a general theorem or exact infeasibility certificate.
+
+The [next binary-odd pass](a277439/odd_binary_theory_track/README.md) adds
+an exact wider-band constraint and a valid conditional descent. Its
+required integer completion must avoid all already-selected indices; a
+checked example shows why the available prime constraints do not imply
+that condition. A targeted 20,416-case repair attempt found no integral
+product, within the already unresolved prefix rather than a new scan.
+The global noncancellation gap remains the next research priority.

@@ -1,0 +1,334 @@
+{
+  "status": "Independent exact Fraction check of the finite small-prime cases only",
+  "method": "canonical rational recurrence, without universal kernel imports",
+  "largest_original_index": 476,
+  "checked_cases": 36,
+  "all_nonintegral": true,
+  "rows": [
+    {
+      "parameter_prime": 2,
+      "offset": -16,
+      "n": 24,
+      "denominator_prime": 5,
+      "valuation": -1,
+      "numerator": "144",
+      "denominator": "5"
+    },
+    {
+      "parameter_prime": 2,
+      "offset": -14,
+      "n": 26,
+      "denominator_prime": 3,
+      "valuation": -3,
+      "numerator": "832",
+      "denominator": "27"
+    },
+    {
+      "parameter_prime": 2,
+      "offset": 14,
+      "n": 54,
+      "denominator_prime": 11,
+      "valuation": -1,
+      "numerator": "7776",
+      "denominator": "11"
+    },
+    {
+      "parameter_prime": 2,
+      "offset": 16,
+      "n": 56,
+      "denominator_prime": 11,
+      "valuation": -1,
+      "numerator": "2903040",
+      "denominator": "209"
+    },
+    {
+      "parameter_prime": 3,
+      "offset": -16,
+      "n": 44,
+      "denominator_prime": 3,
+      "valuation": -6,
+      "numerator": "315392",
+      "denominator": "3645"
+    },
+    {
+      "parameter_prime": 3,
+      "offset": -14,
+      "n": 46,
+      "denominator_prime": 3,
+      "valuation": -6,
+      "numerator": "329728",
+      "denominator": "3645"
+    },
+    {
+      "parameter_prime": 3,
+      "offset": 14,
+      "n": 74,
+      "denominator_prime": 3,
+      "valuation": -2,
+      "numerator": "63045632",
+      "denominator": "5625"
+    },
+    {
+      "parameter_prime": 3,
+      "offset": 16,
+      "n": 76,
+      "denominator_prime": 5,
+      "valuation": -3,
+      "numerator": "4143972352",
+      "denominator": "9625"
+    },
+    {
+      "parameter_prime": 5,
+      "offset": -16,
+      "n": 84,
+      "denominator_prime": 5,
+      "valuation": -2,
+      "numerator": "1306368",
+      "denominator": "425"
+    },
+    {
+      "parameter_prime": 5,
+      "offset": -14,
+      "n": 86,
+      "denominator_prime": 17,
+      "valuation": -1,
+      "numerator": "56173824",
+      "denominator": "493"
+    },
+    {
+      "parameter_prime": 5,
+      "offset": 14,
+      "n": 114,
+      "denominator_prime": 5,
+      "valuation": -2,
+      "numerator": "2889216",
+      "denominator": "575"
+    },
+    {
+      "parameter_prime": 5,
+      "offset": 16,
+      "n": 116,
+      "denominator_prime": 3,
+      "valuation": -8,
+      "numerator": "8134936494080",
+      "denominator": "25502607"
+    },
+    {
+      "parameter_prime": 7,
+      "offset": -16,
+      "n": 124,
+      "denominator_prime": 5,
+      "valuation": -2,
+      "numerator": "5111480844288",
+      "denominator": "11275"
+    },
+    {
+      "parameter_prime": 7,
+      "offset": -14,
+      "n": 126,
+      "denominator_prime": 5,
+      "valuation": -3,
+      "numerator": "2156544",
+      "denominator": "125"
+    },
+    {
+      "parameter_prime": 7,
+      "offset": 14,
+      "n": 154,
+      "denominator_prime": 3,
+      "valuation": -5,
+      "numerator": "1874329600000",
+      "denominator": "2177037"
+    },
+    {
+      "parameter_prime": 7,
+      "offset": 16,
+      "n": 156,
+      "denominator_prime": 7,
+      "valuation": -1,
+      "numerator": "43130880",
+      "denominator": "217"
+    },
+    {
+      "parameter_prime": 11,
+      "offset": -16,
+      "n": 204,
+      "denominator_prime": 11,
+      "valuation": -1,
+      "numerator": "23878316851200",
+      "denominator": "13079"
+    },
+    {
+      "parameter_prime": 11,
+      "offset": -14,
+      "n": 206,
+      "denominator_prime": 3,
+      "valuation": -10,
+      "numerator": "36113382104891392000",
+      "denominator": "14087851371"
+    },
+    {
+      "parameter_prime": 11,
+      "offset": 14,
+      "n": 234,
+      "denominator_prime": 5,
+      "valuation": -2,
+      "numerator": "7142473728",
+      "denominator": "12925"
+    },
+    {
+      "parameter_prime": 11,
+      "offset": 16,
+      "n": 236,
+      "denominator_prime": 5,
+      "valuation": -1,
+      "numerator": "1914796716633096192",
+      "denominator": "3880085"
+    },
+    {
+      "parameter_prime": 13,
+      "offset": -16,
+      "n": 244,
+      "denominator_prime": 3,
+      "valuation": -11,
+      "numerator": "1606960295811481600",
+      "denominator": "5529289311"
+    },
+    {
+      "parameter_prime": 13,
+      "offset": -14,
+      "n": 246,
+      "denominator_prime": 7,
+      "valuation": -2,
+      "numerator": "971019064442880",
+      "denominator": "157339"
+    },
+    {
+      "parameter_prime": 13,
+      "offset": 14,
+      "n": 274,
+      "denominator_prime": 7,
+      "valuation": -1,
+      "numerator": "1279670302346166927360000",
+      "denominator": "20469449"
+    },
+    {
+      "parameter_prime": 13,
+      "offset": 16,
+      "n": 276,
+      "denominator_prime": 5,
+      "valuation": -3,
+      "numerator": "159499130241024",
+      "denominator": "15125"
+    },
+    {
+      "parameter_prime": 17,
+      "offset": -16,
+      "n": 324,
+      "denominator_prime": 5,
+      "valuation": -5,
+      "numerator": "28992809942884030611456",
+      "denominator": "1561503125"
+    },
+    {
+      "parameter_prime": 17,
+      "offset": -14,
+      "n": 326,
+      "denominator_prime": 5,
+      "valuation": -4,
+      "numerator": "857737785755252603624620032",
+      "denominator": "1771279225625"
+    },
+    {
+      "parameter_prime": 17,
+      "offset": 14,
+      "n": 354,
+      "denominator_prime": 5,
+      "valuation": -2,
+      "numerator": "79556933320704",
+      "denominator": "30175"
+    },
+    {
+      "parameter_prime": 17,
+      "offset": 16,
+      "n": 356,
+      "denominator_prime": 17,
+      "valuation": -4,
+      "numerator": "38410177356615175372800000",
+      "denominator": "171969739"
+    },
+    {
+      "parameter_prime": 19,
+      "offset": -16,
+      "n": 364,
+      "denominator_prime": 11,
+      "valuation": -4,
+      "numerator": "302328455233871450367590400",
+      "denominator": "629519077"
+    },
+    {
+      "parameter_prime": 19,
+      "offset": -14,
+      "n": 366,
+      "denominator_prime": 5,
+      "valuation": -2,
+      "numerator": "34936872763392",
+      "denominator": "242725"
+    },
+    {
+      "parameter_prime": 19,
+      "offset": 14,
+      "n": 394,
+      "denominator_prime": 3,
+      "valuation": -5,
+      "numerator": "8794995605886730240",
+      "denominator": "47781333"
+    },
+    {
+      "parameter_prime": 19,
+      "offset": 16,
+      "n": 396,
+      "denominator_prime": 19,
+      "valuation": -1,
+      "numerator": "947361153024",
+      "denominator": "1501"
+    },
+    {
+      "parameter_prime": 23,
+      "offset": -16,
+      "n": 444,
+      "denominator_prime": 23,
+      "valuation": -1,
+      "numerator": "102668162826240",
+      "denominator": "2047"
+    },
+    {
+      "parameter_prime": 23,
+      "offset": -14,
+      "n": 446,
+      "denominator_prime": 7,
+      "valuation": -2,
+      "numerator": "166637504978114807070720000000",
+      "denominator": "91718367139"
+    },
+    {
+      "parameter_prime": 23,
+      "offset": 14,
+      "n": 474,
+      "denominator_prime": 5,
+      "valuation": -5,
+      "numerator": "2030746349250449126719488",
+      "denominator": "1115715625"
+    },
+    {
+      "parameter_prime": 23,
+      "offset": 16,
+      "n": 476,
+      "denominator_prime": 3,
+      "valuation": -3,
+      "numerator": "14904024738260743776685260800",
+      "denominator": "17864287749"
+    }
+  ],
+  "failures": []
+}

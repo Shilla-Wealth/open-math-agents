@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "status": "A277439 remains unsolved; four Lean-checked modules including the unrestricted global valuation identity, independently reviewed weighted-kernel and affine theorems, and an explicitly unproved binary-odd route",
+  "status": "A277439 remains unsolved; six Lean-checked modules, two unconditional large-index certificates, checked 4p±3 families, reviewed 20p±14/16 families and precise remaining global cancellation gap",
   "files": [
     {
       "path": ".gitignore",
@@ -14,8 +14,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 13670,
-      "sha256": "8f804f64614464fd2276284e97134c03410f6b57c89157088eb2f8e4d5a0868c"
+      "bytes": 15917,
+      "sha256": "efcb75ce1e33e76770b8c2531e4efb7a67b4ceb8b79209d5e6d418f67b90f9fc"
+    },
+    {
+      "path": "a277439/EfficientValuation.lean",
+      "bytes": 14082,
+      "sha256": "b6c15b099c97fe0b917c397da0f4e2ff7b9bf77a22450a61420d0fb06335515f"
+    },
+    {
+      "path": "a277439/ExtremalFamilies.lean",
+      "bytes": 2930,
+      "sha256": "89c7665f5be330e7c1b7fda60d3cf8f4abb65a0e083fee80401a36b12994cc6f"
     },
     {
       "path": "a277439/GlobalValuation.lean",
@@ -34,8 +44,8 @@
     },
     {
       "path": "a277439/RESEARCH_STATE.md",
-      "bytes": 8375,
-      "sha256": "679dbe3ee05c995a2028e4bf0e31b65a047a03f94c28ede5d1b7c194fe8930dc"
+      "bytes": 11011,
+      "sha256": "9f714a940e2d50d88573015d7620cd6edfbdd89bbacbb14e9b5d0128522896cd"
     },
     {
       "path": "a277439/ValuationKernel.lean",
@@ -96,6 +106,21 @@
       "path": "a277439/crosscheck_results.json",
       "bytes": 316,
       "sha256": "fb2da70416e13218128a88e41fc1cac525dd83469d1daa79ea88a8d0d1f0349e"
+    },
+    {
+      "path": "a277439/efficient-valuation-check.log",
+      "bytes": 3095,
+      "sha256": "63f12bf2f20b283f330fdc414712a6db4b0964a171deef50d772b68e55c40513"
+    },
+    {
+      "path": "a277439/efficient_valuation_notes.md",
+      "bytes": 7835,
+      "sha256": "68f889ce86e05b76ddc8c7400067d320c69dfccfb3219fa10ae494e88fdf5128"
+    },
+    {
+      "path": "a277439/extremal-families-check.log",
+      "bytes": 2056,
+      "sha256": "295494faeac831e23c4c75eb2969fee30d87609a985f5faab561d477ecf25faa"
     },
     {
       "path": "a277439/formal_proof_guide.md",
@@ -453,6 +478,11 @@
       "sha256": "cd576bea0c04aac6a96c802686c065fe3d00443acf7ed8e04219ffa0c92e4880"
     },
     {
+      "path": "a277439/kernel_polynomial_track/FAMILY20_INDEPENDENT_REVIEW.md",
+      "bytes": 3933,
+      "sha256": "e522d33df36b25601400eefd88b28c2593c3d5920be7562bf1dcc42c3771bce1"
+    },
+    {
       "path": "a277439/kernel_polynomial_track/INDEPENDENT_REVIEW.md",
       "bytes": 10363,
       "sha256": "2bca39f830d180aea3e690ccbf0f3618a66a47b1f7b421a754b2a158c4c9accb"
@@ -461,6 +491,36 @@
       "path": "a277439/kernel_polynomial_track/WEIGHTED_KERNEL.md",
       "bytes": 6566,
       "sha256": "7de0ea3ebc0ff36971affe7ef1533b9b5fca9c1e18ffd4e3fffecd710d2ab1e1"
+    },
+    {
+      "path": "a277439/kernel_polynomial_track/coefficient_bridge.md",
+      "bytes": 12761,
+      "sha256": "e777a8ca81f6c53d87c32e4d126a69c65a04a1ffc1fa517724ef5238d8f9aca0"
+    },
+    {
+      "path": "a277439/kernel_polynomial_track/coefficient_bridge_check.log",
+      "bytes": 546,
+      "sha256": "8d38112bab46b2b21274ea534957c0604d965369033c0b626ce9f7136ce00ec4"
+    },
+    {
+      "path": "a277439/kernel_polynomial_track/coefficient_bridge_checks.json",
+      "bytes": 4780,
+      "sha256": "812254c840b4e821344e129cf63d50822c612374c9a5edbb2df9253e52fa6dd4"
+    },
+    {
+      "path": "a277439/kernel_polynomial_track/coefficient_bridge_probe.py",
+      "bytes": 5440,
+      "sha256": "5cc3f7acb6f834646178d5fc3dea0553f42c80c6d3baa76a807b5e67186b95ea"
+    },
+    {
+      "path": "a277439/kernel_polynomial_track/family20_independent_check.py",
+      "bytes": 2307,
+      "sha256": "eed541cd782f0ed5b835f2c5d7c0e0a0b1e85eff84f9bac98f03c1a8e5f39272"
+    },
+    {
+      "path": "a277439/kernel_polynomial_track/family20_independent_checks.json",
+      "bytes": 7431,
+      "sha256": "b2a055faf0dc9f1f90f22f678079f9542ffc66141ccbaee985bbb016a2f48828"
     },
     {
       "path": "a277439/kernel_polynomial_track/independent_review.py",
@@ -506,6 +566,21 @@
       "path": "a277439/large_prime_lemma.md",
       "bytes": 5111,
       "sha256": "334ce7e976c2c1e3de6d173461ad3bd0589b44f870f942d74900662100384ae2"
+    },
+    {
+      "path": "a277439/odd_binary_theory_track/README.md",
+      "bytes": 8712,
+      "sha256": "18e4918712cbc8305b6c5c18a80307c871479f46810abe0b6d3bdb6f19bc54f1"
+    },
+    {
+      "path": "a277439/odd_binary_theory_track/targeted_bit_repairs.py",
+      "bytes": 7413,
+      "sha256": "162dbb0ae4b0d749f80136d51e1bcf250413ae0b2a42d26bb6334613d7d95e5e"
+    },
+    {
+      "path": "a277439/odd_binary_theory_track/targeted_bit_repairs_results.json",
+      "bytes": 2153,
+      "sha256": "02278614c4a41b7262bba950fd8dd9d8211d8b4b9daa7143d64dbadc677ff4ae"
     },
     {
       "path": "a277439/odd_sector_track/README.md",
@@ -653,6 +728,26 @@
       "sha256": "57b5047ee0157a722bda10fee76839fac4a0f5192ff966b5d0ad6aafb2fcd6d6"
     },
     {
+      "path": "a277439/prime_certificate_track/README.md",
+      "bytes": 2384,
+      "sha256": "e720dba264baf8d266a93b917876290900918b2e74a43290446b9f73ba30bbde"
+    },
+    {
+      "path": "a277439/prime_certificate_track/pratt_certificates.json",
+      "bytes": 5224,
+      "sha256": "e53b4b86eeb8c7a23277b44fe1bf243f08b370b4f8a976a98b3b318fac4c3c6d"
+    },
+    {
+      "path": "a277439/prime_certificate_track/pratt_checks.json",
+      "bytes": 1817,
+      "sha256": "7afc68d9e170726758825fd37e97ce5f75377e2da6c377efe0cfb6bfb3688e71"
+    },
+    {
+      "path": "a277439/prime_certificate_track/verify_pratt.py",
+      "bytes": 3589,
+      "sha256": "94fa75b1fcccf762c95a38d2da1d80880490a112446c18b76ad62f885e24041f"
+    },
+    {
       "path": "a277439/probe.py",
       "bytes": 1663,
       "sha256": "442774e9ef6774faff8e21d7472684551fd969dc469fcdb977ea94c4d3fd101b"
@@ -749,8 +844,8 @@
     },
     {
       "path": "a277439/verify_lean.sh",
-      "bytes": 1208,
-      "sha256": "62775c53a298b59b83a33041b6582c651dbfb97c87ff9ab1bc147466fbce4eca"
+      "bytes": 1244,
+      "sha256": "6697415ce4ef2c9f565a135364ebd735e596d9b04268b9deeff218a5921cd403"
     },
     {
       "path": "a277439/verify_sparse_witness.py",

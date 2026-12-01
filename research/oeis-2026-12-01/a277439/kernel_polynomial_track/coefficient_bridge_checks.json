@@ -1,0 +1,272 @@
+{
+  "status": "All exact checks passed. Written coefficient theorems and four prime-indexed families do not settle the full A277439 conjecture.",
+  "maximal_support_and_unit_leading_coefficients": 300,
+  "outer_shell_sign_checks": 1658,
+  "guaranteed_second_offset_checks": 230,
+  "x_basis_and_inverse_binomial_checks": 5326,
+  "tail_counterexample": {
+    "a": 8,
+    "threshold": 2,
+    "signed_tail": -1
+  },
+  "parity_counterexample": {
+    "a": 6,
+    "positive_odd_offsets": -1
+  },
+  "small_family_exception_count": 36,
+  "small_family_certificates": [
+    {
+      "p": 2,
+      "offset": -16,
+      "n": 24,
+      "denominator_prime": 5,
+      "valuation": -1
+    },
+    {
+      "p": 2,
+      "offset": -14,
+      "n": 26,
+      "denominator_prime": 3,
+      "valuation": -3
+    },
+    {
+      "p": 2,
+      "offset": 14,
+      "n": 54,
+      "denominator_prime": 11,
+      "valuation": -1
+    },
+    {
+      "p": 2,
+      "offset": 16,
+      "n": 56,
+      "denominator_prime": 19,
+      "valuation": -1
+    },
+    {
+      "p": 3,
+      "offset": -16,
+      "n": 44,
+      "denominator_prime": 5,
+      "valuation": -1
+    },
+    {
+      "p": 3,
+      "offset": -14,
+      "n": 46,
+      "denominator_prime": 5,
+      "valuation": -1
+    },
+    {
+      "p": 3,
+      "offset": 14,
+      "n": 74,
+      "denominator_prime": 3,
+      "valuation": -2
+    },
+    {
+      "p": 3,
+      "offset": 16,
+      "n": 76,
+      "denominator_prime": 11,
+      "valuation": -1
+    },
+    {
+      "p": 5,
+      "offset": -16,
+      "n": 84,
+      "denominator_prime": 17,
+      "valuation": -1
+    },
+    {
+      "p": 5,
+      "offset": -14,
+      "n": 86,
+      "denominator_prime": 29,
+      "valuation": -1
+    },
+    {
+      "p": 5,
+      "offset": 14,
+      "n": 114,
+      "denominator_prime": 23,
+      "valuation": -1
+    },
+    {
+      "p": 5,
+      "offset": 16,
+      "n": 116,
+      "denominator_prime": 23,
+      "valuation": -1
+    },
+    {
+      "p": 7,
+      "offset": -16,
+      "n": 124,
+      "denominator_prime": 41,
+      "valuation": -1
+    },
+    {
+      "p": 7,
+      "offset": -14,
+      "n": 126,
+      "denominator_prime": 5,
+      "valuation": -3
+    },
+    {
+      "p": 7,
+      "offset": 14,
+      "n": 154,
+      "denominator_prime": 31,
+      "valuation": -1
+    },
+    {
+      "p": 7,
+      "offset": 16,
+      "n": 156,
+      "denominator_prime": 31,
+      "valuation": -1
+    },
+    {
+      "p": 11,
+      "offset": -16,
+      "n": 204,
+      "denominator_prime": 41,
+      "valuation": -1
+    },
+    {
+      "p": 11,
+      "offset": -14,
+      "n": 206,
+      "denominator_prime": 41,
+      "valuation": -1
+    },
+    {
+      "p": 11,
+      "offset": 14,
+      "n": 234,
+      "denominator_prime": 47,
+      "valuation": -1
+    },
+    {
+      "p": 11,
+      "offset": 16,
+      "n": 236,
+      "denominator_prime": 79,
+      "valuation": -1
+    },
+    {
+      "p": 13,
+      "offset": -16,
+      "n": 244,
+      "denominator_prime": 3,
+      "valuation": -11
+    },
+    {
+      "p": 13,
+      "offset": -14,
+      "n": 246,
+      "denominator_prime": 19,
+      "valuation": -1
+    },
+    {
+      "p": 13,
+      "offset": 14,
+      "n": 274,
+      "denominator_prime": 7,
+      "valuation": -1
+    },
+    {
+      "p": 13,
+      "offset": 16,
+      "n": 276,
+      "denominator_prime": 11,
+      "valuation": -2
+    },
+    {
+      "p": 17,
+      "offset": -16,
+      "n": 324,
+      "denominator_prime": 17,
+      "valuation": -2
+    },
+    {
+      "p": 17,
+      "offset": -14,
+      "n": 326,
+      "denominator_prime": 17,
+      "valuation": -1
+    },
+    {
+      "p": 17,
+      "offset": 14,
+      "n": 354,
+      "denominator_prime": 17,
+      "valuation": -1
+    },
+    {
+      "p": 17,
+      "offset": 16,
+      "n": 356,
+      "denominator_prime": 17,
+      "valuation": -4
+    },
+    {
+      "p": 19,
+      "offset": -16,
+      "n": 364,
+      "denominator_prime": 19,
+      "valuation": -1
+    },
+    {
+      "p": 19,
+      "offset": -14,
+      "n": 366,
+      "denominator_prime": 19,
+      "valuation": -1
+    },
+    {
+      "p": 19,
+      "offset": 14,
+      "n": 394,
+      "denominator_prime": 19,
+      "valuation": -1
+    },
+    {
+      "p": 19,
+      "offset": 16,
+      "n": 396,
+      "denominator_prime": 19,
+      "valuation": -1
+    },
+    {
+      "p": 23,
+      "offset": -16,
+      "n": 444,
+      "denominator_prime": 23,
+      "valuation": -1
+    },
+    {
+      "p": 23,
+      "offset": -14,
+      "n": 446,
+      "denominator_prime": 23,
+      "valuation": -1
+    },
+    {
+      "p": 23,
+      "offset": 14,
+      "n": 474,
+      "denominator_prime": 23,
+      "valuation": -1
+    },
+    {
+      "p": 23,
+      "offset": 16,
+      "n": 476,
+      "denominator_prime": 23,
+      "valuation": -1
+    }
+  ],
+  "failures": []
+}

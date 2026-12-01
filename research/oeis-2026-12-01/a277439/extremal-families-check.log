@@ -1,0 +1,14 @@
+Standalone Lean compile of ExtremalFamilies.lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Source SHA256: 89c7665f5be330e7c1b7fda60d3cf8f4abb65a0e083fee80401a36b12994cc6f
+Working directory: /workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures
+LEAN_PATH: /workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean
+Command: /workspace/scratch/d850dbad56ba/lean-runtime/lean-4.33.1-linux/bin/lean -j1 -o .lake/build/lib/lean/OMAResearch/A277439/ExtremalFamilies.olean OMAResearch/A277439/ExtremalFamilies.lean
+
+'ResearchCheckpoint.A277439.E_four_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.E_four_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.four_prime_minus_three_nonfixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.four_prime_plus_three_nonfixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Exit code: 0
+Elapsed seconds: 304.188

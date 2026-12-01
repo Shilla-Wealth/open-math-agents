@@ -1,0 +1,25 @@
+Standalone Lean compile of EfficientValuation.lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Source SHA256: b6c15b099c97fe0b917c397da0f4e2ff7b9bf77a22450a61420d0fb06335515f
+Working directory: /workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures
+LEAN_PATH: /workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean
+Command: /workspace/scratch/d850dbad56ba/lean-runtime/lean-4.33.1-linux/bin/lean -j1 -o .lake/build/lib/lean/OMAResearch/A277439/EfficientValuation.olean OMAResearch/A277439/EfficientValuation.lean
+
+'ResearchCheckpoint.A277439.valuation_truncated_of_lt_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_support_interval_of_lt_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.valuation_eq_kernel_of_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.E_147_99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.E_111523_111293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.prime_40572470558401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.prime_1816716189251' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.witness_5964153172084899' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.witness_202605639573839043' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.nonfixed_5964153172084899' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.nonfixed_202605639573839043' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.E_recurrence_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.nonfixed_of_kernel_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Exit code: 0
+Elapsed seconds: 287.872

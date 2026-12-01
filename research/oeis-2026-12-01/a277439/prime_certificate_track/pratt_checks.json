@@ -1,0 +1,95 @@
+{
+  "status": "Exact Lucas/Pratt certificate checks passed; not a Lean certificate",
+  "root_primes": [
+    40572470558401,
+    277491455519,
+    1816716189251
+  ],
+  "certificate_nodes": 26,
+  "modular_checks": 94,
+  "root_details": [
+    {
+      "n": 277491455519,
+      "base": 11,
+      "residues": [
+        {
+          "q": 2,
+          "power_residue": 277491455518
+        },
+        {
+          "q": 1117,
+          "power_residue": 36280683005
+        },
+        {
+          "q": 124212827,
+          "power_residue": 105363722450
+        }
+      ]
+    },
+    {
+      "n": 1816716189251,
+      "base": 2,
+      "residues": [
+        {
+          "q": 2,
+          "power_residue": 1816716189250
+        },
+        {
+          "q": 5,
+          "power_residue": 712632464884
+        },
+        {
+          "q": 193,
+          "power_residue": 991136730819
+        },
+        {
+          "q": 521,
+          "power_residue": 886923147548
+        },
+        {
+          "q": 72269,
+          "power_residue": 599620215371
+        }
+      ]
+    },
+    {
+      "n": 40572470558401,
+      "base": 7,
+      "residues": [
+        {
+          "q": 2,
+          "power_residue": 40572470558400
+        },
+        {
+          "q": 3,
+          "power_residue": 22363056071532
+        },
+        {
+          "q": 5,
+          "power_residue": 22044990535763
+        },
+        {
+          "q": 11,
+          "power_residue": 23267290095971
+        },
+        {
+          "q": 17,
+          "power_residue": 38548918704626
+        },
+        {
+          "q": 197,
+          "power_residue": 14560253924226
+        },
+        {
+          "q": 199,
+          "power_residue": 12174624315905
+        },
+        {
+          "q": 1153,
+          "power_residue": 29065269650104
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

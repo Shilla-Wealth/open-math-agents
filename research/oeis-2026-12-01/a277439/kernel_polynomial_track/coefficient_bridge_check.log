@@ -1,0 +1,18 @@
+{
+  "status": "All exact checks passed. Written coefficient theorems and four prime-indexed families do not settle the full A277439 conjecture.",
+  "maximal_support_and_unit_leading_coefficients": 300,
+  "outer_shell_sign_checks": 1658,
+  "guaranteed_second_offset_checks": 230,
+  "x_basis_and_inverse_binomial_checks": 5326,
+  "tail_counterexample": {
+    "a": 8,
+    "threshold": 2,
+    "signed_tail": -1
+  },
+  "parity_counterexample": {
+    "a": 6,
+    "positive_odd_offsets": -1
+  },
+  "small_family_exception_count": 36,
+  "failures": []
+}

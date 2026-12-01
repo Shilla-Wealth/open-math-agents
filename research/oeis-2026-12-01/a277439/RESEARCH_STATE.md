@@ -18,6 +18,14 @@ counterexample. None of the partial results below constitutes completion.
   Overlapping bands are retained. Its only main hypotheses are prime p
   and n>0. The source-modulus recurrence and the finite reindexing are also
   proved without a large-prime assumption.
+- `EfficientValuation.lean`: when n<p^2, the exact coefficient interval is
+  floor(n/(p+1))+1 through floor((n-1)/(p-1)). Sparse gcd recurrences give
+  compact certificates. The module proves the witness primes, exact
+  valuations, and c(n)!=n unconditionally for the two individual indices
+  5,964,153,172,084,899 and 202,605,639,573,839,043.
+- `ExtremalFamilies.lean`: c(4p-3)!=4p-3 for every prime p>=7, and
+  c(4p+3)!=4p+3 for every prime p>=11. In each case the p-valuation of
+  c(n) is exactly one, while p does not divide n.
 
 All printed axiom dependencies are exactly `propext`, `Classical.choice`,
 and `Quot.sound`. The imported canonical target contains an unproved main,
@@ -25,9 +33,13 @@ but none of these results depends on it or on `sorryAx`. The portable
 `verify_lean.sh` build of the first three modules passed end to end; see
 `complete-lean-audit.log`. The fourth module subsequently passed both the
 persistent checker and a standalone Lean 4.33.1 compile, exit 0, with all
-six axiom audits standard-only. See `global-valuation-check.log` and
-`global_valuation_build_notes.md`. The build script now includes all four
-modules; the revised whole script has not been rerun as one invocation.
+six axiom audits standard-only. `EfficientValuation` and `ExtremalFamilies`
+also passed standalone builds, exit 0, with thirteen and four standard-only
+audits respectively. See `global-valuation-check.log`,
+`efficient-valuation-check.log`, `extremal-families-check.log`, and their
+build notes. The build script now includes all six modules; the revised
+whole script has not been rerun as one invocation. No full-range finite
+scan is being relabeled as a Lean-certified computation.
 
 ## Reviewed mathematical arguments outside Lean
 
@@ -53,6 +65,15 @@ modules; the revised whole script has not been rerun as one invocation.
   gives an explicit chain-coefficient formula and a shorter resolvent
   proof. These are written, reviewed theorems, not Lean results; they do
   not control the individual coefficients selected at a fixed n.
+- A coefficient bridge proves the exact support endpoint h(a), obtained
+  from descending prime-factor prefixes, and C(a,+/-h(a))=lambda(a).
+  An explicit outer region has a controlled sign, and a protected second
+  offset is nonzero. Together with exact alias isolation, this proves
+  that c(20p-16), c(20p-14), c(20p+14), and c(20p+16) are nonintegral for
+  every prime p. For p>=29 the p-valuation is exactly -1. The 36 smaller
+  cases have explicit negative-prime certificates independently checked
+  by the original rational recurrence. These are reviewed written proofs,
+  not additional Lean-certified families. They include H2 index 594.
 - A graph-preserving affine lift has an explicit protected multiplicity
   at each neighboring root, proving that its denominator is formally
   nonconstant whenever a neighbor is composite. Specialization remains
@@ -76,6 +97,16 @@ coefficient-two capped runs timed out. These are solver observations,
 not certified finite proofs or a universal theorem. The old positive odd
 unit relation uses repeated terms and therefore does not refute the
 binary assertion. See `integrality_track/README.md`.
+
+The later `odd_binary_theory_track/README.md` proves the exact next-band
+formula for N<5p and p>=5. It also gives a valid descent when a prime
+maximum has a prime companion and an integer completion using distinct,
+smaller, unselected odd indices. The required disjoint completion has not
+been proved to exist. A four-term example at maximum 47 satisfies all
+prime-integrality constraints at primes>=5 but overlaps the proposed
+completion; its 2- and 3-valuations are negative. A targeted 20,416-case
+repair attempt within the existing 5,001 prefix found no integral product.
+This excludes only that repair construction, not the full finite prefix.
 
 ## Exact computational evidence
 
@@ -138,8 +169,18 @@ published theorem or complete upstream proof among the sources checked.
 
 The later reviewed developments are documented in
 `kernel_polynomial_track/WEIGHTED_KERNEL.md`, its `INDEPENDENT_REVIEW.md`,
-and `affine_descent_track/README.md`. Their independent finite checks
-support the written deductions but do not replace the general proofs.
-Further coefficient-bridge, odd-binary, and efficient Lean-certificate
-work may be in progress outside the frozen checkpoint. Do not treat
-unfinished source or partial logs as checked results.
+`coefficient_bridge.md`, `FAMILY20_INDEPENDENT_REVIEW.md`, and
+`affine_descent_track/README.md`. Their independent finite checks support
+the written deductions but do not replace the general proofs.
+
+The new endpoint theorem still allows cancellation across different
+coefficients: at n=14,p=3 the two extremal terms C(5,-1)=-1 and C(6,-4)=1
+cancel. Positivity of whole polynomials, outer coefficients, or parity
+sums must not be substituted for the missing joint noncancellation proof.
+
+The next priority is an unrestricted obstruction or a descent preserving
+the actual neighboring-divisor structure. The two large formal
+certificates validate the method; further sample certification should
+not displace work on that universal gap. All six delivered proof modules
+are checked. New or unfinished files in a later workspace are not checked
+merely because they import them.

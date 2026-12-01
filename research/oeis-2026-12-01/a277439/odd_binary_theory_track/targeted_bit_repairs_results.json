@@ -1,0 +1,117 @@
+{
+  "limit": 5001,
+  "purpose": "one-block compression of bit/threshold seeds from the saved odd unit relation",
+  "saved_relation_reverified": true,
+  "relation_max_index": 723,
+  "relation_prime_coordinates": 30,
+  "distinct_nonempty_seeds": 58,
+  "mixed_relation_seeds": [
+    [
+      13,
+      25
+    ],
+    [
+      13,
+      23,
+      25,
+      47
+    ],
+    [
+      83,
+      165
+    ]
+  ],
+  "raw_single_or_companion_blocks": 2729,
+  "blocks_rejected_for_unrepairable_external_negative_prime": 2377,
+  "retained_blocks": 352,
+  "overlap_rejected": 0,
+  "exact_seed_block_pairs_checked": 20416,
+  "witness": null,
+  "three_closest_failures": [
+    {
+      "score": [
+        2,
+        152,
+        3
+      ],
+      "seed": [
+        99
+      ],
+      "block": [
+        487,
+        973
+      ],
+      "negative_coordinates": {
+        "3": -78,
+        "2": -74
+      }
+    },
+    {
+      "score": [
+        2,
+        167,
+        4
+      ],
+      "seed": [
+        13,
+        25
+      ],
+      "block": [
+        487,
+        973
+      ],
+      "negative_coordinates": {
+        "3": -83,
+        "2": -84
+      }
+    },
+    {
+      "score": [
+        2,
+        170,
+        4
+      ],
+      "seed": [
+        99,
+        323
+      ],
+      "block": [
+        809,
+        1619
+      ],
+      "negative_coordinates": {
+        "3": -122,
+        "2": -48
+      }
+    }
+  ],
+  "five_band_coordinate_checks": 2603,
+  "companion_83_165_exact_product": "186004350/21853",
+  "companion_83_165_prime_exponents": {
+    "2": 1,
+    "41": -2,
+    "5": 2,
+    "3": 12,
+    "7": 1,
+    "13": -1
+  },
+  "completion_at_maximum_47": {
+    "completion_set": [
+      13,
+      25
+    ],
+    "completion_product": "25/9216",
+    "D48": "42467328/25",
+    "integer_completion_2D48_times_completion_product": 9216,
+    "overlap_obstruction_set": [
+      13,
+      23,
+      25,
+      47
+    ],
+    "overlap_obstruction_exact_product": "29375/782757789696",
+    "all_upper_band_constraints_pass": true
+  },
+  "range_extension": false,
+  "scope_warning": "Failure to find a repair says nothing about all binary sets in this range or the unrestricted theorem."
+}
