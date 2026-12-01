@@ -7,9 +7,11 @@ The universal **lower-strip identity** in Section 1 and its noncentral
 obstruction are now proved in `ValuationKernel.lean`, independently compiled,
 and audited with only the standard Lean axioms. The odd-coefficient sign
 and noncancellation results are proved separately in `KernelParity.lean`.
-The upper-strip identity, endpoint closed forms, and prime-power arguments
-below remain written mathematical arguments with exact computational checks;
-they have not themselves been formalized in Lean. None of these results
+The endpoint recurrence and bounds, the prime-square valuation formula,
+and the prime-cube-neighbor obstruction are now formalized in the separately
+checked `PrimeSquareValuation.lean`. The upper-strip identity, further
+endpoint closed forms, and remaining prime-power arguments below retain
+their written mathematical status; not all have been formalized in Lean. None of these results
 proves the complete remaining H2 proposition or supplies a counterexample
 to the original conjecture.
 

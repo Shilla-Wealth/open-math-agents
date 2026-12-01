@@ -1,0 +1,145 @@
+{
+  "method": "literal i-indexed canonical Fraction recurrence; no imported research implementation",
+  "evaluated_N": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "finite_boundary_checks": [
+    {
+      "N": 2,
+      "selected_odd_indices": [
+        3
+      ],
+      "numerator": 3,
+      "denominator": 2,
+      "witness_prime": 2,
+      "witness_valuation": -1
+    },
+    {
+      "N": 3,
+      "selected_odd_indices": [
+        5
+      ],
+      "numerator": 5,
+      "denominator": 6,
+      "witness_prime": 3,
+      "witness_valuation": -1
+    },
+    {
+      "N": 4,
+      "selected_odd_indices": [
+        5,
+        7
+      ],
+      "numerator": 35,
+      "denominator": 144,
+      "witness_prime": 3,
+      "witness_valuation": -2
+    },
+    {
+      "N": 5,
+      "selected_odd_indices": [
+        3,
+        7,
+        9
+      ],
+      "numerator": 189,
+      "denominator": 640,
+      "witness_prime": 5,
+      "witness_valuation": -1
+    },
+    {
+      "N": 6,
+      "selected_odd_indices": [
+        7,
+        9,
+        11
+      ],
+      "numerator": 231,
+      "denominator": 12800,
+      "witness_prime": 5,
+      "witness_valuation": -2
+    },
+    {
+      "N": 7,
+      "selected_odd_indices": [
+        9,
+        11,
+        13
+      ],
+      "numerator": 429,
+      "denominator": 22400,
+      "witness_prime": 5,
+      "witness_valuation": -2
+    },
+    {
+      "N": 8,
+      "selected_odd_indices": [
+        3,
+        5,
+        9,
+        11,
+        13,
+        15
+      ],
+      "numerator": 11583,
+      "denominator": 802816,
+      "witness_prime": 7,
+      "witness_valuation": -2
+    },
+    {
+      "N": 9,
+      "selected_odd_indices": [
+        5,
+        11,
+        13,
+        15,
+        17
+      ],
+      "numerator": 60775,
+      "denominator": 130056192,
+      "witness_prime": 7,
+      "witness_valuation": -2
+    },
+    {
+      "N": 10,
+      "selected_odd_indices": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "numerator": 46189,
+      "denominator": 2341011456,
+      "witness_prime": 7,
+      "witness_valuation": -2
+    },
+    {
+      "N": 11,
+      "selected_odd_indices": [
+        3,
+        7,
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "numerator": 4199,
+      "denominator": 17301504,
+      "witness_prime": 11,
+      "witness_valuation": -1
+    }
+  ],
+  "external_input": "Nagura 1952, printed p.180, theorem with n=2: 8<=x<p<(3/2)x for some prime p",
+  "scope": "Independent finite boundary audit; written upper-band proof plus the cited prime-interval theorem gives all N>=2. Original A277439 is not proved."
+}

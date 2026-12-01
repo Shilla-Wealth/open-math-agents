@@ -1,0 +1,434 @@
+{
+  "status": "Exact local-unit computations only; A277439 remains open.",
+  "scope": "Initial specified cases from the six previously saved own-coordinate zeros; no new scan.",
+  "case_count": 6,
+  "cases": [
+    {
+      "p": 2657,
+      "q": 163,
+      "m": 70593833,
+      "proper_divisors": [
+        163,
+        2657,
+        26569,
+        433091
+      ],
+      "local": [
+        {
+          "prime": 2657,
+          "valuation": 0,
+          "unit_residue": 6,
+          "quadratic_character": -1,
+          "term_values": [
+            [
+              163,
+              0,
+              2535
+            ],
+            [
+              2657,
+              1,
+              915
+            ],
+            [
+              26569,
+              -2,
+              536
+            ],
+            [
+              433091,
+              1,
+              1521
+            ]
+          ],
+          "recurrence_indices": 888
+        },
+        {
+          "prime": 163,
+          "valuation": 0,
+          "unit_residue": 32,
+          "quadratic_character": -1,
+          "term_values": [
+            [
+              163,
+              1,
+              1
+            ],
+            [
+              2657,
+              0,
+              122
+            ],
+            [
+              26569,
+              2,
+              80
+            ],
+            [
+              433091,
+              -3,
+              31
+            ]
+          ],
+          "recurrence_indices": 888
+        }
+      ]
+    },
+    {
+      "p": 34457,
+      "q": 587,
+      "m": 11872814033,
+      "proper_divisors": [
+        587,
+        34457,
+        344569,
+        20226259
+      ],
+      "local": [
+        {
+          "prime": 34457,
+          "valuation": 0,
+          "unit_residue": 31886,
+          "quadratic_character": -1,
+          "term_values": [
+            [
+              587,
+              0,
+              23850
+            ],
+            [
+              34457,
+              1,
+              32082
+            ],
+            [
+              344569,
+              -2,
+              18698
+            ],
+            [
+              20226259,
+              1,
+              11991
+            ]
+          ],
+          "recurrence_indices": 4113
+        },
+        {
+          "prime": 587,
+          "valuation": 0,
+          "unit_residue": 146,
+          "quadratic_character": -1,
+          "term_values": [
+            [
+              587,
+              1,
+              192
+            ],
+            [
+              34457,
+              0,
+              263
+            ],
+            [
+              344569,
+              2,
+              123
+            ],
+            [
+              20226259,
+              -3,
+              508
+            ]
+          ],
+          "recurrence_indices": 4113
+        }
+      ]
+    },
+    {
+      "p": 341141,
+      "q": 1847,
+      "m": 1163771477669,
+      "proper_divisors": [
+        1847,
+        341141,
+        3411409,
+        630087427
+      ],
+      "local": [
+        {
+          "prime": 341141,
+          "valuation": 0,
+          "unit_residue": 113327,
+          "quadratic_character": -1,
+          "term_values": [
+            [
+              1847,
+              0,
+              256889
+            ],
+            [
+              341141,
+              1,
+              294102
+            ],
+            [
+              3411409,
+              -2,
+              108959
+            ],
+            [
+              630087427,
+              1,
+              312717
+            ]
+          ],
+          "recurrence_indices": 13996
+        },
+        {
+          "prime": 1847,
+          "valuation": 0,
+          "unit_residue": 1745,
+          "quadratic_character": 1,
+          "term_values": [
+            [
+              1847,
+              1,
+              1154
+            ],
+            [
+              341141,
+              0,
+              219
+            ],
+            [
+              3411409,
+              2,
+              1088
+            ],
+            [
+              630087427,
+              -3,
+              1672
+            ]
+          ],
+          "recurrence_indices": 13996
+        }
+      ]
+    },
+    {
+      "p": 373649,
+      "q": 1933,
+      "m": 1396135378361,
+      "proper_divisors": [
+        1933,
+        373649,
+        3736489,
+        722263517
+      ],
+      "local": [
+        {
+          "prime": 373649,
+          "valuation": 0,
+          "unit_residue": 50027,
+          "quadratic_character": 1,
+          "term_values": [
+            [
+              1933,
+              0,
+              130344
+            ],
+            [
+              373649,
+              1,
+              264311
+            ],
+            [
+              3736489,
+              -2,
+              134466
+            ],
+            [
+              722263517,
+              1,
+              326704
+            ]
+          ],
+          "recurrence_indices": 13373
+        },
+        {
+          "prime": 1933,
+          "valuation": 0,
+          "unit_residue": 1634,
+          "quadratic_character": 1,
+          "term_values": [
+            [
+              1933,
+              1,
+              350
+            ],
+            [
+              373649,
+              0,
+              1190
+            ],
+            [
+              3736489,
+              2,
+              590
+            ],
+            [
+              722263517,
+              -3,
+              511
+            ]
+          ],
+          "recurrence_indices": 13373
+        }
+      ]
+    },
+    {
+      "p": 3847721,
+      "q": 6203,
+      "m": 148049565090689,
+      "proper_divisors": [
+        6203,
+        3847721,
+        38477209,
+        23867413363
+      ],
+      "local": [
+        {
+          "prime": 3847721,
+          "valuation": 0,
+          "unit_residue": 3259671,
+          "quadratic_character": 1,
+          "term_values": [
+            [
+              6203,
+              0,
+              101353
+            ],
+            [
+              3847721,
+              1,
+              2445829
+            ],
+            [
+              38477209,
+              -2,
+              186595
+            ],
+            [
+              23867413363,
+              1,
+              2606979
+            ]
+          ],
+          "recurrence_indices": 59575
+        },
+        {
+          "prime": 6203,
+          "valuation": 0,
+          "unit_residue": 943,
+          "quadratic_character": 1,
+          "term_values": [
+            [
+              6203,
+              1,
+              4728
+            ],
+            [
+              3847721,
+              0,
+              4950
+            ],
+            [
+              38477209,
+              2,
+              151
+            ],
+            [
+              23867413363,
+              -3,
+              2128
+            ]
+          ],
+          "recurrence_indices": 59575
+        }
+      ]
+    },
+    {
+      "p": 8691833,
+      "q": 9323,
+      "m": 755479600307057,
+      "proper_divisors": [
+        9323,
+        8691833,
+        86918329,
+        81033959059
+      ],
+      "local": [
+        {
+          "prime": 8691833,
+          "valuation": 0,
+          "unit_residue": 5411747,
+          "quadratic_character": -1,
+          "term_values": [
+            [
+              9323,
+              0,
+              326654
+            ],
+            [
+              8691833,
+              1,
+              5663620
+            ],
+            [
+              86918329,
+              -2,
+              4982429
+            ],
+            [
+              81033959059,
+              1,
+              4740207
+            ]
+          ],
+          "recurrence_indices": 88528
+        },
+        {
+          "prime": 9323,
+          "valuation": 0,
+          "unit_residue": 1173,
+          "quadratic_character": 1,
+          "term_values": [
+            [
+              9323,
+              1,
+              5843
+            ],
+            [
+              8691833,
+              0,
+              146
+            ],
+            [
+              86918329,
+              2,
+              1680
+            ],
+            [
+              81033959059,
+              -3,
+              1249
+            ]
+          ],
+          "recurrence_indices": 88528
+        }
+      ]
+    }
+  ],
+  "trial_factorizations": 179781
+}

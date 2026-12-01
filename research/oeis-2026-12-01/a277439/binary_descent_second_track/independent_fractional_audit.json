@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "method": "independent SPF source factorization and forward canonical divisor propagation",
+  "saved_columns_checked": 31,
+  "participating_prime_coordinates": 30,
+  "all_integer_valuation_sums_zero": true,
+  "maximum_index": 723,
+  "maximum_weight": 8906678027,
+  "unit_coordinate": 99,
+  "total_fractional_mass": [
+    42758915695,
+    8906678027
+  ],
+  "scope": "Exact feasible nonbinary point for the full box-plus-valuation LP and x_99=1; no integral binary product or A277439 counterexample."
+}

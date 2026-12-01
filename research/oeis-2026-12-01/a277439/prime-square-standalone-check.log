@@ -1,0 +1,26 @@
+source_sha256=31938018e3c8232e66ef209efae3e92aaf3e37e33d91302449be778d9e824055
+OMAResearch/A277439/PrimeSquareValuation.lean:211:61: warning: Variable name `hp3` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp3
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ResearchCheckpoint.A277439.E_endpoint_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.E_endpoint_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_divisor_prime_square_sub_one_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.valuation_prime_square_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_prime_square_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_repeated_largest_prime_product_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.repeated_largest_prime_neighbor_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.prime_cube_neighbor_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+{'exit_code': 0, 'elapsed_seconds': 313.96, 'log': '/workspace/scratch/2dc84075b2cf/prime-square-third-compile.log'}
+
+Artifact check after this run: PrimeSquareValuation.olean had 0 bytes during a disk-full event.
+The source kernel check and eight standard-only reports completed, but this was not a usable serialized build.
+See prime-square-valuation-check.log for the subsequent script verification and artifact-size check.

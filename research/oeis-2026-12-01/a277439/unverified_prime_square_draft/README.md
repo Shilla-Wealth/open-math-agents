@@ -1,9 +1,11 @@
 # Unverified prime-square formalization draft
 
 This directory preserves an unfinished formalization attempt from 1 December
-2026. **It is not a checked Lean module and is not included in the seven
-verified modules or in `verify_lean.sh`.** The `.lean.txt` extension is
-intentional.
+2026. **This historical text is not a checked Lean module.** Its
+`.lean.txt` extension is intentional. A later pass repaired its actual
+elaboration errors in the separate `../PrimeSquareValuation.lean`, now
+the eighth checked module. This archived draft is unchanged and remains
+excluded from `verify_lean.sh`; see `../prime_square_valuation_notes.md`.
 
 The draft aims to formalize the previously reviewed prime-square valuation
 formula and bounds, then the repeated-largest-prime and prime-cube neighbor
@@ -18,7 +20,9 @@ returned exit code 1. No standalone success was obtained. No theorem in this
 draft is counted as a formal result in this checkpoint.
 
 The text contains attempted proofs without `sorry`, `admit`, or new axioms.
-Its elaboration and proof validity remain unchecked; the next formalization
-pass must run the full source and inspect actual errors and axiom reports.
-The independently verified result of this run is the separate
-`../CofactorValuation.lean`, with standalone exit code 0.
+The subsequent formalization pass ran this draft and found real elaboration
+errors before repairing them in the separately delivered source. This
+archived text is not retroactively certified. The final repaired source
+passed the selected-module script with eight standard-only axiom reports;
+its independent review and actual successful log are linked from the
+formalization notes. The earlier cofactor result remains checked separately.

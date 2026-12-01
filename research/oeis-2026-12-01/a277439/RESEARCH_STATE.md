@@ -34,6 +34,15 @@ counterexample. None of the partial results below constitutes completion.
   and v_p(c(d))=0 if kd=p^2+1 with p>=3 and k>=3. The conditional
   obstruction retains an explicit nonzero-coordinate hypothesis.
 
+- `PrimeSquareValuation.lean`: the exact endpoint recurrence and bounds,
+  v_p(c(p^2))=2-E((p+1)/2,1) in [1,3] for odd prime p, and strictly
+  positive own-prime coordinates for D(p^2*q), q<p prime, and D(p^3).
+  It excludes an original n>2 when one neighbor has either of these forms
+  and the other neighbor is prime, allowing either orientation. The
+  repeated prime in p^2*q is the larger prime; this does not cover the
+  previously failed p*q^2 family. These were reviewed written results
+  before this formalization, not a newly completed unrestricted proof.
+
 All printed axiom dependencies are exactly `propext`, `Classical.choice`,
 and `Quot.sound`. The imported canonical target contains an unproved main,
 but none of these results depends on it or on `sorryAx`. The portable
@@ -47,10 +56,16 @@ audits respectively. See `global-valuation-check.log`,
 build notes. `CofactorValuation` passed the persistent checker and its
 standalone pinned compiler, exit 0, with eleven standard-only axiom audits;
 see `cofactor-valuation-check.log` and `cofactor_valuation_notes.md`.
-The updated `verify_lean.sh` includes all seven modules. An optional
+`PrimeSquareValuation` passed the selected-module `verify_lean.sh` invocation
+with explicit prepared package paths: exit 0, eight standard-only axiom
+reports, and a nonempty compiled artifact. See
+`prime-square-valuation-check.log` and `prime_square_valuation_notes.md`.
+The selected run compares the canonical and seven prerequisite sources
+with the checkpoint and retains their individually checked artifacts.
+The updated default `verify_lean.sh` includes all eight modules. An optional
 rerun of the six unchanged prerequisites was interrupted at ValuationKernel
 after canonical and LargePrime completed, with observed exit code 130;
-see `six-module-rerun-interrupted.log`. No successful whole seven-module
+see `six-module-rerun-interrupted.log`. No successful whole-eight-module
 invocation is claimed. Each delivered module retains its individual
 successful check and standard-only axiom audit.
 No full-range finite scan is being relabeled as a Lean-certified computation.
@@ -60,8 +75,8 @@ No full-range finite scan is being relabeled as a Lean-certified computation.
 - The written path-bijection proof of the exact global prime-valuation
   formula has a separate independent review. The formula itself is now
   checked in Lean, as described above.
-- The prime-square valuation formula excludes an index with a prime-cube
-  neighbor and a prime other neighbor.
+- The previously reviewed prime-square and prime-cube-neighbor arguments
+  are now formalized in `PrimeSquareValuation.lean` as described above.
 - Both quadratic families n=2p^2-1 and n=2p^2+1 are excluded for every prime
   p. Their valuations are strictly negative; the exact formulas and all
   small-prime exceptions are in `independent-track/quadratic_family.md`.
@@ -108,8 +123,9 @@ No full-range finite scan is being relabeled as a Lean-certified computation.
 - For an odd prime p and 1<=s<=p-2, the new near-square formula is
   v_p(D(p^2+s))=sum_{k>=2, k|gcd(p+1,s+1)} E((p+1)/k,(s+1)/k).
   For 2<=s<=p-2 the negative-offset formula replaces p+1,s+1 by p-1,s-1;
-  at s=1 on the negative side the value is zero. At an original root
-  n=p^2+1 with p>=5, its own-prime denominator coordinate vanishes exactly
+  at s=1 on the negative side the value is zero. These general formulas
+  recover the earlier classification in `theory/square_boundary_and_series.md`:
+  at an original root n=p^2+1 with p>=5, its own-prime denominator coordinate vanishes exactly
   when p+1=3*2^r with r odd. Outside that parameter class the p-coordinate
   proves nonintegrality. The reviewed all-parameter proofs and 506
   independent literal-rational product checks are in
@@ -125,7 +141,7 @@ No full-range finite scan is being relabeled as a Lean-certified computation.
   not a new Lean certificate or a uniform exceptional-family proof.
   See `binary_carry_track/EXCEPTIONAL_SQUARE_FAMILY.md`.
 
-## Latest cofactor route and its limits
+## Cofactor route and its limits
 
 The earlier conversational cofactor note was absent from the latest remote
 checkpoint. This pass reconstructed it from the canonical recurrence,
@@ -189,6 +205,112 @@ n+1=3*59*103, and (v_2(S),v_3(S))=(52,52). Independent exact rational
 arithmetic verifies the full product; it is still nonintegral because
 v_11(S)=-10. This refutes neither binary odd nonintegrality nor the
 weaker joint-nonvanishing candidate. See `binary_carry_track/README.md`.
+
+## Latest continuation: global transformations and local arithmetic
+
+The new operator route gives a triangular, exact rational recursion for
+
+    Q(n) = product_{d=2}^n c(d)^floor(n/d),
+    t_q(n) = floor((n-1)/q) + indicator(q divides n+1),
+    Q(n) = n! product_{q=2}^{n+1} Q(t_q(n))^mu(q),  n>=2,
+    Q(0)=Q(1)=1.
+
+The rounded argument counts multiples of q in the divisor-closed set
+{1,...,n-1,n+1}. A separate ternary conjugation and a mixed 2,3 dilation
+identity are also proved. A single scalar gauge cannot simultaneously
+normalize both dilation coefficients to Laurent monomials. These are
+reviewed written identities, not new Lean modules; see
+`global_operator_second_track/OPERATORS.md` and the independent review in
+`paired_arithmetic_second_track/OPERATOR_REVIEW.md`.
+
+The attractive global integrality consequence is false. At n=22575,
+Q(n) has a 150966-bit numerator and reduced denominator
+94633984=2^18*19^2. The complete fraction was reconstructed independently
+by the rounded-Mobius recursion and by direct expansion of the canonical
+recurrence. Source-modulus nonnegativity fails even earlier in its
+specific targeted test: u_3(284)=-3, although the full v_3(Q(284))=15.
+The declared test stopped at the first negative 2-coordinate, 22575;
+no expanded A277439 interval verification is claimed.
+
+A q-integer source deformation recovers the canonical sequence at q=1,
+and its cyclotomic exponents are exactly the existing source-modulus
+responses. Formal nonconstancy does not imply nonunity at that
+specialization. Even the symmetric positive deformation of the actual
+H2 denominator at n=26 goes from 27/32 at parameter 1 to
+1835001/170000 at parameter 2. Thus it crosses 1. This rules out the
+proposed parameter-uniform exclusion argument. See the exact rational
+checks and independent review in `q_deformation_track/`.
+
+Own-prime quadratic unit characters do not repair the cofactor route.
+For m=373649*1933^2=1396135378361, both own valuations of D(m) vanish,
+while the normalized residues are 50027=33218^2 modulo 373649 and
+1634=668^2 modulo 1933. Independent computations verify that D(m) is
+a square in both corresponding local fields, but D(m)!=1. This is a
+failure of the proposed local-square lemma, not an original counterexample.
+
+There is an exact localization reduction. For an even n>2 let
+S(n)=D(n-1)D(n+1), let A_n be its actual child multiset, and set
+R=rad((n-1)(n+1)). Write x^(R) for removal of all prime powers at
+primes dividing R. Under the necessary equality hypothesis
+v_r(S(n))=0 for every r dividing R,
+
+    S(n) = product_{d in A_n} (S(d)^(R))^(-1).
+
+All source quadratic-reciprocity factors cancel using those zero
+coordinates; no constant negative sign remains. Child nontriviality
+cannot simply descend through localization: at the actual H2 root
+58906, the child 99 has S(99)=6125/51!=1 but S(99)^(R)=1. This example
+does not assert the zero-own-coordinate hypothesis at the root. See
+`paired_arithmetic_second_track/README.md` and its independent audits.
+
+The binary descent now permits overlap B intersect R when the reduced
+numerator of its overlap product divides the integer completion K.
+This is a valid conditional extension, but no required completion is
+proved to exist for every selected set. If both elementary deletion
+products are nonintegral, no selection-independent family of fixed
+completions satisfies this sufficient criterion for all syntactically
+possible overlaps; this does not assert that every such overlap is
+compatible with an actual integral product.
+
+A separate exact finite certificate excludes every disjoint collection
+of the declared companion blocks and 29 specified singletons as a
+repair of {83,165}, within the existing 5001 prefix. It verifies all
+742 retained block inequalities with nonnegative prime and index
+weights and the strict bound -415+343=-72. Two different exact
+implementations checked the certificate. It covers the declared block
+pool, not all binary odd sets through 5001. Proofs, scope and reproducible
+checks are in `binary_descent_second_track/README.md`.
+
+A precise limit on extending the capacity method is now proved. Divide
+the saved 31-term positive odd unit relation by its maximum multiplicity
+8906678027, attained at index 99. The resulting rational coefficient
+vector satisfies 0<=x_d<=1, x_99=1, total mass
+42758915695/8906678027>=1, and every prime-valuation equality. Thus the
+full box-plus-valuation LP relaxation, even with singleton seed x_99=1,
+is feasible for every ambient prefix at least 723. Two exact canonical
+implementations verify the point. This does not give an integral binary
+product; it rules out an unrestricted infeasibility proof using only
+those linear constraints. The restricted {83,165} capacity certificate
+is unaffected. See `binary_descent_second_track/fractional_unit_audit.py`
+and `independent_fractional_audit.py`.
+
+The floor-carry construction has a new uniform obstruction. Put
+F_odd(N)=product_{odd 3<=d<=N} c(d)^floor(N/d). Then for **every N>=2**,
+
+    F_odd(2N) / F_odd(N)^2 is nonintegral.
+
+Each carry exponent is zero or one, so this is a family of binary odd
+products. An odd prime 2N/3<p<N gives valuation -2; p=N gives -1.
+Nagura's published prime-interval theorem supplies such a prime for
+N>=12, and the ten smaller boundary products were checked by literal
+rational arithmetic. The same proof applies to asymmetric carries
+F_odd(a+b)/(F_odd(a)F_odd(b)) when a<=b, a+b>=24, b<=2a-3.
+This is a reviewed written infinite-family theorem with an explicit
+classical input, not a Lean theorem or a classification of all binary
+sets. It rules out the proposed balanced carry construction but supplies
+no reduction of arbitrary neighboring divisor sets to it. See
+`binary_descent_second_track/CARRY_CONSTRUCTION.md` and the separate
+review in `paired_arithmetic_second_track/`.
 
 ## Exact computational evidence
 
@@ -269,10 +391,13 @@ and 3-coordinates cannot supply that control, even in H2.
 The next priority is an unrestricted obstruction or a descent preserving
 the actual neighboring-divisor structure. The two large formal
 certificates validate the method; further sample certification should
-not displace work on that universal gap. All seven delivered proof modules
+not displace work on that universal gap. All eight delivered proof modules
 are checked. New or unfinished files in a later workspace are not checked
 merely because they import them.
-The optional prime-square formalization attempt is preserved explicitly as
-unverified text in `unverified_prime_square_draft/`; its checker was
-interrupted without a completed-check or axiom report. It is not an eighth
-checked module and is not included in `verify_lean.sh`.
+The historical prime-square draft remains unchanged as unverified text in
+`unverified_prime_square_draft/`. This continuation repaired its actual
+elaboration errors and separately delivered the checked eighth module,
+`PrimeSquareValuation.lean`. The old draft itself is not retroactively
+certified. Intermediate failed checks, an empty serialized artifact during
+a resolved disk-full event, and interrupted prerequisite rebuild attempts
+are distinguished from the final successful script run in the build notes.

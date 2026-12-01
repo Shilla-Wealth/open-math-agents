@@ -1,0 +1,23 @@
+{
+  "status": "Independent forward-sieve audit accepted the exact finite block certificate.",
+  "certificate_sha256": "50485cd84a955c6a069e72c0f17b0197046657e4493fa0852d5f3bffc86e1e99",
+  "limit": 5001,
+  "seed": [
+    83,
+    165
+  ],
+  "blocks": 758,
+  "pruning_counts": [
+    15,
+    1
+  ],
+  "remaining_block_inequalities_checked": 742,
+  "prime_weights": 65,
+  "capacity_weights": 30,
+  "weighted_seed": -415,
+  "total_capacity": 343,
+  "strict_margin": 72,
+  "minimum_block_slack": 0,
+  "failures": [],
+  "scope": "Arbitrary pairwise disjoint collections from the declared block pool only; not all binary odd sets through5001."
+}

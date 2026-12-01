@@ -1,0 +1,212 @@
+{
+  "status": "The full box-plus-valuation LP relaxation is exactly feasible; no binary integral product is exhibited.",
+  "source": "../independent-track/odd_unit_relation.json",
+  "support_size": 31,
+  "maximum_index": 723,
+  "maximum_multiplicity": 8906678027,
+  "unit_coordinate_seeds": [
+    99
+  ],
+  "total_fractional_mass": [
+    42758915695,
+    8906678027
+  ],
+  "canonical_prime_coordinates_checked": 30,
+  "integer_valuation_sums": {
+    "2": 0,
+    "3": 0,
+    "5": 0,
+    "7": 0,
+    "11": 0,
+    "13": 0,
+    "17": 0,
+    "19": 0,
+    "23": 0,
+    "29": 0,
+    "31": 0,
+    "37": 0,
+    "41": 0,
+    "43": 0,
+    "47": 0,
+    "59": 0,
+    "61": 0,
+    "67": 0,
+    "83": 0,
+    "89": 0,
+    "113": 0,
+    "131": 0,
+    "163": 0,
+    "167": 0,
+    "179": 0,
+    "181": 0,
+    "223": 0,
+    "241": 0,
+    "251": 0,
+    "337": 0
+  },
+  "all_fractional_prime_sums_exactly_zero": true,
+  "all_box_constraints_and_nonemptiness_satisfied": true,
+  "fractional_point": [
+    {
+      "n": 19,
+      "numerator": 758222943,
+      "denominator": 8906678027
+    },
+    {
+      "n": 29,
+      "numerator": 237449885,
+      "denominator": 8906678027
+    },
+    {
+      "n": 47,
+      "numerator": 889195,
+      "denominator": 685129079
+    },
+    {
+      "n": 61,
+      "numerator": 3406453746,
+      "denominator": 8906678027
+    },
+    {
+      "n": 83,
+      "numerator": 106928551,
+      "denominator": 8906678027
+    },
+    {
+      "n": 99,
+      "numerator": 1,
+      "denominator": 1
+    },
+    {
+      "n": 131,
+      "numerator": 38850233,
+      "denominator": 8906678027
+    },
+    {
+      "n": 163,
+      "numerator": 3289119218,
+      "denominator": 8906678027
+    },
+    {
+      "n": 165,
+      "numerator": 38182723,
+      "denominator": 685129079
+    },
+    {
+      "n": 179,
+      "numerator": 65551211,
+      "denominator": 8906678027
+    },
+    {
+      "n": 181,
+      "numerator": 191987492,
+      "denominator": 685129079
+    },
+    {
+      "n": 187,
+      "numerator": 532418921,
+      "denominator": 8906678027
+    },
+    {
+      "n": 223,
+      "numerator": 5805166,
+      "denominator": 685129079
+    },
+    {
+      "n": 235,
+      "numerator": 65551211,
+      "denominator": 8906678027
+    },
+    {
+      "n": 251,
+      "numerator": 1975454192,
+      "denominator": 8906678027
+    },
+    {
+      "n": 261,
+      "numerator": 38850233,
+      "denominator": 8906678027
+    },
+    {
+      "n": 323,
+      "numerator": 5363372405,
+      "denominator": 8906678027
+    },
+    {
+      "n": 325,
+      "numerator": 3289119218,
+      "denominator": 8906678027
+    },
+    {
+      "n": 333,
+      "numerator": 1808548400,
+      "denominator": 8906678027
+    },
+    {
+      "n": 337,
+      "numerator": 38850233,
+      "denominator": 8906678027
+    },
+    {
+      "n": 339,
+      "numerator": 947280265,
+      "denominator": 8906678027
+    },
+    {
+      "n": 357,
+      "numerator": 65551211,
+      "denominator": 8906678027
+    },
+    {
+      "n": 445,
+      "numerator": 131102422,
+      "denominator": 8906678027
+    },
+    {
+      "n": 451,
+      "numerator": 986130498,
+      "denominator": 8906678027
+    },
+    {
+      "n": 483,
+      "numerator": 191987492,
+      "denominator": 685129079
+    },
+    {
+      "n": 501,
+      "numerator": 1975454192,
+      "denominator": 8906678027
+    },
+    {
+      "n": 611,
+      "numerator": 455308175,
+      "denominator": 8906678027
+    },
+    {
+      "n": 667,
+      "numerator": 111270528,
+      "denominator": 8906678027
+    },
+    {
+      "n": 669,
+      "numerator": 55635264,
+      "denominator": 8906678027
+    },
+    {
+      "n": 675,
+      "numerator": 38850233,
+      "denominator": 8906678027
+    },
+    {
+      "n": 723,
+      "numerator": 191987492,
+      "denominator": 685129079
+    }
+  ],
+  "scope": [
+    "All unlisted odd-index variables are zero, so the point extends to every ambient prefix at least 723.",
+    "The point satisfies x_99=1 and every prime valuation equality, hence also every prime nonnegativity inequality.",
+    "It is nonbinary and is not a counterexample to binary odd nonintegrality or A277439.",
+    "It does not satisfy the separate fixed seed x_83=x_165=1 and does not contradict the restricted block-capacity certificate."
+  ]
+}

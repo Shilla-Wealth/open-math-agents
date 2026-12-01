@@ -1,0 +1,66 @@
+{
+  "status": "Two parameter-sign shortcuts refuted exactly; A277439 remains open.",
+  "scope": "Only the recurrence values needed through26; no new original-conjecture scan.",
+  "ordinary_q_source": [
+    {
+      "x": "1/2",
+      "S_14": {
+        "numerator": 31,
+        "denominator": 36
+      }
+    },
+    {
+      "x": "1",
+      "S_14": {
+        "numerator": 5,
+        "denominator": 4
+      }
+    },
+    {
+      "x": "2",
+      "S_14": {
+        "numerator": 31,
+        "denominator": 9
+      }
+    }
+  ],
+  "symmetric_q_source_H2": [
+    {
+      "t": "1",
+      "S_26": {
+        "numerator": 27,
+        "denominator": 32
+      }
+    },
+    {
+      "t": "2",
+      "S_26": {
+        "numerator": 1835001,
+        "denominator": 170000
+      }
+    }
+  ],
+  "S_degrees": {
+    "14": 2,
+    "26": 4
+  },
+  "n26_neighbors": {
+    "25": {
+      "5": 2
+    },
+    "27": {
+      "3": 3
+    }
+  },
+  "n26_is_H2": true,
+  "original_S26": {
+    "numerator": 27,
+    "denominator": 32
+  },
+  "limitations": [
+    "The symmetric deformation crosses1 between t=1 and t=2.",
+    "The original value at t=1 is not1.",
+    "No counterexample to A277439 or complete proof is claimed."
+  ],
+  "failures": []
+}

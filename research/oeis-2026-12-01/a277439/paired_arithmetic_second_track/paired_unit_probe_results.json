@@ -1,0 +1,159 @@
+{
+  "status": "Finite exact residue tests; no complete A277439 proof.",
+  "saved_power_cases": [
+    {
+      "P": 7,
+      "k": 4,
+      "m": 2401,
+      "actual_root": 2400,
+      "opposite_prime": 2399,
+      "H2": true,
+      "own_valuation": 0,
+      "own_unit": 4,
+      "own_character": 1,
+      "opposite_character": -1,
+      "opposite_term_characters": [
+        1,
+        -1,
+        1
+      ],
+      "character_product": -1,
+      "largest_recurrence_index": 343,
+      "dependency_indices": 37
+    },
+    {
+      "P": 17,
+      "k": 6,
+      "m": 24137569,
+      "actual_root": 24137568,
+      "opposite_prime": 24137567,
+      "H2": true,
+      "own_valuation": 0,
+      "own_unit": 13,
+      "own_character": 1,
+      "opposite_character": -1,
+      "opposite_term_characters": [
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "character_product": -1,
+      "largest_recurrence_index": 1419857,
+      "dependency_indices": 1226
+    },
+    {
+      "P": 953,
+      "k": 4,
+      "m": 824843587681,
+      "actual_root": 824843587680,
+      "opposite_prime": 824843587679,
+      "H2": true,
+      "own_valuation": 0,
+      "own_unit": 801,
+      "own_character": -1,
+      "opposite_character": 1,
+      "opposite_term_characters": [
+        -1,
+        1,
+        -1
+      ],
+      "character_product": -1,
+      "largest_recurrence_index": 865523177,
+      "dependency_indices": 15877
+    },
+    {
+      "P": 4327,
+      "k": 4,
+      "m": 350548070339041,
+      "actual_root": 350548070339040,
+      "opposite_prime": 350548070339039,
+      "H2": true,
+      "own_valuation": 0,
+      "own_unit": 3958,
+      "own_character": 1,
+      "opposite_character": -1,
+      "opposite_term_characters": [
+        1,
+        1,
+        -1
+      ],
+      "character_product": -1,
+      "largest_recurrence_index": 81014113783,
+      "dependency_indices": 87138
+    }
+  ],
+  "full_residue_candidate": {
+    "candidate": "At a prime opposite neighbor Q, the other D-product is never 1 mod Q.",
+    "scope": "Odd composite m<=10000; Q=m+-2 prime; both signs retained separately.",
+    "eligible_pairs": 2045,
+    "eligible_H2_pairs": 585,
+    "failures": [
+      {
+        "m": 51,
+        "Q": 53,
+        "n": 52,
+        "factorization": [
+          [
+            3,
+            1
+          ],
+          [
+            17,
+            1
+          ]
+        ],
+        "H2": false,
+        "D_numerator": "85",
+        "D_denominator": "1728",
+        "residue_mod_opposite_prime": 1
+      },
+      {
+        "m": 161,
+        "Q": 163,
+        "n": 162,
+        "factorization": [
+          [
+            7,
+            1
+          ],
+          [
+            23,
+            1
+          ]
+        ],
+        "H2": false,
+        "D_numerator": "805",
+        "D_denominator": "101376",
+        "residue_mod_opposite_prime": 1
+      },
+      {
+        "m": 1909,
+        "Q": 1907,
+        "n": 1908,
+        "factorization": [
+          [
+            23,
+            1
+          ],
+          [
+            83,
+            1
+          ]
+        ],
+        "H2": false,
+        "D_numerator": "238625",
+        "D_denominator": "44551584",
+        "residue_mod_opposite_prime": 1
+      }
+    ],
+    "H2_failures_found": []
+  },
+  "limitations": [
+    "The full-residue candidate is false in H1.",
+    "Its H2-only restriction is unproved; finite absence is not a theorem.",
+    "The four power-character products equal -1 only in the stated cases.",
+    "No new original-conjecture interval has been established."
+  ]
+}

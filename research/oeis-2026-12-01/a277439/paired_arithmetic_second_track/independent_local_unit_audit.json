@@ -1,0 +1,126 @@
+{
+  "status": "Specified local-unit failures independently verified; A277439 remains open.",
+  "scope": "Only m=7^4 and m=373649*1933^2; no parameter or interval scan.",
+  "cases": [
+    {
+      "m": 2401,
+      "roots": [
+        7,
+        49,
+        343
+      ],
+      "dependency_indices": 37,
+      "nonzero_source_weights": 27,
+      "weights_sha256": "e2b1d26d0f698f6972465577f02a509f124f485cd85afa121360fe516d9cd4de",
+      "own_primes": [
+        {
+          "prime": 7,
+          "valuation": 0,
+          "unit": 4,
+          "square_root_mod_prime": 2,
+          "quadratic_character": 1
+        }
+      ],
+      "literal_numerator": "477420775",
+      "literal_denominator": "926323347210346778591232",
+      "actual_H2_root": 2400,
+      "opposite_prime": 2399,
+      "opposite_prime_unit": 1349
+    },
+    {
+      "m": 1396135378361,
+      "roots": [
+        1933,
+        373649,
+        3736489,
+        722263517
+      ],
+      "dependency_indices": 13373,
+      "nonzero_source_weights": 10330,
+      "weights_sha256": "67f323d6f8d2794bc95380a04c9c77c0991f803a1934598fac45ffd70ffa0143",
+      "own_primes": [
+        {
+          "prime": 373649,
+          "valuation": 0,
+          "unit": 50027,
+          "square_root_mod_prime": 33218,
+          "quadratic_character": 1
+        },
+        {
+          "prime": 1933,
+          "valuation": 0,
+          "unit": 1634,
+          "square_root_mod_prime": 668,
+          "quadratic_character": 1
+        }
+      ],
+      "both_adjacent_opposite_neighbors_composite": true
+    }
+  ],
+  "failures": [],
+  "conditional_correction_check": {
+    "n": 2400,
+    "R_primes": [
+      7,
+      2399
+    ],
+    "localized_child_S": [
+      {
+        "d": 7,
+        "numerator": "24",
+        "denominator": "1"
+      },
+      {
+        "d": 49,
+        "numerator": "307200",
+        "denominator": "13"
+      },
+      {
+        "d": 343,
+        "numerator": "3141016124167028736",
+        "denominator": "918116875"
+      }
+    ],
+    "product_inverse_equals_S": true
+  },
+  "erased_child_obstruction": {
+    "n": 58906,
+    "lower_neighbor_factorization": [
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    "upper_neighbor_prime": 58907,
+    "H2": true,
+    "child": 99,
+    "S_child_numerator": 6125,
+    "S_child_denominator": 51,
+    "R_primes": [
+      3,
+      5,
+      7,
+      11,
+      17,
+      58907
+    ],
+    "localized_S_child": "1",
+    "limitation": "The original root is not asserted to satisfy the zero-own-coordinate hypothesis."
+  }
+}

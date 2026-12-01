@@ -1,0 +1,33 @@
+{
+  "status": "Numerical observations only; no additional exact infeasibility claim.",
+  "limit": 5001,
+  "seed": [83, 165],
+  "observations": [
+    {
+      "mode": "raw",
+      "coefficient_bound": 1,
+      "columns": 2498,
+      "prime_rows": 669,
+      "time_limit_seconds": 45,
+      "status": 1,
+      "message": "Time limit reached; no incumbent",
+      "observed_nodes": 806,
+      "observed_lp_iterations": 244056,
+      "exact_infeasibility_claim": false
+    },
+    {
+      "mode": "restricted",
+      "coefficient_bound": 2,
+      "columns": 742,
+      "prime_rows": 264,
+      "time_limit_seconds": 45,
+      "status": 2,
+      "message": "HiGHS reported infeasible",
+      "observed_nodes": 1,
+      "observed_lp_iterations": 127,
+      "exact_infeasibility_claim": false
+    }
+  ],
+  "solver": "SciPy interface to HiGHS 1.8.0",
+  "note": "The restricted coefficient-one result is separately certified by exact integer inequalities. Neither observation here extends that certificate."
+}

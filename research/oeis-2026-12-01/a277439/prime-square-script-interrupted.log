@@ -1,0 +1,13 @@
+source_sha256=31938018e3c8232e66ef209efae3e92aaf3e37e33d91302449be778d9e824055
+Command: bash verify_lean.sh PREPARED_PROJECT PrimeSquareValuation
+Mode: selected module, canonical statement rebuilt, unchanged prerequisites checked by source comparison and nonempty artifacts.
+
+No compiler output or artifact update was observed. The Lake-mediated invocation was interrupted before any completed canonical rebuild.
+Observed exec session exit_code: 130. This is not a successful verification.
+
+A second, direct-compiler script invocation was also interrupted before any PrimeSquareValuation axiom report. At interruption it emitted:
+OMAStatements/S_oeis_a277439.lean:39:8: warning: declaration uses `sorry`
+Observed exec session exit_code: 130. No successful check is claimed for this invocation.
+The selected-module mode was then made consistent: verify the unchanged canonical prerequisite by source comparison and its existing nonempty artifact, just like the other previously checked prerequisites.
+
+The initial Mode header records the requested build stages, not their successful completion.

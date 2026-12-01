@@ -171,6 +171,11 @@ the checked large-prime theorem.
 
 ## 4. Exact own-prime classification at the original root \(p^2+1\)
 
+This special classification was already proved in section 1 of
+[`theory/square_boundary_and_series.md`](../theory/square_boundary_and_series.md).
+The argument below recovers it from the newer all-offset product identity;
+the classification itself is not a new result of this track.
+
 Let \(p\ge5\) be prime, and set \(n=p^2+1\). Define the full
 denominator coordinate at this actual original root by
 

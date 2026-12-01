@@ -11,7 +11,7 @@ new relative to all prior research.
 
 | Target | Work completed | What remains |
 | --- | --- | --- |
-| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Seven Lean-verified modules, including the unrestricted global valuation identity and exact cofactor reduction**; reviewed near-square and cancellation classifications; consecutive scan through 100,000,000 | Prove a global obstruction in the remaining small-prime-factor case |
+| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Eight Lean-verified modules, including the global valuation identity, exact cofactor reduction and prime-square obstructions**; reviewed near-square and cancellation classifications; consecutive scan through 100,000,000 | Prove a global obstruction in the remaining small-prime-factor case |
 | [A398769](https://lefttosolve.com/p/oeis-a398769) | No counterexample through 23 decimal digits, also excluding 24 digits by parity; the 5/7-only branch checked through 10,000,000 digits | A bound valid for arbitrary digit length |
 | [A401001](https://lefttosolve.com/p/oeis-a401001) | Exhaustive scan through 100,000,000, plus 1,005,879 selected structured candidates up to 10^18; no counterexample | A structural obstruction or a counterexample outside the tested sets |
 
@@ -91,9 +91,10 @@ Both developments use only the standard Lean axioms. They do not establish
 that every unresolved n admits such a prime witness.
 
 Further [mathematical notes](a277439/h2_formal_notes.md) give reflected
-formulas and exclude the family with one prime-cube neighbor and one prime
-neighbor. Those additional arguments remain **not Lean-verified**; their
-scope is separated from the checked modules.
+formulas and prime-power arguments. The prime-square valuation and
+prime-cube-neighbor obstruction are now formalized in PrimeSquareValuation,
+described below. Other reflected identities and closed forms retain their
+written-proof status; they are not all separately Lean-verified.
 
 The subsequently derived [global coefficient formula](a277439/power_neighbor_track/README.md)
 expresses every prime valuation as a finite sum of the same universal
@@ -162,6 +163,17 @@ it does not assume that the coordinate always survives. The
 eleven standard-only axiom audits. The [formalization notes](a277439/cofactor_valuation_notes.md)
 state the exact hypotheses and the additional support-vanishing theorem.
 
+The eighth module, [PrimeSquareValuation.lean](a277439/PrimeSquareValuation.lean),
+proves v_p(c(p²))=2-E((p+1)/2,1), between one and three, for every odd
+prime p. Consequently v_p(D(p²q))>=3 for primes q<p, and
+v_p(D(p³))>=2. These yield canonical c(n)!=n whenever one neighbor has
+the stated form and the other neighbor is prime. The repeated prime in
+p²q is the larger one. The [script log](a277439/prime-square-valuation-check.log)
+records exit 0 and eight standard-only axiom reports; the
+[formalization notes](a277439/prime_square_valuation_notes.md) give the exact
+scope and reproduction command. This formalizes earlier reviewed partial
+arguments, not the unrestricted cancellation claim.
+
 For composite t, the cofactor hypotheses force t<p², leaving at most two
 adjacent kernel aliases. In the subcase t=ap±1, a
 [reviewed classification](a277439/cofactor_coupling_track/PM_ONE_CLASSIFICATION_REVIEW.md)
@@ -175,7 +187,8 @@ counterexamples to A277439.
 
 A further [near-square product formula](a277439/cofactor_coupling_track/SQUARE_OFFSET_PRODUCT_REVIEW.md)
 evaluates v_p(D(p²±s)) for every odd prime p and 1≤s≤p−2, with the
-negative boundary s=1 handled separately. At n=p²+1, p≥5, the p-coordinate
+negative boundary s=1 handled separately. It recovers the previously known
+classification at n=p²+1, p≥5: the p-coordinate
 cancels precisely when p+1=3·2^r with r odd; outside that class c(n) is
 nonintegral. The written proof has been independently reviewed and checked
 against 506 literal-rational product cases. These general formulas are not
@@ -191,6 +204,53 @@ division and a Lucas certificate establish the required primality;
 the valuation reduces to a single exact kernel coefficient. This is
 one rigorously audited written certificate, not a universal proof or
 an interval extension to that large index.
+
+## Latest A277439 continuation
+
+A new [rounded Möbius recursion](a277439/global_operator_second_track/OPERATORS.md)
+expresses the weighted rational product Q(n)=product c(d)^floor(n/d) in
+terms of n! and strictly smaller Q-values. The proposed global integrality
+invariant is decisively false: **Q(22575) has reduced denominator
+2^18·19²**. The complete fraction was reconstructed by two different
+exact algorithms, including direct expansion of the canonical recurrence;
+see the [independent review](a277439/paired_arithmetic_second_track/OPERATOR_REVIEW.md).
+This rules out an auxiliary proof route, not A277439.
+
+A [local-unit investigation](a277439/paired_arithmetic_second_track/README.md)
+shows that all own-prime valuations can vanish while every corresponding
+quadratic unit character is +1. It derives the exact correction involving smaller
+neighboring products after deleting root-supported primes. A genuine H2
+example shows that this deletion can erase a nontrivial child correction,
+so child nontriviality alone does not give the needed induction.
+
+The [new binary descent](a277439/binary_descent_second_track/README.md)
+allows certain overlaps using an explicit divisibility criterion. It
+also gives an independently checked exact capacity certificate excluding
+every repair of {83,165} from a declared finite block pool, with strict
+integer bound -415+343=-72. This is stronger than a numerical solver
+status but applies only to that pool. The required unrestricted binary
+nonintegrality statement remains open.
+
+There is also an exact limit on that approach: scaling the saved positive
+odd unit relation gives a feasible fractional point for the full linear
+relaxation, even with the coefficient at index 99 fixed to one. Thus the
+valuation and box constraints alone cannot give a universal linear
+infeasibility certificate. This point is nonbinary, so it supplies no
+original counterexample; two exact implementations checked it.
+
+A new [infinite-family theorem](a277439/binary_descent_second_track/CARRY_CONSTRUCTION.md)
+proves F_odd(2N)/F_odd(N)^2 nonintegral for every N>=2, where
+F_odd(N)=product over odd d of c(d)^floor(N/d). Its carry exponents
+are zero or one. A prime in (2N/3,N] supplies a negative coordinate;
+Nagura's prime-interval theorem and explicit small boundaries cover
+all N. A balanced asymmetric family follows too. This is a reviewed
+written result, not a proof for arbitrary binary sets or a Lean module.
+
+The [q-integer deformation](a277439/q_deformation_track/README.md)
+has the existing source-modulus responses as its cyclotomic exponents.
+Its symmetric version crosses the unit value at the actual H2 input 26,
+as independently verified with rational arithmetic. Formal nonconstancy
+therefore does not provide the desired specialization obstruction.
 
 ## Evidence and reproduction
 
@@ -260,15 +320,21 @@ Lean 4.33.1 on PATH, run
 `bash research/oeis-2026-12-01/a277439/verify_lean.sh` from the repository.
 The script stages the canonical statement and builds LargePrime,
 ValuationKernel, KernelParity, GlobalValuation, EfficientValuation,
-ExtremalFamilies, and CofactorValuation in dependency order, printing their axiom audits. It does
+ExtremalFamilies, CofactorValuation, and PrimeSquareValuation in dependency
+order, printing their axiom audits. It does
 not require an OMAResearch library entry in the Lake file. The first three
-modules passed the original full script; each of the four later modules
-passed its own standalone compile. An optional rerun of the six unchanged
+modules passed the original full script; each of the next four modules
+passed its own standalone compile. PrimeSquareValuation passed the selected-
+module script invocation using the identical checked prerequisites and
+explicit prepared library paths; its generated artifact was also checked
+nonempty. An optional rerun of the six unchanged
 prerequisites was stopped during ValuationKernel, after canonical and
 LargePrime completed. The [interrupted log](a277439/six-module-rerun-interrupted.log)
-records exit 130 explicitly. No successful whole seven-module invocation
-is claimed. The exact standalone reproduction command for CofactorValuation
-is in its formalization notes linked above.
+records exit 130 explicitly. No successful whole-eight-module invocation
+is claimed. The formalization notes give the exact standalone or selected-
+module reproduction commands. The selected mode compares the canonical
+statement and all earlier module sources with the checkpoint and requires
+their existing artifacts; omitting the selection performs the full build.
 
 ## Next research priority
 

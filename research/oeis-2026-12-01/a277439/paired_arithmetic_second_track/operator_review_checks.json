@@ -1,0 +1,62 @@
+{
+  "status": "Supplied operator witnesses independently verified from canonical recurrence.",
+  "scope": "Only the stated cumulations at22575 and284, plus the degree13 ternary example; no new search.",
+  "actual_prime_cumulation": {
+    "n": 22575,
+    "prime": 2,
+    "value": -18,
+    "factorial_source": 22567,
+    "rounded_mobius_correction": -22585
+  },
+  "source_modulus_cumulations_at_284": [
+    {
+      "modulus": 3,
+      "cumulation": -3
+    },
+    {
+      "modulus": 9,
+      "cumulation": 9
+    },
+    {
+      "modulus": 27,
+      "cumulation": 7
+    },
+    {
+      "modulus": 81,
+      "cumulation": 1
+    },
+    {
+      "modulus": 243,
+      "cumulation": 1
+    }
+  ],
+  "actual_three_valuation_at_284": 15,
+  "full_canonical_source_reconstruction": {
+    "matches_supplied_fraction": true,
+    "numerator_bits": 150966,
+    "denominator": 94633984,
+    "negative_prime_exponents": {
+      "2": -18,
+      "19": -2
+    },
+    "numerator_decimal_sha256": "9e69b6cc26b5a2729e52aec46b02c43b444988aa05c56e515cba7b1cbf8b2ec3"
+  },
+  "ternary_degree13": {
+    "canonical_e2_values": {
+      "2": 1,
+      "6": 1,
+      "7": -3
+    },
+    "J3_coefficient": -1,
+    "source_coefficient": 1,
+    "D3_term": 0,
+    "q2_term": 1,
+    "q4_term": 1
+  },
+  "failures": [],
+  "limitations": [
+    "The full rational was reconstructed by canonical source expansion, not by multiplying all c-values as Fractions.",
+    "The exact negative prime valuations already suffice for nonintegrality.",
+    "No counterexample to A277439 or complete proof is claimed."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "status": "The factorial-cumulation integrality candidate is false; A277439 remains open.",
+  "candidate": "Q(n)=product(c(d)^floor(n/d),2<=d<=n) is an integer for every n",
+  "declared_index_cap": 100000,
+  "declared_primes": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31
+  ],
+  "visited_primes": [
+    2
+  ],
+  "stopped_at_first_negative_coordinate": true,
+  "failure": {
+    "prime": 2,
+    "first_negative_index_in_this_coordinate": 22575,
+    "valuation_Q": -18,
+    "previous_cumulative": 852,
+    "e_p_c_n": -276,
+    "D_n_minus_one": -441,
+    "D_n": -594,
+    "D_n_plus_one": 717,
+    "maximum_abs_c_coordinate_encountered": 1226,
+    "weighted_sum_agrees": true,
+    "coordinate_prefix_sha256": "92818b3140a34c8422d0810d3a63ec6705981ca6cc5f3480df6264bd85cffc4b"
+  },
+  "limitations": [
+    "No original-conjecture interval was extended.",
+    "No later prime or unvisited suffix is claimed to be checked.",
+    "Nonintegrality of this auxiliary product is not an A277439 counterexample."
+  ]
+}
