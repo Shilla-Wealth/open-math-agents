@@ -1,0 +1,98 @@
+{"n": 100962049, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 244506, "s3": -13232, "seconds": 0.0043721410002035554, "new_denominator_nodes": 26, "new_factorizations": 24}
+{"n": 102019891, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 51424, "s3": 8520, "seconds": 0.0016112610001073335, "new_denominator_nodes": 26, "new_factorizations": 24}
+{"n": 106413451, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 144010, "s3": 18299, "seconds": 0.0016428369999630377, "new_denominator_nodes": 24, "new_factorizations": 22}
+{"n": 112638499, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 122331, "s3": 42757, "seconds": 0.0019759309998335084, "new_denominator_nodes": 26, "new_factorizations": 24}
+{"n": 113489585, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 131498, "s3": 29305, "seconds": 0.0014654939996034955, "new_denominator_nodes": 22, "new_factorizations": 20}
+{"n": 114549247, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 195911, "s3": 16656, "seconds": 0.0016496660000484553, "new_denominator_nodes": 26, "new_factorizations": 24}
+{"n": 118363519, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 284680, "s3": 27271, "seconds": 0.0019385200002943748, "new_denominator_nodes": 28, "new_factorizations": 26}
+{"n": 127349874, "family": "both neighbors 47-smooth", "status": "excluded", "s2": -173610, "s3": -39992, "seconds": 0.0005392819994085585, "new_denominator_nodes": 10, "new_factorizations": 8}
+{"n": 131750711, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 233047, "s3": 20342, "seconds": 0.002227802999186679, "new_denominator_nodes": 30, "new_factorizations": 28}
+{"n": 131836323, "family": "Pell D=2", "power": 11, "status": "excluded", "s2": -60425, "s3": -50561, "seconds": 0.013612576999548764, "new_denominator_nodes": 24, "new_factorizations": 24}
+{"n": 139024027, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 145922, "s3": 27750, "seconds": 0.0017683420001048944, "new_denominator_nodes": 30, "new_factorizations": 28}
+{"n": 141441376, "family": "both neighbors 47-smooth", "status": "excluded", "s2": -236691, "s3": -250, "seconds": 0.0013179029992897995, "new_denominator_nodes": 28, "new_factorizations": 26}
+{"n": 143687501, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 169997, "s3": 15384, "seconds": 0.0023811289993318496, "new_denominator_nodes": 34, "new_factorizations": 32}
+{"n": 152543249, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 251310, "s3": 16849, "seconds": 0.0017242169997189194, "new_denominator_nodes": 34, "new_factorizations": 32}
+{"n": 156251593, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 274866, "s3": 48712, "seconds": 0.0018227250002382789, "new_denominator_nodes": 30, "new_factorizations": 28}
+{"n": 158769665, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 239046, "s3": 29566, "seconds": 0.0015971409993653651, "new_denominator_nodes": 26, "new_factorizations": 24}
+{"n": 160122689, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 251005, "s3": 19795, "seconds": 0.00249712900040322, "new_denominator_nodes": 42, "new_factorizations": 40}
+{"n": 160628735, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 141458, "s3": 42111, "seconds": 0.001770603000295523, "new_denominator_nodes": 30, "new_factorizations": 28}
+{"n": 163077499, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 323947, "s3": 24117, "seconds": 0.0027812360003736103, "new_denominator_nodes": 36, "new_factorizations": 34}
+{"n": 166960639, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 335935, "s3": 4930, "seconds": 0.002174535999984073, "new_denominator_nodes": 42, "new_factorizations": 40}
+{"n": 170918749, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 217080, "s3": 79399, "seconds": 0.0024089530006676796, "new_denominator_nodes": 42, "new_factorizations": 40}
+{"n": 192119201, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 374018, "s3": -7962, "seconds": 0.002610954999909154, "new_denominator_nodes": 44, "new_factorizations": 42}
+{"n": 202546499, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 183977, "s3": 8591, "seconds": 0.002154904999770224, "new_denominator_nodes": 50, "new_factorizations": 48}
+{"n": 204527269, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 141680, "s3": 80009, "seconds": 0.0016142149997904198, "new_denominator_nodes": 40, "new_factorizations": 38}
+{"n": 213693229, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 271244, "s3": 67599, "seconds": 0.002447531000143499, "new_denominator_nodes": 48, "new_factorizations": 46}
+{"n": 236705281, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 404306, "s3": 42373, "seconds": 0.003057607000300777, "new_denominator_nodes": 52, "new_factorizations": 50}
+{"n": 236748799, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 332516, "s3": 39258, "seconds": 0.0025467370005571865, "new_denominator_nodes": 48, "new_factorizations": 46}
+{"n": 238188599, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 235535, "s3": 34109, "seconds": 0.0025246810000680853, "new_denominator_nodes": 44, "new_factorizations": 42}
+{"n": 261701441, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 390823, "s3": 11445, "seconds": 0.0033353420003550127, "new_denominator_nodes": 58, "new_factorizations": 56}
+{"n": 265326335, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 437194, "s3": 20071, "seconds": 0.002903033999245963, "new_denominator_nodes": 48, "new_factorizations": 46}
+{"n": 267839999, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 348595, "s3": 26914, "seconds": 0.0022628730002907105, "new_denominator_nodes": 44, "new_factorizations": 42}
+{"n": 273670489, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 460577, "s3": 62898, "seconds": 0.0028056539995304774, "new_denominator_nodes": 56, "new_factorizations": 54}
+{"n": 284832001, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 384087, "s3": 48749, "seconds": 0.004846316000111983, "new_denominator_nodes": 62, "new_factorizations": 60}
+{"n": 287080366, "family": "both neighbors 47-smooth", "status": "excluded", "s2": -523841, "s3": -3351, "seconds": 0.0023361930007013143, "new_denominator_nodes": 62, "new_factorizations": 60}
+{"n": 308933351, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 493990, "s3": 67264, "seconds": 0.0031569339998895884, "new_denominator_nodes": 68, "new_factorizations": 66}
+{"n": 354365441, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 452335, "s3": 44670, "seconds": 0.003316956000162463, "new_denominator_nodes": 78, "new_factorizations": 76}
+{"n": 362074049, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 452107, "s3": 39328, "seconds": 0.0032937269998001284, "new_denominator_nodes": 80, "new_factorizations": 78}
+{"n": 364178606, "family": "both neighbors 47-smooth", "status": "excluded", "s2": -458472, "s3": -32654, "seconds": 0.0029478650003511575, "new_denominator_nodes": 74, "new_factorizations": 72}
+{"n": 364905696, "family": "both neighbors 47-smooth", "status": "excluded", "s2": -337420, "s3": -84998, "seconds": 0.0022924349996173987, "new_denominator_nodes": 58, "new_factorizations": 56}
+{"n": 365654735, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 243737, "s3": 58106, "seconds": 0.00258837300043524, "new_denominator_nodes": 54, "new_factorizations": 52}
+{"n": 365714999, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 254479, "s3": 36944, "seconds": 0.003536641999744461, "new_denominator_nodes": 70, "new_factorizations": 68}
+{"n": 384938751, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 442431, "s3": -54083, "seconds": 0.0034404970001560287, "new_denominator_nodes": 80, "new_factorizations": 78}
+{"n": 419288959, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 523711, "s3": 29065, "seconds": 0.0028682230004051235, "new_denominator_nodes": 78, "new_factorizations": 76}
+{"n": 453974221, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 252735, "s3": 91058, "seconds": 0.00442506399940612, "new_denominator_nodes": 92, "new_factorizations": 90}
+{"n": 455227499, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 309675, "s3": 82283, "seconds": 0.0049293809997834614, "new_denominator_nodes": 104, "new_factorizations": 102}
+{"n": 459712639, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 544326, "s3": 56661, "seconds": 0.004432697000083863, "new_denominator_nodes": 98, "new_factorizations": 96}
+{"n": 482213654, "family": "both neighbors 47-smooth", "status": "excluded", "s2": -319121, "s3": 91447, "seconds": 0.004609307999999146, "new_denominator_nodes": 104, "new_factorizations": 102}
+{"n": 522873121, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 650853, "s3": -15901, "seconds": 0.0050766820004355395, "new_denominator_nodes": 102, "new_factorizations": 100}
+{"n": 581284061, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 687541, "s3": -22150, "seconds": 0.005754866999268415, "new_denominator_nodes": 122, "new_factorizations": 120}
+{"n": 587270881, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 583342, "s3": 65212, "seconds": 0.0048823469996932545, "new_denominator_nodes": 106, "new_factorizations": 104}
+{"n": 617831551, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 536229, "s3": 80610, "seconds": 0.004941875999975309, "new_denominator_nodes": 118, "new_factorizations": 116}
+{"n": 617901857, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 520514, "s3": 48298, "seconds": 0.00486404700041021, "new_denominator_nodes": 122, "new_factorizations": 120}
+{"n": 740512499, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 284352, "s3": 61713, "seconds": 0.006286986999839428, "new_denominator_nodes": 140, "new_factorizations": 138}
+{"n": 764483201, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 760275, "s3": 69229, "seconds": 0.010936034000224026, "new_denominator_nodes": 148, "new_factorizations": 146}
+{"n": 768398401, "family": "Pell D=2", "power": 12, "status": "excluded", "s2": 574241, "s3": 91299, "seconds": 0.006187719000081415, "new_denominator_nodes": 116, "new_factorizations": 116}
+{"n": 831409151, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 750600, "s3": -8738, "seconds": 0.005676882999978261, "new_denominator_nodes": 158, "new_factorizations": 156}
+{"n": 914636449, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 689796, "s3": 106928, "seconds": 0.007003115999395959, "new_denominator_nodes": 168, "new_factorizations": 166}
+{"n": 975061723, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 368933, "s3": 27839, "seconds": 0.006708142000206863, "new_denominator_nodes": 184, "new_factorizations": 182}
+{"n": 980291467, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 731861, "s3": 96015, "seconds": 0.007964612000250781, "new_denominator_nodes": 184, "new_factorizations": 182}
+{"n": 1040139374, "family": "both neighbors 47-smooth", "status": "excluded", "s2": -804403, "s3": 4458, "seconds": 0.007772019999720214, "new_denominator_nodes": 228, "new_factorizations": 226}
+{"n": 1181631186, "family": "both neighbors 47-smooth", "status": "excluded", "s2": -621713, "s3": -58366, "seconds": 0.006529013000545092, "new_denominator_nodes": 154, "new_factorizations": 152}
+{"n": 1182260749, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 493414, "s3": 82436, "seconds": 0.008327800999722967, "new_denominator_nodes": 214, "new_factorizations": 212}
+{"n": 1223938561, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 1214759, "s3": 51778, "seconds": 0.010420388999591523, "new_denominator_nodes": 220, "new_factorizations": 218}
+{"n": 1317662501, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 926205, "s3": 21144, "seconds": 0.01006892700024764, "new_denominator_nodes": 258, "new_factorizations": 256}
+{"n": 1752438401, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 1228530, "s3": 161738, "seconds": 0.01064968399987265, "new_denominator_nodes": 264, "new_factorizations": 262}
+{"n": 1841155595, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 858835, "s3": 268243, "seconds": 0.015075391000209493, "new_denominator_nodes": 246, "new_factorizations": 244}
+{"n": 1858333751, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 690548, "s3": 116423, "seconds": 0.012369234999823675, "new_denominator_nodes": 296, "new_factorizations": 294}
+{"n": 2036499191, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 1238460, "s3": 175755, "seconds": 0.0171155699999872, "new_denominator_nodes": 330, "new_factorizations": 328}
+{"n": 2151548801, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 1824383, "s3": 121991, "seconds": 0.013853368000127375, "new_denominator_nodes": 314, "new_factorizations": 312}
+{"n": 2470954914, "family": "both neighbors 47-smooth", "status": "excluded", "s2": -1086579, "s3": -206233, "seconds": 0.010283503999744426, "new_denominator_nodes": 274, "new_factorizations": 272}
+{"n": 2473686799, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 1089722, "s3": 166801, "seconds": 0.01382014299997536, "new_denominator_nodes": 376, "new_factorizations": 374}
+{"n": 3222617399, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 1843593, "s3": 180753, "seconds": 0.022032279999621096, "new_denominator_nodes": 442, "new_factorizations": 440}
+{"n": 3554663111, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 2389710, "s3": 270480, "seconds": 0.033278808999966714, "new_denominator_nodes": 548, "new_factorizations": 546}
+{"n": 4478554083, "family": "Pell D=2", "power": 13, "status": "excluded", "s2": -656819, "s3": -275356, "seconds": 0.01916131200050586, "new_denominator_nodes": 300, "new_factorizations": 300}
+{"n": 4768304960, "family": "both neighbors 47-smooth", "status": "excluded", "s2": -2429606, "s3": -124536, "seconds": 0.03108827000050951, "new_denominator_nodes": 660, "new_factorizations": 658}
+{"n": 6926399999, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 3141346, "s3": 1757, "seconds": 0.02825987200048985, "new_denominator_nodes": 722, "new_factorizations": 720}
+{"n": 9447152318, "family": "both neighbors 47-smooth", "status": "excluded", "s2": -2192093, "s3": 191460, "seconds": 0.028598758000043745, "new_denominator_nodes": 744, "new_factorizations": 742}
+{"n": 22429958849, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 6156464, "s3": 480816, "seconds": 0.09645696899951872, "new_denominator_nodes": 1896, "new_factorizations": 1894}
+{"n": 26102926097, "family": "Pell D=2", "power": 14, "status": "excluded", "s2": 6590712, "s3": 587582, "seconds": 0.08326467300048535, "new_denominator_nodes": 1534, "new_factorizations": 1534}
+{"n": 36368505601, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 10189204, "s3": 588784, "seconds": 0.10787639099999069, "new_denominator_nodes": 2422, "new_factorizations": 2420}
+{"n": 36974504449, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 8431424, "s3": 631680, "seconds": 0.10885977700036165, "new_denominator_nodes": 2596, "new_factorizations": 2594}
+{"n": 74120970241, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 13940950, "s3": 939068, "seconds": 0.1568975070003944, "new_denominator_nodes": 3670, "new_factorizations": 3668}
+{"n": 90211378321, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 11961239, "s3": 2744083, "seconds": 0.23351279400048952, "new_denominator_nodes": 4601, "new_factorizations": 4599}
+{"n": 127855050751, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 17219791, "s3": 1109538, "seconds": 0.21018694800022786, "new_denominator_nodes": 5185, "new_factorizations": 5183}
+{"n": 152139002499, "family": "Pell D=2", "power": 15, "status": "excluded", "s2": 2824514, "s3": -851176, "seconds": 0.24255712200010748, "new_denominator_nodes": 5490, "new_factorizations": 5490}
+{"n": 384918250001, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 34002268, "s3": -7463, "seconds": 0.4759619919996112, "new_denominator_nodes": 10648, "new_factorizations": 10646}
+{"n": 569165414399, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 63570203, "s3": 1656887, "seconds": 0.757791957000336, "new_denominator_nodes": 16516, "new_factorizations": 16514}
+{"n": 842277599279, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 49441102, "s3": 6486347, "seconds": 0.9569545410004139, "new_denominator_nodes": 21073, "new_factorizations": 21071}
+{"n": 886731088897, "family": "Pell D=2", "power": 16, "status": "excluded", "s2": 39476318, "s3": 3530533, "seconds": 0.7583529329995145, "new_denominator_nodes": 16020, "new_factorizations": 16020}
+{"n": 2218993446251, "family": "both neighbors 47-smooth", "status": "excluded", "s2": 123904150, "s3": 1636095, "seconds": 1.8506142100004581, "new_denominator_nodes": 42394, "new_factorizations": 42392}
+{"n": 5168247530883, "family": "Pell D=2", "power": 17, "status": "excluded", "s2": -64474587, "s3": -12696970, "seconds": 1.846882992999781, "new_denominator_nodes": 42561, "new_factorizations": 42561}
+{"n": 30122754096401, "family": "Pell D=2", "power": 18, "status": "unresolved-budget", "reason": "new dependency node budget", "seconds": 4.918586265000158, "new_denominator_nodes": 100001, "new_factorizations": 100000}
+{"n": 175568277047523, "family": "Pell D=2", "power": 19, "status": "unresolved-budget", "reason": "new dependency node budget", "seconds": 5.034057279000081, "new_denominator_nodes": 100001, "new_factorizations": 100000}
+{"n": 1023286908188737, "family": "Pell D=2", "power": 20, "status": "unresolved-budget", "reason": "new dependency node budget", "seconds": 4.721567010999934, "new_denominator_nodes": 100001, "new_factorizations": 100000}
+{"n": 5964153172084899, "family": "Pell D=2", "power": 21, "status": "unresolved-budget", "reason": "new dependency node budget", "seconds": 4.5887473250004405, "new_denominator_nodes": 100001, "new_factorizations": 100000}
+{"n": 34761632124320657, "family": "Pell D=2", "power": 22, "status": "unresolved-budget", "reason": "new dependency node budget", "seconds": 4.661046393999641, "new_denominator_nodes": 100001, "new_factorizations": 100000}
+{"n": 202605639573839043, "family": "Pell D=2", "power": 23, "status": "unresolved-budget", "reason": "new dependency node budget", "seconds": 5.5852450579996, "new_denominator_nodes": 100001, "new_factorizations": 100000}
+{"completed": 97, "targets": 97, "excluded": 91, "joint_zero": 0, "budget_unresolved": 6, "elapsed": 37.98761648499931}

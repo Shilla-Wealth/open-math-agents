@@ -1,0 +1,59 @@
+{
+  "status": "97 selected large inputs excluded; unrestricted conjecture unsolved",
+  "scope": "This is a selected finite target set, not an interval verification.",
+  "target_count": 97,
+  "excluded_count": 97,
+  "unresolved": [],
+  "maximum_target": 202605639573839043,
+  "fixed_alphabet": {
+    "primes": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47
+    ],
+    "minimum_exclusive": 100000000,
+    "maximum": 1000000000000000000,
+    "candidate_count": 84,
+    "all_candidates_excluded": true
+  },
+  "historical_low_prime_exclusions": 94,
+  "independently_reviewed_large_prime_exclusions": [
+    {
+      "n": 5964153172084899,
+      "p": 40572470558401,
+      "a": 147,
+      "b": -48,
+      "e_p_c_n": 1,
+      "v_p_n_over_c_n": -1
+    },
+    {
+      "n": 34761632124320657,
+      "p": 277491455519,
+      "a": 125271,
+      "b": 8,
+      "e_p_c_n": 3,
+      "v_p_n_over_c_n": -3
+    },
+    {
+      "n": 202605639573839043,
+      "p": 1816716189251,
+      "a": 111523,
+      "b": -230,
+      "e_p_c_n": 1,
+      "v_p_n_over_c_n": -1
+    }
+  ],
+  "lean_status": "H1 and support lemmas are checked; these finite computations are not Lean certificates"
+}

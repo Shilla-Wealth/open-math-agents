@@ -1,0 +1,378 @@
+{
+  "status": "all_three_witnesses_independently_confirmed",
+  "method": "universal small-cofactor path recurrence; no support-pruned recursion on n",
+  "scope": "Three finite Pell inputs only; not a proof of the full OEIS conjecture; not Lean kernel certification",
+  "results": [
+    {
+      "n": 5964153172084899,
+      "p": 40572470558401,
+      "a": 147,
+      "b": -48,
+      "a_factorization": {
+        "3": 1,
+        "7": 2
+      },
+      "range": {
+        "abs_b_lt_a": true,
+        "a_plus_abs_b_lt_p": true,
+        "a_plus_abs_b": 195,
+        "n_lt_p_squared": true
+      },
+      "primality": {
+        "method": "exhaustive trial division:2,3,and every6k\u00b11 up to floor(sqrt(p))",
+        "sqrt_bound": 6369652,
+        "divisors_tested": 2123218,
+        "is_prime": true
+      },
+      "e_p_c_n": 1,
+      "v_p_n_over_c_n": -1,
+      "matches_original_row": true,
+      "small_kernel_node_count": 5,
+      "small_kernel_nodes": [
+        {
+          "a": 7,
+          "b": -2,
+          "value": 0,
+          "direct_term": 0,
+          "edges": []
+        },
+        {
+          "a": 21,
+          "b": -7,
+          "value": 0,
+          "direct_term": 0,
+          "edges": [
+            {
+              "q": 3,
+              "epsilon": -1,
+              "child_a": 7,
+              "child_b": -2,
+              "child_value": 0
+            }
+          ]
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "value": 1,
+          "direct_term": 1,
+          "edges": []
+        },
+        {
+          "a": 3,
+          "b": -1,
+          "value": -1,
+          "direct_term": 0,
+          "edges": [
+            {
+              "q": 3,
+              "epsilon": -1,
+              "child_a": 1,
+              "child_b": 0,
+              "child_value": 1
+            }
+          ]
+        },
+        {
+          "a": 147,
+          "b": -48,
+          "value": 1,
+          "direct_term": 0,
+          "edges": [
+            {
+              "q": 7,
+              "epsilon": 1,
+              "child_a": 21,
+              "child_b": -7,
+              "child_value": 0
+            },
+            {
+              "q": 49,
+              "epsilon": 1,
+              "child_a": 3,
+              "child_b": -1,
+              "child_value": -1
+            }
+          ]
+        }
+      ],
+      "neighbor_factorizations": [
+        {
+          "n_plus": -1,
+          "value": 5964153172084898,
+          "prime_factors": {
+            "2": 1,
+            "7": 4,
+            "239": 2,
+            "4663": 2
+          },
+          "square_forms": [
+            {
+              "scale": 2,
+              "square_root": 54608393
+            }
+          ]
+        },
+        {
+          "n_plus": 1,
+          "value": 5964153172084900,
+          "prime_factors": {
+            "2": 2,
+            "5": 2,
+            "13": 4,
+            "45697": 2
+          },
+          "square_forms": [
+            {
+              "scale": 1,
+              "square_root": 77227930
+            }
+          ]
+        }
+      ],
+      "seconds": 0.1323644570002216
+    },
+    {
+      "n": 34761632124320657,
+      "p": 277491455519,
+      "a": 125271,
+      "b": 8,
+      "a_factorization": {
+        "3": 2,
+        "31": 1,
+        "449": 1
+      },
+      "range": {
+        "abs_b_lt_a": true,
+        "a_plus_abs_b_lt_p": true,
+        "a_plus_abs_b": 125279,
+        "n_lt_p_squared": true
+      },
+      "primality": {
+        "method": "exhaustive trial division:2,3,and every6k\u00b11 up to floor(sqrt(p))",
+        "sqrt_bound": 526774,
+        "divisors_tested": 175592,
+        "is_prime": true
+      },
+      "e_p_c_n": 3,
+      "v_p_n_over_c_n": -3,
+      "matches_original_row": true,
+      "small_kernel_node_count": 6,
+      "small_kernel_nodes": [
+        {
+          "a": 41757,
+          "b": 3,
+          "value": 0,
+          "direct_term": 0,
+          "edges": []
+        },
+        {
+          "a": 449,
+          "b": 0,
+          "value": 1,
+          "direct_term": 1,
+          "edges": []
+        },
+        {
+          "a": 31,
+          "b": 0,
+          "value": 1,
+          "direct_term": 1,
+          "edges": []
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "value": 1,
+          "direct_term": 1,
+          "edges": []
+        },
+        {
+          "a": 13919,
+          "b": 1,
+          "value": -3,
+          "direct_term": 0,
+          "edges": [
+            {
+              "q": 31,
+              "epsilon": 1,
+              "child_a": 449,
+              "child_b": 0,
+              "child_value": 1
+            },
+            {
+              "q": 449,
+              "epsilon": 1,
+              "child_a": 31,
+              "child_b": 0,
+              "child_value": 1
+            },
+            {
+              "q": 13919,
+              "epsilon": 1,
+              "child_a": 1,
+              "child_b": 0,
+              "child_value": 1
+            }
+          ]
+        },
+        {
+          "a": 125271,
+          "b": 8,
+          "value": 3,
+          "direct_term": 0,
+          "edges": [
+            {
+              "q": 3,
+              "epsilon": -1,
+              "child_a": 41757,
+              "child_b": 3,
+              "child_value": 0
+            },
+            {
+              "q": 9,
+              "epsilon": -1,
+              "child_a": 13919,
+              "child_b": 1,
+              "child_value": -3
+            }
+          ]
+        }
+      ],
+      "neighbor_factorizations": [
+        {
+          "n_plus": -1,
+          "value": 34761632124320656,
+          "prime_factors": {
+            "2": 4,
+            "23": 2,
+            "353": 2,
+            "5741": 2
+          },
+          "square_forms": [
+            {
+              "scale": 1,
+              "square_root": 186444716
+            }
+          ]
+        },
+        {
+          "n_plus": 1,
+          "value": 34761632124320658,
+          "prime_factors": {
+            "2": 1,
+            "3": 2,
+            "43": 2,
+            "89": 2,
+            "11483": 2
+          },
+          "square_forms": [
+            {
+              "scale": 2,
+              "square_root": 131836323
+            }
+          ]
+        }
+      ],
+      "seconds": 0.010611120999783452
+    },
+    {
+      "n": 202605639573839043,
+      "p": 1816716189251,
+      "a": 111523,
+      "b": -230,
+      "a_factorization": {
+        "229": 1,
+        "487": 1
+      },
+      "range": {
+        "abs_b_lt_a": true,
+        "a_plus_abs_b_lt_p": true,
+        "a_plus_abs_b": 111753,
+        "n_lt_p_squared": true
+      },
+      "primality": {
+        "method": "exhaustive trial division:2,3,and every6k\u00b11 up to floor(sqrt(p))",
+        "sqrt_bound": 1347856,
+        "divisors_tested": 449286,
+        "is_prime": true
+      },
+      "e_p_c_n": 1,
+      "v_p_n_over_c_n": -1,
+      "matches_original_row": true,
+      "small_kernel_node_count": 3,
+      "small_kernel_nodes": [
+        {
+          "a": 1,
+          "b": 0,
+          "value": 1,
+          "direct_term": 1,
+          "edges": []
+        },
+        {
+          "a": 487,
+          "b": -1,
+          "value": -1,
+          "direct_term": 0,
+          "edges": [
+            {
+              "q": 487,
+              "epsilon": -1,
+              "child_a": 1,
+              "child_b": 0,
+              "child_value": 1
+            }
+          ]
+        },
+        {
+          "a": 111523,
+          "b": -230,
+          "value": 1,
+          "direct_term": 0,
+          "edges": [
+            {
+              "q": 229,
+              "epsilon": -1,
+              "child_a": 487,
+              "child_b": -1,
+              "child_value": -1
+            }
+          ]
+        }
+      ],
+      "neighbor_factorizations": [
+        {
+          "n_plus": -1,
+          "value": 202605639573839042,
+          "prime_factors": {
+            "2": 1,
+            "47": 2,
+            "6771937": 2
+          },
+          "square_forms": [
+            {
+              "scale": 2,
+              "square_root": 318281039
+            }
+          ]
+        },
+        {
+          "n_plus": 1,
+          "value": 202605639573839044,
+          "prime_factors": {
+            "2": 2,
+            "229": 2,
+            "982789": 2
+          },
+          "square_forms": [
+            {
+              "scale": 1,
+              "square_root": 450117362
+            }
+          ]
+        }
+      ],
+      "seconds": 0.024612100000013015
+    }
+  ]
+}

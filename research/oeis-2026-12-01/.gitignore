@@ -4,6 +4,7 @@
 **/squareclass_scan
 **/make_base
 **/valuation_base.bin
+**/closure_bound_probe
 **/state.pickle
 **/structured_candidates.txt
 **/__pycache__/

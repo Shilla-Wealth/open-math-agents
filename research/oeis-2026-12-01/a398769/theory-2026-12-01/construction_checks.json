@@ -1,0 +1,184 @@
+{
+  "one_three_family": [
+    {
+      "r": 3,
+      "length": 7,
+      "position_from_units": 2,
+      "v3_N": 4,
+      "v3_digit_product": 1,
+      "v3_digit_sum": 2,
+      "N_mod_7": 6,
+      "decimal_N": 7777377
+    },
+    {
+      "r": 4,
+      "length": 61,
+      "position_from_units": 8,
+      "v3_N": 4,
+      "v3_digit_product": 1,
+      "v3_digit_sum": 2,
+      "N_mod_7": 6,
+      "decimal_N": null
+    },
+    {
+      "r": 5,
+      "length": 61,
+      "position_from_units": 17,
+      "v3_N": 5,
+      "v3_digit_product": 1,
+      "v3_digit_sum": 2,
+      "N_mod_7": 1,
+      "decimal_N": null
+    },
+    {
+      "r": 6,
+      "length": 115,
+      "position_from_units": 68,
+      "v3_N": 6,
+      "v3_digit_product": 1,
+      "v3_digit_sum": 2,
+      "N_mod_7": 6,
+      "decimal_N": null
+    },
+    {
+      "r": 7,
+      "length": 277,
+      "position_from_units": 140,
+      "v3_N": 8,
+      "v3_digit_product": 1,
+      "v3_digit_sum": 2,
+      "N_mod_7": 6,
+      "decimal_N": null
+    },
+    {
+      "r": 8,
+      "length": 763,
+      "position_from_units": 113,
+      "v3_N": 8,
+      "v3_digit_product": 1,
+      "v3_digit_sum": 2,
+      "N_mod_7": 1,
+      "decimal_N": null
+    },
+    {
+      "r": 9,
+      "length": 2221,
+      "position_from_units": 1490,
+      "v3_N": 9,
+      "v3_digit_product": 1,
+      "v3_digit_sum": 2,
+      "N_mod_7": 6,
+      "decimal_N": null
+    },
+    {
+      "r": 10,
+      "length": 6595,
+      "position_from_units": 3434,
+      "v3_N": 10,
+      "v3_digit_product": 1,
+      "v3_digit_sum": 2,
+      "N_mod_7": 6,
+      "decimal_N": null
+    }
+  ],
+  "fixed_modulus_family": [
+    {
+      "r": 2,
+      "s": 1,
+      "modulus": 63,
+      "N": 5799779333775,
+      "length": 13,
+      "digit_sum": 81,
+      "digit_product": 8270304525,
+      "v3_N": 2,
+      "v7_N": 1,
+      "v5_N": 2,
+      "contains_one": false,
+      "count_five": 2,
+      "loop_nines": 1,
+      "original_conjecture_counterexample": false
+    },
+    {
+      "r": 3,
+      "s": 1,
+      "modulus": 189,
+      "N": 533773799333775,
+      "length": 15,
+      "digit_sum": 81,
+      "digit_product": 24810913575,
+      "v3_N": 4,
+      "v7_N": 1,
+      "v5_N": 2,
+      "contains_one": false,
+      "count_five": 2,
+      "loop_nines": 2,
+      "original_conjecture_counterexample": false
+    },
+    {
+      "r": 2,
+      "s": 2,
+      "modulus": 441,
+      "N": 5373937799733977775,
+      "length": 19,
+      "digit_sum": 117,
+      "digit_product": 229773870618075,
+      "v3_N": 2,
+      "v7_N": 2,
+      "v5_N": 2,
+      "contains_one": false,
+      "count_five": 2,
+      "loop_nines": 2,
+      "original_conjecture_counterexample": false
+    },
+    {
+      "r": 4,
+      "s": 2,
+      "modulus": 3969,
+      "N": 5977393379733977775,
+      "length": 19,
+      "digit_sum": 117,
+      "digit_product": 229773870618075,
+      "v3_N": 5,
+      "v7_N": 2,
+      "v5_N": 2,
+      "contains_one": false,
+      "count_five": 2,
+      "loop_nines": 1,
+      "original_conjecture_counterexample": false
+    }
+  ],
+  "five_adic_suffix_values": [
+    {
+      "suffix": 5,
+      "v5": 1
+    },
+    {
+      "suffix": 75,
+      "v5": 2
+    },
+    {
+      "suffix": 375,
+      "v5": 3
+    },
+    {
+      "suffix": 9375,
+      "v5": 5
+    },
+    {
+      "suffix": 59375,
+      "v5": 5
+    },
+    {
+      "suffix": 359375,
+      "v5": 6
+    },
+    {
+      "suffix": 3359375,
+      "v5": 7
+    },
+    {
+      "suffix": 93359375,
+      "v5": 8
+    }
+  ]
+}

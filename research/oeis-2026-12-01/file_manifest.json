@@ -1,11 +1,11 @@
 {
   "date": "2026-12-01",
-  "status": "Lean-verified large-prime partial theorem; full conjectures remain unsolved",
+  "status": "Lean-verified H1; 97 selected large targets excluded; full conjectures remain unsolved",
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 188,
-      "sha256": "bf3936dc52f309ad916a2547a2b637acaa94c66240e6b28c573409d27ffcfdc5"
+      "bytes": 211,
+      "sha256": "3563ecfe1bfb34039f8fac0b78f2671ba95c83c8ece5da0e939b55a509c067a3"
     },
     {
       "path": "DefinitionChecks.lean",
@@ -14,13 +14,38 @@
     },
     {
       "path": "README.md",
-      "bytes": 6363,
-      "sha256": "98f6ca944a160acfbc892338d39d0be4918b41347414906e8ce432e0ee80d7ce"
+      "bytes": 8067,
+      "sha256": "ceee47536acd516eef6fdd5969aad5c53928f92e7995a5be2cf905bba213fbd7"
     },
     {
       "path": "a277439/LargePrime.lean",
       "bytes": 32541,
       "sha256": "0f528543b0295d6e7441c1d3d2e3bd8e75d0c949999a83d10fe8a153cfdf2ba8"
+    },
+    {
+      "path": "a277439/closure_bound_10000000.txt",
+      "bytes": 258,
+      "sha256": "0a0e7c2025c8880f5c29b487a74a2827997d58e059aaec7ec1d0121f721c6191"
+    },
+    {
+      "path": "a277439/closure_bound_notes.md",
+      "bytes": 1887,
+      "sha256": "2ca1d1c5c918cdaeaaf5cfec521cedfe06efd18b9b83547c8f6dc67d7d401d36"
+    },
+    {
+      "path": "a277439/closure_bound_probe.cpp",
+      "bytes": 1584,
+      "sha256": "65ff3fc74b4d76a59792c8ff86143f7f7fd47c60ed404237e3d0422ae0d2d8d4"
+    },
+    {
+      "path": "a277439/complete_target_summary.py",
+      "bytes": 1774,
+      "sha256": "510496fdc6d62acf22c6a58405e780d115794608f8d70870a76e0e340a24e668"
+    },
+    {
+      "path": "a277439/completed_large_target_summary.json",
+      "bytes": 1258,
+      "sha256": "83a7262c153ca9dfa00634d0518420471d7c92a4499a1de0fa830497642fceb4"
     },
     {
       "path": "a277439/crosscheck.py",
@@ -38,9 +63,24 @@
       "sha256": "4f4b5ee7b5515ec51f9536a61568993046512b7204b2004c2c0c9de5b0b37c6e"
     },
     {
+      "path": "a277439/h2_formal_notes.md",
+      "bytes": 11678,
+      "sha256": "026e3172a54d081528f4eb0e0520f0514e7ef90248e2b6b2a45cd44c397b12e0"
+    },
+    {
+      "path": "a277439/independent-track/.gitignore",
+      "bytes": 91,
+      "sha256": "886f55c86e01c8f81dc57cafd77ee123d1d479c39b626e8ac461f342ee54b4f9"
+    },
+    {
+      "path": "a277439/independent-track/LARGE_SEARCH.md",
+      "bytes": 7921,
+      "sha256": "e29450c4f617ccbe1ec2d55aa829a548550afc8067262e13838dd4ae0c06db1e"
+    },
+    {
       "path": "a277439/independent-track/README.md",
-      "bytes": 3950,
-      "sha256": "4b92cec1efd7b07bad79422c9633ed246e3328ccbc58a531dbac9ce745a9c84e"
+      "bytes": 4263,
+      "sha256": "efaa70013e6e5857de54a0a98f5c2252bf1541d7abcbae38d8785c635bcc2def"
     },
     {
       "path": "a277439/independent-track/crosscheck.json",
@@ -73,9 +113,39 @@
       "sha256": "5daad9be0eefdf19ff485f2c4b45ffd5f0dd1ba32fbc4d26fc96b63fb355b253"
     },
     {
+      "path": "a277439/independent-track/large_independent_witnesses.jsonl",
+      "bytes": 999,
+      "sha256": "76ce1844bdd8af3ffa6cab07a0acbd0f10434dda1c0602b555b27301cf9ca452"
+    },
+    {
+      "path": "a277439/independent-track/large_target_results.json",
+      "bytes": 25103,
+      "sha256": "338abd60add9af8ed47f7e621bcd1f9ac743a1128f4d8f627b82e40653746820"
+    },
+    {
+      "path": "a277439/independent-track/large_target_run.txt",
+      "bytes": 19182,
+      "sha256": "be48c11be432cad8935d6a39993c527bf152e550dd8931e49148d51bf5cbacce"
+    },
+    {
+      "path": "a277439/independent-track/large_target_scan.py",
+      "bytes": 4350,
+      "sha256": "c74895781fc9ade37f0c05dc325509170ca0b221011178ecbc1f2d07469d495c"
+    },
+    {
+      "path": "a277439/independent-track/large_target_summary.json",
+      "bytes": 6930,
+      "sha256": "08bc4a8efe5fffdc7463a71563508f925d411ab36562703a57e78c89ac256391"
+    },
+    {
       "path": "a277439/independent-track/low_valuation_scan.cpp",
       "bytes": 2162,
       "sha256": "e0c3ee12eb27a1adab21dc59a59f1630093b068b912db09999c384abcedb5f1d"
+    },
+    {
+      "path": "a277439/independent-track/make_base.cpp",
+      "bytes": 1230,
+      "sha256": "df12d525bded548de8bd328de4b0a005d0c012fc94efcd7aee9af9f524985bd2"
     },
     {
       "path": "a277439/independent-track/odd_unit_relation.json",
@@ -83,9 +153,34 @@
       "sha256": "98399997de3e0823ee673f5089eba9b6ca6de12c202a8b1833a434e03c1e6d0a"
     },
     {
+      "path": "a277439/independent-track/pell_1023286908188737.jsonl",
+      "bytes": 275,
+      "sha256": "2548c45b82d3845df0a7fc41442f839c7b7a322aa36a9d3ff26b63fd541ece8f"
+    },
+    {
+      "path": "a277439/independent-track/pell_extended_witnesses.jsonl",
+      "bytes": 508,
+      "sha256": "c31d7d618cbca7c1227dee648375fecfb6a37253924e43e3e6578865709ca55c"
+    },
+    {
       "path": "a277439/independent-track/scan_100000000.txt",
       "bytes": 154,
       "sha256": "f157e965e732d4ce05e4075c07ce3ddcbf9b39c9e17437ebaba48f8e9a946f3d"
+    },
+    {
+      "path": "a277439/independent-track/smooth_candidates.json",
+      "bytes": 3102,
+      "sha256": "f621ee070fbdbd4fce9462b83b7368c6f804ee9a48a55969f67bcc0a14cfce70"
+    },
+    {
+      "path": "a277439/independent-track/smooth_candidates.py",
+      "bytes": 2046,
+      "sha256": "671fc90dc13428fb84f798afae944ba4b5ecf9bb6ab0f7bb48c6408d14927208"
+    },
+    {
+      "path": "a277439/independent-track/smooth_candidates_47.json",
+      "bytes": 28352,
+      "sha256": "4d3b68384acd9b5ea5227bd08b421c08b4a4b798be6bfa42b2ef454f04317d37"
     },
     {
       "path": "a277439/independent-track/squareclass_10000000.txt",
@@ -111,6 +206,16 @@
       "path": "a277439/independent-track/squareclass_scan.cpp",
       "bytes": 1772,
       "sha256": "f21e9fb6eb226c995553a621c1d04b6760b7ca7611b2a4697f9fd0f6d65aabc1"
+    },
+    {
+      "path": "a277439/independent-track/verify_large.cpp",
+      "bytes": 3756,
+      "sha256": "e9736f92d4a8fdf022aa645b88182feccef8a4c76994b277d8d01373f871f9e3"
+    },
+    {
+      "path": "a277439/independent-track/verify_large_summary.py",
+      "bytes": 2900,
+      "sha256": "5cac0d32db6b8a8855743bd379f1c6d5ed7fde62549c0ee10b9d3aee9786c75d"
     },
     {
       "path": "a277439/independent-track/verify_small.py",
@@ -163,9 +268,54 @@
       "sha256": "da73381877e15f92bd12573adb056f469a7cc001cddf56f0e488a256099b7d0b"
     },
     {
+      "path": "a277439/sparse_pell_witnesses.jsonl",
+      "bytes": 7992,
+      "sha256": "f1e4e4f897547e99d7817128f2d82428ba0091c5f0e8ac3ce426f0162de7f97d"
+    },
+    {
+      "path": "a277439/sparse_prime_witness.py",
+      "bytes": 3925,
+      "sha256": "88b38226bfef6cb1389d2e4945567f7031147252161f6fb52a14eacf91828ded"
+    },
+    {
+      "path": "a277439/sparse_witness_review.json",
+      "bytes": 8435,
+      "sha256": "f75adbaa546bec917c9c9480da62323bc943276f2a4f1fe42b85e6e4510f2d79"
+    },
+    {
+      "path": "a277439/sparse_witness_review.md",
+      "bytes": 4946,
+      "sha256": "b667d45ad4deeb3c5a5726d5a6011070a1965275a452696db400a15bdd079afe"
+    },
+    {
+      "path": "a277439/sparse_witness_validation.json",
+      "bytes": 354,
+      "sha256": "b7c35e8420956b40be08299ec5536e551e61312dc8b36a0e16d00dcf76e32f09"
+    },
+    {
+      "path": "a277439/theory/hilbert_probe.py",
+      "bytes": 2057,
+      "sha256": "382a6049f4a29f40a5b63deb19a5de2b6bf8ea3cea65a3d6d254bbe2c48b8d92"
+    },
+    {
+      "path": "a277439/theory/hilbert_probe_results.json",
+      "bytes": 193,
+      "sha256": "2ed5f1bb3c0bfd29abc610bcee4b15a69ecdaa66345a4f6da4636b2d84b21212"
+    },
+    {
+      "path": "a277439/theory/independent_sparse_review.py",
+      "bytes": 4107,
+      "sha256": "671ada3929faeaa59a0ababadba32b1c4e2bde20e059f2ca3ce81a27a854eaa1"
+    },
+    {
       "path": "a277439/theory/positive_cone_obstruction.json",
       "bytes": 2967,
       "sha256": "dde5950dba05582e94039c42e310d98efa9840f1f2f9cae35ed9d81a824991e8"
+    },
+    {
+      "path": "a277439/theory/square_boundary_and_series.md",
+      "bytes": 6608,
+      "sha256": "48a3984bacaf3efc680b30399704b200ea1d1dfa66667764263015f0dfaf0036"
     },
     {
       "path": "a277439/theory/structural_probes.json",
@@ -196,6 +346,11 @@
       "path": "a277439/verify_large_prime_formula.py",
       "bytes": 1143,
       "sha256": "613ae9825b71aac5030550f51514ca3862856d19d8ecb75fb9d56e959af33004"
+    },
+    {
+      "path": "a277439/verify_sparse_witness.py",
+      "bytes": 1396,
+      "sha256": "62a455118ef346eb2125583be34d3643b60089c9a61037e33b90488d05e04d81"
     },
     {
       "path": "a398769/README.md",
@@ -276,6 +431,26 @@
       "path": "a398769/sparse-audit.json",
       "bytes": 1472,
       "sha256": "445aaee872cf8dd34771954bfde0bb6513f4ccc0ec32a610b7263c756e0d8a96"
+    },
+    {
+      "path": "a398769/theory-2026-12-01/THEORY.md",
+      "bytes": 7868,
+      "sha256": "4806eeac14e47a39c7e2f42ba462be82ada38391c859f073cd7cf90ac4cb5e8a"
+    },
+    {
+      "path": "a398769/theory-2026-12-01/construction_checks.json",
+      "bytes": 3468,
+      "sha256": "6612bd2dd5c67dbb5a3dd074778864b595af6037602336b04a70b103543f6ed5"
+    },
+    {
+      "path": "a398769/theory-2026-12-01/construction_run.txt",
+      "bytes": 3468,
+      "sha256": "6612bd2dd5c67dbb5a3dd074778864b595af6037602336b04a70b103543f6ed5"
+    },
+    {
+      "path": "a398769/theory-2026-12-01/verify_constructions.py",
+      "bytes": 2740,
+      "sha256": "178de99e440f2035235383b18ed32bcfbb7c5689538f2a7c1be2e82bc852923c"
     },
     {
       "path": "a401001/RESULTS.md",

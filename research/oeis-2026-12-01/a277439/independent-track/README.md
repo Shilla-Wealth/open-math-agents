@@ -1,5 +1,11 @@
 # Independent A277439 continuation
 
+The subsequent targeted attack beyond 100 million is documented in
+`LARGE_SEARCH.md`, with consolidated results in `large_target_summary.json`.
+It excludes all 84 inputs above 100 million with both neighbors 47-smooth
+and n<=10^18, and ten larger Pell-family inputs, without proving the
+unrestricted conjecture.
+
 ## Exact results obtained
 
 The two-valuation sieve checks the necessary obstruction

@@ -1,0 +1,6 @@
+{
+  "limit": 10000,
+  "nonsquare_inputs_examined": 9793,
+  "all_three_split_examples": [],
+  "warning": "No universal nonvanishing or reciprocity proof follows from this finite observation."
+}

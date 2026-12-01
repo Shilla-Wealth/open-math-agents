@@ -11,7 +11,7 @@ new relative to all prior research.
 
 | Target | Work completed | What remains |
 | --- | --- | --- |
-| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Lean-verified large-prime-factor obstruction**; exact two-valuation scan through 100,000,000; nonsquare obstruction checked through 10,000,000; independent small-range cross-checks | Handle the remaining small-prime-factor case |
+| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Lean-verified large-prime-factor obstruction and exact reduction**; consecutive scan through 100,000,000; nonsquare obstruction through 10,000,000; 97 selected large inputs excluded | Prove a global obstruction in the remaining small-prime-factor case |
 | [A398769](https://lefttosolve.com/p/oeis-a398769) | No counterexample through 23 decimal digits, also excluding 24 digits by parity; the 5/7-only branch checked through 10,000,000 digits | A bound valid for arbitrary digit length |
 | [A401001](https://lefttosolve.com/p/oeis-a401001) | Exhaustive scan through 100,000,000, plus 1,005,879 selected structured candidates up to 10^18; no counterexample | A structural obstruction or a counterexample outside the tested sets |
 
@@ -58,6 +58,24 @@ non-twin denominator product through 10,000,000 is nonsquare. Nonzero images
 are deterministic certificates of nonsquareness; the searched range is not
 a universal proof or a Lean-certified computation.
 
+The targeted continuation excluded every input between 10^8 and 10^18 for
+which both neighbors use only primes at most 47: there are 84 such inputs
+in that range. A separate Pell family added 13 inputs. **All 97 selected
+inputs are now excluded**, including 202,605,639,573,839,043. This does not
+verify every integer below that largest input.
+
+Three targets that exceeded the original low-prime recursion budget were
+resolved by a new support-pruned evaluator, then independently verified by
+a small signed-path kernel and exhaustive trial-division primality checks.
+See [the three witnesses and review](a277439/sparse_witness_review.md) and
+[completed target summary](a277439/completed_large_target_summary.json).
+
+Further [mathematical notes](a277439/h2_formal_notes.md) develop a universal
+valuation strip and exclude the family with one prime-cube neighbor and one
+prime neighbor. These newer arguments are **not yet Lean-verified**. Their
+finite checks and limitations are stated separately from the checked H1
+theorem.
+
 ## Evidence and reproduction
 
 - **A277439:** [argument](a277439/large_prime_lemma.md),
@@ -68,6 +86,10 @@ a universal proof or a Lean-certified computation.
   [scan output](a277439/scan_10000000.txt), and
   [direct rational cross-check](a277439/crosscheck.py), and
   [independent 100-million continuation](a277439/independent-track/README.md).
+  The [large-input search](a277439/independent-track/LARGE_SEARCH.md),
+  [sparse evaluator](a277439/sparse_prime_witness.py), and
+  [independent sparse review](a277439/sparse_witness_review.md) cover the
+  selected large targets.
 - **A398769:** [complete methods and audit](a398769/README.md),
   [C++ search](a398769/search.cpp),
   [independent Python algorithms](a398769/audit.py), and
@@ -123,3 +145,10 @@ Focus on composite neighbors whose prime factors all lie below sqrt(n+1).
 The full target has not been proved. Preserve the distinction
 between a checked lemma, a numerical pattern and a complete solution.
 Recheck the upstream repository for new work before preparing a submission.
+
+The remaining class is not empty; n=26 already lies in it. Even a proof that
+all tested cases work does not supply the missing assertion for arbitrary
+n. Exact failed-route examples and the remaining mathematical gap are
+recorded in [H2 notes](a277439/h2_formal_notes.md),
+[series and structural notes](a277439/theory/square_boundary_and_series.md),
+and [the dependency-prime bound probe](a277439/closure_bound_notes.md).
