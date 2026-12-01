@@ -1,0 +1,9493 @@
+{
+  "status": "Independent exact checks passed; the unrestricted A277439 theorem remains unproved.",
+  "scope": "odd primes 3<=p<=43; both signs; every 1<=s<=p-2",
+  "divisor_product_cases": 506,
+  "previous_prime_square_identity_consistency_checks": 13,
+  "root_p_squared_plus_one_cases": [
+    {
+      "p": 5,
+      "n": 26,
+      "v_p_denominator_product": 0,
+      "v_p_c_n": 0,
+      "own_prime_cancels": true
+    },
+    {
+      "p": 7,
+      "n": 50,
+      "v_p_denominator_product": 1,
+      "v_p_c_n": -1,
+      "own_prime_cancels": false
+    },
+    {
+      "p": 11,
+      "n": 122,
+      "v_p_denominator_product": 2,
+      "v_p_c_n": -2,
+      "own_prime_cancels": false
+    },
+    {
+      "p": 13,
+      "n": 170,
+      "v_p_denominator_product": 1,
+      "v_p_c_n": -1,
+      "own_prime_cancels": false
+    },
+    {
+      "p": 17,
+      "n": 290,
+      "v_p_denominator_product": 1,
+      "v_p_c_n": -1,
+      "own_prime_cancels": false
+    },
+    {
+      "p": 19,
+      "n": 362,
+      "v_p_denominator_product": 1,
+      "v_p_c_n": -1,
+      "own_prime_cancels": false
+    },
+    {
+      "p": 23,
+      "n": 530,
+      "v_p_denominator_product": 0,
+      "v_p_c_n": 0,
+      "own_prime_cancels": true
+    },
+    {
+      "p": 29,
+      "n": 842,
+      "v_p_denominator_product": 1,
+      "v_p_c_n": -1,
+      "own_prime_cancels": false
+    },
+    {
+      "p": 31,
+      "n": 962,
+      "v_p_denominator_product": 1,
+      "v_p_c_n": -1,
+      "own_prime_cancels": false
+    },
+    {
+      "p": 37,
+      "n": 1370,
+      "v_p_denominator_product": 1,
+      "v_p_c_n": -1,
+      "own_prime_cancels": false
+    },
+    {
+      "p": 41,
+      "n": 1682,
+      "v_p_denominator_product": 1,
+      "v_p_c_n": -1,
+      "own_prime_cancels": false
+    },
+    {
+      "p": 43,
+      "n": 1850,
+      "v_p_denominator_product": 1,
+      "v_p_c_n": -1,
+      "own_prime_cancels": false
+    }
+  ],
+  "records": [
+    {
+      "p": 3,
+      "s": 1,
+      "sign": -1,
+      "m": 8,
+      "scaled_strict_band": [
+        3
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 3,
+      "s": 1,
+      "sign": 1,
+      "m": 10,
+      "scaled_strict_band": [
+        3,
+        4
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 5,
+      "s": 1,
+      "sign": -1,
+      "m": 24,
+      "scaled_strict_band": [
+        5
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 5,
+      "s": 1,
+      "sign": 1,
+      "m": 26,
+      "scaled_strict_band": [
+        5,
+        6
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 3,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 5,
+      "s": 2,
+      "sign": -1,
+      "m": 23,
+      "scaled_strict_band": [
+        4,
+        5
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 5,
+      "s": 2,
+      "sign": 1,
+      "m": 27,
+      "scaled_strict_band": [
+        5,
+        6
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 5,
+      "s": 3,
+      "sign": -1,
+      "m": 22,
+      "scaled_strict_band": [
+        4,
+        5
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 5,
+      "s": 3,
+      "sign": 1,
+      "m": 28,
+      "scaled_strict_band": [
+        5,
+        6
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 3,
+          "t": 2,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 7,
+      "s": 1,
+      "sign": -1,
+      "m": 48,
+      "scaled_strict_band": [
+        7
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 7,
+      "s": 1,
+      "sign": 1,
+      "m": 50,
+      "scaled_strict_band": [
+        7,
+        8
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 4,
+          "t": 1,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 7,
+      "s": 2,
+      "sign": -1,
+      "m": 47,
+      "scaled_strict_band": [
+        6,
+        7
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 7,
+      "s": 2,
+      "sign": 1,
+      "m": 51,
+      "scaled_strict_band": [
+        7,
+        8
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 7,
+      "s": 3,
+      "sign": -1,
+      "m": 46,
+      "scaled_strict_band": [
+        6,
+        7
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 3,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 7,
+      "s": 3,
+      "sign": 1,
+      "m": 52,
+      "scaled_strict_band": [
+        7,
+        8
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 4,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 7,
+      "s": 4,
+      "sign": -1,
+      "m": 45,
+      "scaled_strict_band": [
+        6,
+        7
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 7,
+      "s": 4,
+      "sign": 1,
+      "m": 53,
+      "scaled_strict_band": [
+        7,
+        8
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 7,
+      "s": 5,
+      "sign": -1,
+      "m": 44,
+      "scaled_strict_band": [
+        6,
+        7
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 3,
+          "t": 2,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 7,
+      "s": 5,
+      "sign": 1,
+      "m": 54,
+      "scaled_strict_band": [
+        7,
+        8
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 4,
+          "t": 3,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 11,
+      "s": 1,
+      "sign": -1,
+      "m": 120,
+      "scaled_strict_band": [
+        11
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 11,
+      "s": 1,
+      "sign": 1,
+      "m": 122,
+      "scaled_strict_band": [
+        11,
+        12
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 6,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 11,
+      "s": 2,
+      "sign": -1,
+      "m": 119,
+      "scaled_strict_band": [
+        10,
+        11
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 11,
+      "s": 2,
+      "sign": 1,
+      "m": 123,
+      "scaled_strict_band": [
+        11,
+        12
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 4,
+          "t": 1,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 11,
+      "s": 3,
+      "sign": -1,
+      "m": 118,
+      "scaled_strict_band": [
+        10,
+        11
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 5,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 11,
+      "s": 3,
+      "sign": 1,
+      "m": 124,
+      "scaled_strict_band": [
+        11,
+        12
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 6,
+          "t": 2,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 3,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 11,
+      "s": 4,
+      "sign": -1,
+      "m": 117,
+      "scaled_strict_band": [
+        10,
+        11
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 11,
+      "s": 4,
+      "sign": 1,
+      "m": 125,
+      "scaled_strict_band": [
+        11,
+        12
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 11,
+      "s": 5,
+      "sign": -1,
+      "m": 116,
+      "scaled_strict_band": [
+        10,
+        11
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 5,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 11,
+      "s": 5,
+      "sign": 1,
+      "m": 126,
+      "scaled_strict_band": [
+        11,
+        12
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 6,
+          "t": 3,
+          "coefficient": 1
+        },
+        {
+          "quotient": 3,
+          "a": 4,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 11,
+      "s": 6,
+      "sign": -1,
+      "m": 115,
+      "scaled_strict_band": [
+        10,
+        11
+      ],
+      "formula_terms": [
+        {
+          "quotient": 5,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 11,
+      "s": 6,
+      "sign": 1,
+      "m": 127,
+      "scaled_strict_band": [
+        11,
+        12
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 11,
+      "s": 7,
+      "sign": -1,
+      "m": 114,
+      "scaled_strict_band": [
+        10,
+        11
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 5,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 11,
+      "s": 7,
+      "sign": 1,
+      "m": 128,
+      "scaled_strict_band": [
+        11,
+        12
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 6,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 3,
+          "t": 2,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 11,
+      "s": 8,
+      "sign": -1,
+      "m": 113,
+      "scaled_strict_band": [
+        10,
+        11
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 11,
+      "s": 8,
+      "sign": 1,
+      "m": 129,
+      "scaled_strict_band": [
+        11,
+        12
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 4,
+          "t": 3,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 11,
+      "s": 9,
+      "sign": -1,
+      "m": 112,
+      "scaled_strict_band": [
+        10,
+        11
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 5,
+          "t": 4,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 11,
+      "s": 9,
+      "sign": 1,
+      "m": 130,
+      "scaled_strict_band": [
+        11,
+        12
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 6,
+          "t": 5,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 13,
+      "s": 1,
+      "sign": -1,
+      "m": 168,
+      "scaled_strict_band": [
+        13
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 1,
+      "sign": 1,
+      "m": 170,
+      "scaled_strict_band": [
+        13,
+        14
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 7,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 2,
+      "sign": -1,
+      "m": 167,
+      "scaled_strict_band": [
+        12,
+        13
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 2,
+      "sign": 1,
+      "m": 171,
+      "scaled_strict_band": [
+        13,
+        14
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 3,
+      "sign": -1,
+      "m": 166,
+      "scaled_strict_band": [
+        12,
+        13
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 6,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 3,
+      "sign": 1,
+      "m": 172,
+      "scaled_strict_band": [
+        13,
+        14
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 7,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 4,
+      "sign": -1,
+      "m": 165,
+      "scaled_strict_band": [
+        12,
+        13
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 4,
+          "t": 1,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 13,
+      "s": 4,
+      "sign": 1,
+      "m": 173,
+      "scaled_strict_band": [
+        13,
+        14
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 5,
+      "sign": -1,
+      "m": 164,
+      "scaled_strict_band": [
+        12,
+        13
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 6,
+          "t": 2,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 3,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 13,
+      "s": 5,
+      "sign": 1,
+      "m": 174,
+      "scaled_strict_band": [
+        13,
+        14
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 7,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 6,
+      "sign": -1,
+      "m": 163,
+      "scaled_strict_band": [
+        12,
+        13
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 6,
+      "sign": 1,
+      "m": 175,
+      "scaled_strict_band": [
+        13,
+        14
+      ],
+      "formula_terms": [
+        {
+          "quotient": 7,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 13,
+      "s": 7,
+      "sign": -1,
+      "m": 162,
+      "scaled_strict_band": [
+        12,
+        13
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 6,
+          "t": 3,
+          "coefficient": 1
+        },
+        {
+          "quotient": 3,
+          "a": 4,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 7,
+      "sign": 1,
+      "m": 176,
+      "scaled_strict_band": [
+        13,
+        14
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 7,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 8,
+      "sign": -1,
+      "m": 161,
+      "scaled_strict_band": [
+        12,
+        13
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 8,
+      "sign": 1,
+      "m": 177,
+      "scaled_strict_band": [
+        13,
+        14
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 9,
+      "sign": -1,
+      "m": 160,
+      "scaled_strict_band": [
+        12,
+        13
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 6,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 3,
+          "t": 2,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 9,
+      "sign": 1,
+      "m": 178,
+      "scaled_strict_band": [
+        13,
+        14
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 7,
+          "t": 5,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 10,
+      "sign": -1,
+      "m": 159,
+      "scaled_strict_band": [
+        12,
+        13
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 4,
+          "t": 3,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 13,
+      "s": 10,
+      "sign": 1,
+      "m": 179,
+      "scaled_strict_band": [
+        13,
+        14
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 13,
+      "s": 11,
+      "sign": -1,
+      "m": 158,
+      "scaled_strict_band": [
+        12,
+        13
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 6,
+          "t": 5,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 13,
+      "s": 11,
+      "sign": 1,
+      "m": 180,
+      "scaled_strict_band": [
+        13,
+        14
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 7,
+          "t": 6,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 17,
+      "s": 1,
+      "sign": -1,
+      "m": 288,
+      "scaled_strict_band": [
+        17
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 1,
+      "sign": 1,
+      "m": 290,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 2,
+      "sign": -1,
+      "m": 287,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 2,
+      "sign": 1,
+      "m": 291,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 6,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 3,
+      "sign": -1,
+      "m": 286,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 8,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 17,
+      "s": 3,
+      "sign": 1,
+      "m": 292,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 4,
+      "sign": -1,
+      "m": 285,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 4,
+      "sign": 1,
+      "m": 293,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 5,
+      "sign": -1,
+      "m": 284,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 8,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 4,
+          "t": 1,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 17,
+      "s": 5,
+      "sign": 1,
+      "m": 294,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 3,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 6,
+          "t": 2,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 3,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 17,
+      "s": 6,
+      "sign": -1,
+      "m": 283,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 6,
+      "sign": 1,
+      "m": 295,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 7,
+      "sign": -1,
+      "m": 282,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 8,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 7,
+      "sign": 1,
+      "m": 296,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 8,
+      "sign": -1,
+      "m": 281,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 8,
+      "sign": 1,
+      "m": 297,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 6,
+          "t": 3,
+          "coefficient": 1
+        },
+        {
+          "quotient": 9,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 9,
+      "sign": -1,
+      "m": 280,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 8,
+          "t": 4,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 4,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 8,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 17,
+      "s": 9,
+      "sign": 1,
+      "m": 298,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 5,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 17,
+      "s": 10,
+      "sign": -1,
+      "m": 279,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 10,
+      "sign": 1,
+      "m": 299,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 11,
+      "sign": -1,
+      "m": 278,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 8,
+          "t": 5,
+          "coefficient": 2
+        }
+      ],
+      "valuation_of_D": 2
+    },
+    {
+      "p": 17,
+      "s": 11,
+      "sign": 1,
+      "m": 300,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 6,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 3,
+          "t": 2,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 12,
+      "sign": -1,
+      "m": 277,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 12,
+      "sign": 1,
+      "m": 301,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 13,
+      "sign": -1,
+      "m": 276,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 8,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 4,
+          "t": 3,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 17,
+      "s": 13,
+      "sign": 1,
+      "m": 302,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 7,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 17,
+      "s": 14,
+      "sign": -1,
+      "m": 275,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 17,
+      "s": 14,
+      "sign": 1,
+      "m": 303,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 6,
+          "t": 5,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 17,
+      "s": 15,
+      "sign": -1,
+      "m": 274,
+      "scaled_strict_band": [
+        16,
+        17
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 8,
+          "t": 7,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 17,
+      "s": 15,
+      "sign": 1,
+      "m": 304,
+      "scaled_strict_band": [
+        17,
+        18
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 8,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 19,
+      "s": 1,
+      "sign": -1,
+      "m": 360,
+      "scaled_strict_band": [
+        19
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 1,
+      "sign": 1,
+      "m": 362,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 10,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 2,
+      "sign": -1,
+      "m": 359,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 2,
+      "sign": 1,
+      "m": 363,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 3,
+      "sign": -1,
+      "m": 358,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 3,
+      "sign": 1,
+      "m": 364,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 10,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 5,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 4,
+      "sign": -1,
+      "m": 357,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 6,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 4,
+      "sign": 1,
+      "m": 365,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [
+        {
+          "quotient": 5,
+          "a": 4,
+          "t": 1,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 19,
+      "s": 5,
+      "sign": -1,
+      "m": 356,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 5,
+      "sign": 1,
+      "m": 366,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 10,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 6,
+      "sign": -1,
+      "m": 355,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 6,
+      "sign": 1,
+      "m": 367,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 7,
+      "sign": -1,
+      "m": 354,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 3,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 6,
+          "t": 2,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 3,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 19,
+      "s": 7,
+      "sign": 1,
+      "m": 368,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 10,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 5,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 19,
+      "s": 8,
+      "sign": -1,
+      "m": 353,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 8,
+      "sign": 1,
+      "m": 369,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 9,
+      "sign": -1,
+      "m": 352,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 9,
+      "sign": 1,
+      "m": 370,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 10,
+          "t": 5,
+          "coefficient": 0
+        },
+        {
+          "quotient": 5,
+          "a": 4,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 10,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 19,
+      "s": 10,
+      "sign": -1,
+      "m": 351,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 6,
+          "t": 3,
+          "coefficient": 1
+        },
+        {
+          "quotient": 9,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 10,
+      "sign": 1,
+      "m": 371,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 11,
+      "sign": -1,
+      "m": 350,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 5,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 19,
+      "s": 11,
+      "sign": 1,
+      "m": 372,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 10,
+          "t": 6,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 5,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 19,
+      "s": 12,
+      "sign": -1,
+      "m": 349,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 12,
+      "sign": 1,
+      "m": 373,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 13,
+      "sign": -1,
+      "m": 348,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 6,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 3,
+          "t": 2,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 13,
+      "sign": 1,
+      "m": 374,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 10,
+          "t": 7,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 19,
+      "s": 14,
+      "sign": -1,
+      "m": 347,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 14,
+      "sign": 1,
+      "m": 375,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [
+        {
+          "quotient": 5,
+          "a": 4,
+          "t": 3,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 19,
+      "s": 15,
+      "sign": -1,
+      "m": 346,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 7,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 19,
+      "s": 15,
+      "sign": 1,
+      "m": 376,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 10,
+          "t": 8,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 5,
+          "t": 4,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 19,
+      "s": 16,
+      "sign": -1,
+      "m": 345,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 6,
+          "t": 5,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 19,
+      "s": 16,
+      "sign": 1,
+      "m": 377,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 19,
+      "s": 17,
+      "sign": -1,
+      "m": 344,
+      "scaled_strict_band": [
+        18,
+        19
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 9,
+          "t": 8,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 19,
+      "s": 17,
+      "sign": 1,
+      "m": 378,
+      "scaled_strict_band": [
+        19,
+        20
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 10,
+          "t": 9,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 23,
+      "s": 1,
+      "sign": -1,
+      "m": 528,
+      "scaled_strict_band": [
+        23
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 1,
+      "sign": 1,
+      "m": 530,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 12,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 2,
+      "sign": -1,
+      "m": 527,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 2,
+      "sign": 1,
+      "m": 531,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 8,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 23,
+      "s": 3,
+      "sign": -1,
+      "m": 526,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 11,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 3,
+      "sign": 1,
+      "m": 532,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 12,
+          "t": 2,
+          "coefficient": -1
+        },
+        {
+          "quotient": 4,
+          "a": 6,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 23,
+      "s": 4,
+      "sign": -1,
+      "m": 525,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 4,
+      "sign": 1,
+      "m": 533,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 5,
+      "sign": -1,
+      "m": 524,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 11,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 5,
+      "sign": 1,
+      "m": 534,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 12,
+          "t": 3,
+          "coefficient": -1
+        },
+        {
+          "quotient": 3,
+          "a": 8,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 4,
+          "t": 1,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 6,
+      "sign": -1,
+      "m": 523,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 6,
+      "sign": 1,
+      "m": 535,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 7,
+      "sign": -1,
+      "m": 522,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 11,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 7,
+      "sign": 1,
+      "m": 536,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 12,
+          "t": 4,
+          "coefficient": -1
+        },
+        {
+          "quotient": 4,
+          "a": 6,
+          "t": 2,
+          "coefficient": 1
+        },
+        {
+          "quotient": 8,
+          "a": 3,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 8,
+      "sign": -1,
+      "m": 521,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 8,
+      "sign": 1,
+      "m": 537,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 8,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 9,
+      "sign": -1,
+      "m": 520,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 11,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 9,
+      "sign": 1,
+      "m": 538,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 12,
+          "t": 5,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 23,
+      "s": 10,
+      "sign": -1,
+      "m": 519,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 10,
+      "sign": 1,
+      "m": 539,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 11,
+      "sign": -1,
+      "m": 518,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 11,
+          "t": 5,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 11,
+      "sign": 1,
+      "m": 540,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 12,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 8,
+          "t": 4,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 6,
+          "t": 3,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 4,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 12,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 12,
+      "sign": -1,
+      "m": 517,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [
+        {
+          "quotient": 11,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 23,
+      "s": 12,
+      "sign": 1,
+      "m": 541,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 13,
+      "sign": -1,
+      "m": 516,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 11,
+          "t": 6,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 13,
+      "sign": 1,
+      "m": 542,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 12,
+          "t": 7,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 14,
+      "sign": -1,
+      "m": 515,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 14,
+      "sign": 1,
+      "m": 543,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 8,
+          "t": 5,
+          "coefficient": 2
+        }
+      ],
+      "valuation_of_D": 2
+    },
+    {
+      "p": 23,
+      "s": 15,
+      "sign": -1,
+      "m": 514,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 11,
+          "t": 7,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 15,
+      "sign": 1,
+      "m": 544,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 12,
+          "t": 8,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 6,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 8,
+          "a": 3,
+          "t": 2,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 23,
+      "s": 16,
+      "sign": -1,
+      "m": 513,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 16,
+      "sign": 1,
+      "m": 545,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 17,
+      "sign": -1,
+      "m": 512,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 11,
+          "t": 8,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 17,
+      "sign": 1,
+      "m": 546,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 12,
+          "t": 9,
+          "coefficient": 2
+        },
+        {
+          "quotient": 3,
+          "a": 8,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 4,
+          "t": 3,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 23,
+      "s": 18,
+      "sign": -1,
+      "m": 511,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 18,
+      "sign": 1,
+      "m": 547,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 19,
+      "sign": -1,
+      "m": 510,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 11,
+          "t": 9,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 19,
+      "sign": 1,
+      "m": 548,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 12,
+          "t": 10,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 6,
+          "t": 5,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 23,
+      "s": 20,
+      "sign": -1,
+      "m": 509,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 23,
+      "s": 20,
+      "sign": 1,
+      "m": 549,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 8,
+          "t": 7,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 23,
+      "s": 21,
+      "sign": -1,
+      "m": 508,
+      "scaled_strict_band": [
+        22,
+        23
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 11,
+          "t": 10,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 23,
+      "s": 21,
+      "sign": 1,
+      "m": 550,
+      "scaled_strict_band": [
+        23,
+        24
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 12,
+          "t": 11,
+          "coefficient": -3
+        }
+      ],
+      "valuation_of_D": -3
+    },
+    {
+      "p": 29,
+      "s": 1,
+      "sign": -1,
+      "m": 840,
+      "scaled_strict_band": [
+        29
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 1,
+      "sign": 1,
+      "m": 842,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 2,
+      "sign": -1,
+      "m": 839,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 2,
+      "sign": 1,
+      "m": 843,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 3,
+      "sign": -1,
+      "m": 838,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 14,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 3,
+      "sign": 1,
+      "m": 844,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 4,
+      "sign": -1,
+      "m": 837,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 4,
+      "sign": 1,
+      "m": 845,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 5,
+          "a": 6,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 5,
+      "sign": -1,
+      "m": 836,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 14,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 7,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 5,
+      "sign": 1,
+      "m": 846,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 3,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 5,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 6,
+      "sign": -1,
+      "m": 835,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 6,
+      "sign": 1,
+      "m": 847,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 7,
+      "sign": -1,
+      "m": 834,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 14,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 7,
+      "sign": 1,
+      "m": 848,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 8,
+      "sign": -1,
+      "m": 833,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 7,
+          "a": 4,
+          "t": 1,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 29,
+      "s": 8,
+      "sign": 1,
+      "m": 849,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 9,
+      "sign": -1,
+      "m": 832,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 14,
+          "t": 4,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 7,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 9,
+      "sign": 1,
+      "m": 850,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 5,
+          "coefficient": 0
+        },
+        {
+          "quotient": 5,
+          "a": 6,
+          "t": 2,
+          "coefficient": 1
+        },
+        {
+          "quotient": 10,
+          "a": 3,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 29,
+      "s": 10,
+      "sign": -1,
+      "m": 831,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 10,
+      "sign": 1,
+      "m": 851,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 11,
+      "sign": -1,
+      "m": 830,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 14,
+          "t": 5,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 11,
+      "sign": 1,
+      "m": 852,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 5,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 29,
+      "s": 12,
+      "sign": -1,
+      "m": 829,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 12,
+      "sign": 1,
+      "m": 853,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 13,
+      "sign": -1,
+      "m": 828,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 14,
+          "t": 6,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 7,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 29,
+      "s": 13,
+      "sign": 1,
+      "m": 854,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 7,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 14,
+      "sign": -1,
+      "m": 827,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 14,
+      "sign": 1,
+      "m": 855,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 5,
+          "coefficient": 0
+        },
+        {
+          "quotient": 5,
+          "a": 6,
+          "t": 3,
+          "coefficient": 1
+        },
+        {
+          "quotient": 15,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 15,
+      "sign": -1,
+      "m": 826,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 14,
+          "t": 7,
+          "coefficient": 0
+        },
+        {
+          "quotient": 7,
+          "a": 4,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 14,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 29,
+      "s": 15,
+      "sign": 1,
+      "m": 856,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 8,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 16,
+      "sign": -1,
+      "m": 825,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 16,
+      "sign": 1,
+      "m": 857,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 17,
+      "sign": -1,
+      "m": 824,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 14,
+          "t": 8,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 7,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 29,
+      "s": 17,
+      "sign": 1,
+      "m": 858,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 9,
+          "coefficient": 1
+        },
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 6,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 5,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 2
+    },
+    {
+      "p": 29,
+      "s": 18,
+      "sign": -1,
+      "m": 823,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 18,
+      "sign": 1,
+      "m": 859,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 19,
+      "sign": -1,
+      "m": 822,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 14,
+          "t": 9,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 19,
+      "sign": 1,
+      "m": 860,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 10,
+          "coefficient": 0
+        },
+        {
+          "quotient": 5,
+          "a": 6,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 10,
+          "a": 3,
+          "t": 2,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 20,
+      "sign": -1,
+      "m": 821,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 20,
+      "sign": 1,
+      "m": 861,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 7,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 29,
+      "s": 21,
+      "sign": -1,
+      "m": 820,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 14,
+          "t": 10,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 7,
+          "t": 5,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 21,
+      "sign": 1,
+      "m": 862,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 11,
+          "coefficient": 2
+        }
+      ],
+      "valuation_of_D": 2
+    },
+    {
+      "p": 29,
+      "s": 22,
+      "sign": -1,
+      "m": 819,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 7,
+          "a": 4,
+          "t": 3,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 29,
+      "s": 22,
+      "sign": 1,
+      "m": 863,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 23,
+      "sign": -1,
+      "m": 818,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 14,
+          "t": 11,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 29,
+      "s": 23,
+      "sign": 1,
+      "m": 864,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 12,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 8,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 5,
+          "t": 4,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 29,
+      "s": 24,
+      "sign": -1,
+      "m": 817,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 24,
+      "sign": 1,
+      "m": 865,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 5,
+          "a": 6,
+          "t": 5,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 29,
+      "s": 25,
+      "sign": -1,
+      "m": 816,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 14,
+          "t": 12,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 7,
+          "t": 6,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 29,
+      "s": 25,
+      "sign": 1,
+      "m": 866,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 13,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 29,
+      "s": 26,
+      "sign": -1,
+      "m": 815,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 29,
+      "s": 26,
+      "sign": 1,
+      "m": 867,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 9,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 29,
+      "s": 27,
+      "sign": -1,
+      "m": 814,
+      "scaled_strict_band": [
+        28,
+        29
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 14,
+          "t": 13,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 29,
+      "s": 27,
+      "sign": 1,
+      "m": 868,
+      "scaled_strict_band": [
+        29,
+        30
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 14,
+          "coefficient": -3
+        }
+      ],
+      "valuation_of_D": -3
+    },
+    {
+      "p": 31,
+      "s": 1,
+      "sign": -1,
+      "m": 960,
+      "scaled_strict_band": [
+        31
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 1,
+      "sign": 1,
+      "m": 962,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 1,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 31,
+      "s": 2,
+      "sign": -1,
+      "m": 959,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 2,
+      "sign": 1,
+      "m": 963,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 3,
+      "sign": -1,
+      "m": 958,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 3,
+      "sign": 1,
+      "m": 964,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 8,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 31,
+      "s": 4,
+      "sign": -1,
+      "m": 957,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 4,
+      "sign": 1,
+      "m": 965,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 5,
+      "sign": -1,
+      "m": 956,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 5,
+      "sign": 1,
+      "m": 966,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 6,
+      "sign": -1,
+      "m": 955,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 5,
+          "a": 6,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 6,
+      "sign": 1,
+      "m": 967,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 7,
+      "sign": -1,
+      "m": 954,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 3,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 5,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 7,
+      "sign": 1,
+      "m": 968,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 4,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 8,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 8,
+          "a": 4,
+          "t": 1,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 31,
+      "s": 8,
+      "sign": -1,
+      "m": 953,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 8,
+      "sign": 1,
+      "m": 969,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 9,
+      "sign": -1,
+      "m": 952,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 9,
+      "sign": 1,
+      "m": 970,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 5,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 31,
+      "s": 10,
+      "sign": -1,
+      "m": 951,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 10,
+      "sign": 1,
+      "m": 971,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 11,
+      "sign": -1,
+      "m": 950,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 5,
+          "coefficient": 0
+        },
+        {
+          "quotient": 5,
+          "a": 6,
+          "t": 2,
+          "coefficient": 1
+        },
+        {
+          "quotient": 10,
+          "a": 3,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 31,
+      "s": 11,
+      "sign": 1,
+      "m": 972,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 8,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 12,
+      "sign": -1,
+      "m": 949,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 12,
+      "sign": 1,
+      "m": 973,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 13,
+      "sign": -1,
+      "m": 948,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 5,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 31,
+      "s": 13,
+      "sign": 1,
+      "m": 974,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 7,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 31,
+      "s": 14,
+      "sign": -1,
+      "m": 947,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 14,
+      "sign": 1,
+      "m": 975,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 15,
+      "sign": -1,
+      "m": 946,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 7,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 15,
+      "sign": 1,
+      "m": 976,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 8,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 8,
+          "t": 4,
+          "coefficient": 0
+        },
+        {
+          "quotient": 8,
+          "a": 4,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 16,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 31,
+      "s": 16,
+      "sign": -1,
+      "m": 945,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 5,
+          "coefficient": 0
+        },
+        {
+          "quotient": 5,
+          "a": 6,
+          "t": 3,
+          "coefficient": 1
+        },
+        {
+          "quotient": 15,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 16,
+      "sign": 1,
+      "m": 977,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 17,
+      "sign": -1,
+      "m": 944,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 8,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 17,
+      "sign": 1,
+      "m": 978,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 9,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 31,
+      "s": 18,
+      "sign": -1,
+      "m": 943,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 18,
+      "sign": 1,
+      "m": 979,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 19,
+      "sign": -1,
+      "m": 942,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 9,
+          "coefficient": 1
+        },
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 6,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 5,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 2
+    },
+    {
+      "p": 31,
+      "s": 19,
+      "sign": 1,
+      "m": 980,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 10,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 8,
+          "t": 5,
+          "coefficient": 2
+        }
+      ],
+      "valuation_of_D": 2
+    },
+    {
+      "p": 31,
+      "s": 20,
+      "sign": -1,
+      "m": 941,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 20,
+      "sign": 1,
+      "m": 981,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 21,
+      "sign": -1,
+      "m": 940,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 10,
+          "coefficient": 0
+        },
+        {
+          "quotient": 5,
+          "a": 6,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 10,
+          "a": 3,
+          "t": 2,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 21,
+      "sign": 1,
+      "m": 982,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 11,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 31,
+      "s": 22,
+      "sign": -1,
+      "m": 939,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 7,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 31,
+      "s": 22,
+      "sign": 1,
+      "m": 983,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 23,
+      "sign": -1,
+      "m": 938,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 11,
+          "coefficient": 2
+        }
+      ],
+      "valuation_of_D": 2
+    },
+    {
+      "p": 31,
+      "s": 23,
+      "sign": 1,
+      "m": 984,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 12,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 8,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 8,
+          "a": 4,
+          "t": 3,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 31,
+      "s": 24,
+      "sign": -1,
+      "m": 937,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 24,
+      "sign": 1,
+      "m": 985,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 25,
+      "sign": -1,
+      "m": 936,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 12,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 8,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 5,
+          "t": 4,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 31,
+      "s": 25,
+      "sign": 1,
+      "m": 986,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 13,
+          "coefficient": 3
+        }
+      ],
+      "valuation_of_D": 3
+    },
+    {
+      "p": 31,
+      "s": 26,
+      "sign": -1,
+      "m": 935,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 5,
+          "a": 6,
+          "t": 5,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 31,
+      "s": 26,
+      "sign": 1,
+      "m": 987,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 27,
+      "sign": -1,
+      "m": 934,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 13,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 31,
+      "s": 27,
+      "sign": 1,
+      "m": 988,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 14,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 8,
+          "t": 7,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 31,
+      "s": 28,
+      "sign": -1,
+      "m": 933,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 10,
+          "t": 9,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 31,
+      "s": 28,
+      "sign": 1,
+      "m": 989,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 31,
+      "s": 29,
+      "sign": -1,
+      "m": 932,
+      "scaled_strict_band": [
+        30,
+        31
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 15,
+          "t": 14,
+          "coefficient": -3
+        }
+      ],
+      "valuation_of_D": -3
+    },
+    {
+      "p": 31,
+      "s": 29,
+      "sign": 1,
+      "m": 990,
+      "scaled_strict_band": [
+        31,
+        32
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 16,
+          "t": 15,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 37,
+      "s": 1,
+      "sign": -1,
+      "m": 1368,
+      "scaled_strict_band": [
+        37
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 1,
+      "sign": 1,
+      "m": 1370,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 2,
+      "sign": -1,
+      "m": 1367,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 2,
+      "sign": 1,
+      "m": 1371,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 3,
+      "sign": -1,
+      "m": 1366,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 3,
+      "sign": 1,
+      "m": 1372,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 4,
+      "sign": -1,
+      "m": 1365,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 12,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 4,
+      "sign": 1,
+      "m": 1373,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 5,
+      "sign": -1,
+      "m": 1364,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 9,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 5,
+      "sign": 1,
+      "m": 1374,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 6,
+      "sign": -1,
+      "m": 1363,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 6,
+      "sign": 1,
+      "m": 1375,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 7,
+      "sign": -1,
+      "m": 1362,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 3,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 12,
+          "t": 2,
+          "coefficient": -1
+        },
+        {
+          "quotient": 6,
+          "a": 6,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 37,
+      "s": 7,
+      "sign": 1,
+      "m": 1376,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 8,
+      "sign": -1,
+      "m": 1361,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 8,
+      "sign": 1,
+      "m": 1377,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 9,
+      "sign": -1,
+      "m": 1360,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 4,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 9,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 9,
+      "sign": 1,
+      "m": 1378,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 5,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 10,
+      "sign": -1,
+      "m": 1359,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 12,
+          "t": 3,
+          "coefficient": -1
+        },
+        {
+          "quotient": 9,
+          "a": 4,
+          "t": 1,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 10,
+      "sign": 1,
+      "m": 1379,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 11,
+      "sign": -1,
+      "m": 1358,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 5,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 37,
+      "s": 11,
+      "sign": 1,
+      "m": 1380,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 6,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 12,
+      "sign": -1,
+      "m": 1357,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 12,
+      "sign": 1,
+      "m": 1381,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 13,
+      "sign": -1,
+      "m": 1356,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 12,
+          "t": 4,
+          "coefficient": -1
+        },
+        {
+          "quotient": 4,
+          "a": 9,
+          "t": 3,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 6,
+          "t": 2,
+          "coefficient": 1
+        },
+        {
+          "quotient": 12,
+          "a": 3,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 13,
+      "sign": 1,
+      "m": 1382,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 7,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 14,
+      "sign": -1,
+      "m": 1355,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 14,
+      "sign": 1,
+      "m": 1383,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 15,
+      "sign": -1,
+      "m": 1354,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 7,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 37,
+      "s": 15,
+      "sign": 1,
+      "m": 1384,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 8,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 16,
+      "sign": -1,
+      "m": 1353,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 12,
+          "t": 5,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 37,
+      "s": 16,
+      "sign": 1,
+      "m": 1385,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 17,
+      "sign": -1,
+      "m": 1352,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 8,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 9,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 17,
+      "sign": 1,
+      "m": 1386,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 9,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 18,
+      "sign": -1,
+      "m": 1351,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 18,
+      "sign": 1,
+      "m": 1387,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 19,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 37,
+      "s": 19,
+      "sign": -1,
+      "m": 1350,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 9,
+          "coefficient": -1
+        },
+        {
+          "quotient": 3,
+          "a": 12,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 6,
+          "t": 3,
+          "coefficient": 1
+        },
+        {
+          "quotient": 9,
+          "a": 4,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 18,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 37,
+      "s": 19,
+      "sign": 1,
+      "m": 1388,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 10,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 20,
+      "sign": -1,
+      "m": 1349,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 20,
+      "sign": 1,
+      "m": 1389,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 21,
+      "sign": -1,
+      "m": 1348,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 10,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 9,
+          "t": 5,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 37,
+      "s": 21,
+      "sign": 1,
+      "m": 1390,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 11,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 22,
+      "sign": -1,
+      "m": 1347,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 12,
+          "t": 7,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 22,
+      "sign": 1,
+      "m": 1391,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 23,
+      "sign": -1,
+      "m": 1346,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 11,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 37,
+      "s": 23,
+      "sign": 1,
+      "m": 1392,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 12,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 24,
+      "sign": -1,
+      "m": 1345,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 24,
+      "sign": 1,
+      "m": 1393,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 25,
+      "sign": -1,
+      "m": 1344,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 12,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 12,
+          "t": 8,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 9,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 6,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 12,
+          "a": 3,
+          "t": 2,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 37,
+      "s": 25,
+      "sign": 1,
+      "m": 1394,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 13,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 26,
+      "sign": -1,
+      "m": 1343,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 26,
+      "sign": 1,
+      "m": 1395,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 27,
+      "sign": -1,
+      "m": 1342,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 13,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 37,
+      "s": 27,
+      "sign": 1,
+      "m": 1396,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 14,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 28,
+      "sign": -1,
+      "m": 1341,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 12,
+          "t": 9,
+          "coefficient": 2
+        },
+        {
+          "quotient": 9,
+          "a": 4,
+          "t": 3,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 37,
+      "s": 28,
+      "sign": 1,
+      "m": 1397,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 29,
+      "sign": -1,
+      "m": 1340,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 14,
+          "coefficient": 2
+        },
+        {
+          "quotient": 4,
+          "a": 9,
+          "t": 7,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 3
+    },
+    {
+      "p": 37,
+      "s": 29,
+      "sign": 1,
+      "m": 1398,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 15,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 30,
+      "sign": -1,
+      "m": 1339,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 30,
+      "sign": 1,
+      "m": 1399,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 31,
+      "sign": -1,
+      "m": 1338,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 15,
+          "coefficient": 1
+        },
+        {
+          "quotient": 3,
+          "a": 12,
+          "t": 10,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 6,
+          "t": 5,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 31,
+      "sign": 1,
+      "m": 1400,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 16,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 32,
+      "sign": -1,
+      "m": 1337,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 32,
+      "sign": 1,
+      "m": 1401,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 33,
+      "sign": -1,
+      "m": 1336,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 16,
+          "coefficient": 2
+        },
+        {
+          "quotient": 4,
+          "a": 9,
+          "t": 8,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 33,
+      "sign": 1,
+      "m": 1402,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 17,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 34,
+      "sign": -1,
+      "m": 1335,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 12,
+          "t": 11,
+          "coefficient": -3
+        }
+      ],
+      "valuation_of_D": -3
+    },
+    {
+      "p": 37,
+      "s": 34,
+      "sign": 1,
+      "m": 1403,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 37,
+      "s": 35,
+      "sign": -1,
+      "m": 1334,
+      "scaled_strict_band": [
+        36,
+        37
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 18,
+          "t": 17,
+          "coefficient": -3
+        }
+      ],
+      "valuation_of_D": -3
+    },
+    {
+      "p": 37,
+      "s": 35,
+      "sign": 1,
+      "m": 1404,
+      "scaled_strict_band": [
+        37,
+        38
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 19,
+          "t": 18,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 41,
+      "s": 1,
+      "sign": -1,
+      "m": 1680,
+      "scaled_strict_band": [
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 1,
+      "sign": 1,
+      "m": 1682,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 2,
+      "sign": -1,
+      "m": 1679,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 2,
+      "sign": 1,
+      "m": 1683,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 3,
+      "sign": -1,
+      "m": 1678,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 3,
+      "sign": 1,
+      "m": 1684,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 4,
+      "sign": -1,
+      "m": 1677,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 4,
+      "sign": 1,
+      "m": 1685,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 5,
+      "sign": -1,
+      "m": 1676,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 10,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 5,
+      "sign": 1,
+      "m": 1686,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 3,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 7,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 6,
+      "sign": -1,
+      "m": 1675,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 5,
+          "a": 8,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 41,
+      "s": 6,
+      "sign": 1,
+      "m": 1687,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 7,
+          "a": 6,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 7,
+      "sign": -1,
+      "m": 1674,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 7,
+      "sign": 1,
+      "m": 1688,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 8,
+      "sign": -1,
+      "m": 1673,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 8,
+      "sign": 1,
+      "m": 1689,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 9,
+      "sign": -1,
+      "m": 1672,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 4,
+          "coefficient": -1
+        },
+        {
+          "quotient": 4,
+          "a": 10,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 8,
+          "a": 5,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 41,
+      "s": 9,
+      "sign": 1,
+      "m": 1690,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 5,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 10,
+      "sign": -1,
+      "m": 1671,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 10,
+      "sign": 1,
+      "m": 1691,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 11,
+      "sign": -1,
+      "m": 1670,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 5,
+          "coefficient": 0
+        },
+        {
+          "quotient": 5,
+          "a": 8,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 10,
+          "a": 4,
+          "t": 1,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 41,
+      "s": 11,
+      "sign": 1,
+      "m": 1692,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 4,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 7,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 12,
+      "sign": -1,
+      "m": 1669,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 12,
+      "sign": 1,
+      "m": 1693,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 13,
+      "sign": -1,
+      "m": 1668,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 6,
+          "coefficient": -1
+        },
+        {
+          "quotient": 4,
+          "a": 10,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 41,
+      "s": 13,
+      "sign": 1,
+      "m": 1694,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 7,
+          "coefficient": 0
+        },
+        {
+          "quotient": 7,
+          "a": 6,
+          "t": 2,
+          "coefficient": 1
+        },
+        {
+          "quotient": 14,
+          "a": 3,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 41,
+      "s": 14,
+      "sign": -1,
+      "m": 1667,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 14,
+      "sign": 1,
+      "m": 1695,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 5,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 15,
+      "sign": -1,
+      "m": 1666,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 7,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 41,
+      "s": 15,
+      "sign": 1,
+      "m": 1696,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 8,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 16,
+      "sign": -1,
+      "m": 1665,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 5,
+          "a": 8,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 16,
+      "sign": 1,
+      "m": 1697,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 17,
+      "sign": -1,
+      "m": 1664,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 8,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 10,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 8,
+          "a": 5,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 41,
+      "s": 17,
+      "sign": 1,
+      "m": 1698,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 9,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 6,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 7,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 41,
+      "s": 18,
+      "sign": -1,
+      "m": 1663,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 18,
+      "sign": 1,
+      "m": 1699,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 19,
+      "sign": -1,
+      "m": 1662,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 9,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 19,
+      "sign": 1,
+      "m": 1700,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 10,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 20,
+      "sign": -1,
+      "m": 1661,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 20,
+      "sign": 1,
+      "m": 1701,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 7,
+          "coefficient": 0
+        },
+        {
+          "quotient": 7,
+          "a": 6,
+          "t": 3,
+          "coefficient": 1
+        },
+        {
+          "quotient": 21,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 21,
+      "sign": -1,
+      "m": 1660,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 10,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 10,
+          "t": 5,
+          "coefficient": 0
+        },
+        {
+          "quotient": 5,
+          "a": 8,
+          "t": 4,
+          "coefficient": 0
+        },
+        {
+          "quotient": 10,
+          "a": 4,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 20,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 41,
+      "s": 21,
+      "sign": 1,
+      "m": 1702,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 11,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 22,
+      "sign": -1,
+      "m": 1659,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 22,
+      "sign": 1,
+      "m": 1703,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 23,
+      "sign": -1,
+      "m": 1658,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 11,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 23,
+      "sign": 1,
+      "m": 1704,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 12,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 8,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 7,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 41,
+      "s": 24,
+      "sign": -1,
+      "m": 1657,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 24,
+      "sign": 1,
+      "m": 1705,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 25,
+      "sign": -1,
+      "m": 1656,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 12,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 10,
+          "t": 6,
+          "coefficient": 1
+        },
+        {
+          "quotient": 8,
+          "a": 5,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 41,
+      "s": 25,
+      "sign": 1,
+      "m": 1706,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 13,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 41,
+      "s": 26,
+      "sign": -1,
+      "m": 1655,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 5,
+          "a": 8,
+          "t": 5,
+          "coefficient": 2
+        }
+      ],
+      "valuation_of_D": 2
+    },
+    {
+      "p": 41,
+      "s": 26,
+      "sign": 1,
+      "m": 1707,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 9,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 27,
+      "sign": -1,
+      "m": 1654,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 13,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 41,
+      "s": 27,
+      "sign": 1,
+      "m": 1708,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 14,
+          "coefficient": 0
+        },
+        {
+          "quotient": 7,
+          "a": 6,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 14,
+          "a": 3,
+          "t": 2,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 28,
+      "sign": -1,
+      "m": 1653,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 28,
+      "sign": 1,
+      "m": 1709,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 29,
+      "sign": -1,
+      "m": 1652,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 14,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 10,
+          "t": 7,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 2
+    },
+    {
+      "p": 41,
+      "s": 29,
+      "sign": 1,
+      "m": 1710,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 15,
+          "coefficient": 1
+        },
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 10,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 7,
+          "t": 5,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 41,
+      "s": 30,
+      "sign": -1,
+      "m": 1651,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 30,
+      "sign": 1,
+      "m": 1711,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 31,
+      "sign": -1,
+      "m": 1650,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 15,
+          "coefficient": 0
+        },
+        {
+          "quotient": 5,
+          "a": 8,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 10,
+          "a": 4,
+          "t": 3,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 41,
+      "s": 31,
+      "sign": 1,
+      "m": 1712,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 16,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 32,
+      "sign": -1,
+      "m": 1649,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 32,
+      "sign": 1,
+      "m": 1713,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 11,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 41,
+      "s": 33,
+      "sign": -1,
+      "m": 1648,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 16,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 10,
+          "t": 8,
+          "coefficient": 0
+        },
+        {
+          "quotient": 8,
+          "a": 5,
+          "t": 4,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 33,
+      "sign": 1,
+      "m": 1714,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 17,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 41,
+      "s": 34,
+      "sign": -1,
+      "m": 1647,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 34,
+      "sign": 1,
+      "m": 1715,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 7,
+          "a": 6,
+          "t": 5,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 41,
+      "s": 35,
+      "sign": -1,
+      "m": 1646,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 17,
+          "coefficient": 3
+        }
+      ],
+      "valuation_of_D": 3
+    },
+    {
+      "p": 41,
+      "s": 35,
+      "sign": 1,
+      "m": 1716,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 18,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 12,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 7,
+          "t": 6,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 41,
+      "s": 36,
+      "sign": -1,
+      "m": 1645,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 5,
+          "a": 8,
+          "t": 7,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 41,
+      "s": 36,
+      "sign": 1,
+      "m": 1717,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 37,
+      "sign": -1,
+      "m": 1644,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 18,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 10,
+          "t": 9,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 41,
+      "s": 37,
+      "sign": 1,
+      "m": 1718,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 19,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 41,
+      "s": 38,
+      "sign": -1,
+      "m": 1643,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 41,
+      "s": 38,
+      "sign": 1,
+      "m": 1719,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 13,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 41,
+      "s": 39,
+      "sign": -1,
+      "m": 1642,
+      "scaled_strict_band": [
+        40,
+        41
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 20,
+          "t": 19,
+          "coefficient": -3
+        }
+      ],
+      "valuation_of_D": -3
+    },
+    {
+      "p": 41,
+      "s": 39,
+      "sign": 1,
+      "m": 1720,
+      "scaled_strict_band": [
+        41,
+        42
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 20,
+          "coefficient": -3
+        }
+      ],
+      "valuation_of_D": -3
+    },
+    {
+      "p": 43,
+      "s": 1,
+      "sign": -1,
+      "m": 1848,
+      "scaled_strict_band": [
+        43
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 1,
+      "sign": 1,
+      "m": 1850,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 2,
+      "sign": -1,
+      "m": 1847,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 2,
+      "sign": 1,
+      "m": 1851,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 3,
+      "sign": -1,
+      "m": 1846,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 3,
+      "sign": 1,
+      "m": 1852,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 11,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 4,
+      "sign": -1,
+      "m": 1845,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 4,
+      "sign": 1,
+      "m": 1853,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 5,
+      "sign": -1,
+      "m": 1844,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 5,
+      "sign": 1,
+      "m": 1854,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 6,
+      "sign": -1,
+      "m": 1843,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 6,
+      "sign": 1,
+      "m": 1855,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 7,
+      "sign": -1,
+      "m": 1842,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 3,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 7,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 7,
+      "sign": 1,
+      "m": 1856,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 4,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 11,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 8,
+      "sign": -1,
+      "m": 1841,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 7,
+          "a": 6,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 8,
+      "sign": 1,
+      "m": 1857,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 9,
+      "sign": -1,
+      "m": 1840,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 9,
+      "sign": 1,
+      "m": 1858,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 5,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 10,
+      "sign": -1,
+      "m": 1839,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 10,
+      "sign": 1,
+      "m": 1859,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 11,
+          "a": 4,
+          "t": 1,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 43,
+      "s": 11,
+      "sign": -1,
+      "m": 1838,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 5,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 11,
+      "sign": 1,
+      "m": 1860,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 11,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 12,
+      "sign": -1,
+      "m": 1837,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 12,
+      "sign": 1,
+      "m": 1861,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 13,
+      "sign": -1,
+      "m": 1836,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 6,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 4,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 7,
+          "t": 2,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 13,
+      "sign": 1,
+      "m": 1862,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 7,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 14,
+      "sign": -1,
+      "m": 1835,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 14,
+      "sign": 1,
+      "m": 1863,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 15,
+      "sign": -1,
+      "m": 1834,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 7,
+          "coefficient": 0
+        },
+        {
+          "quotient": 7,
+          "a": 6,
+          "t": 2,
+          "coefficient": 1
+        },
+        {
+          "quotient": 14,
+          "a": 3,
+          "t": 1,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 43,
+      "s": 15,
+      "sign": 1,
+      "m": 1864,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 8,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 11,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 16,
+      "sign": -1,
+      "m": 1833,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 5,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 16,
+      "sign": 1,
+      "m": 1865,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 17,
+      "sign": -1,
+      "m": 1832,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 8,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 17,
+      "sign": 1,
+      "m": 1866,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 9,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 18,
+      "sign": -1,
+      "m": 1831,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 18,
+      "sign": 1,
+      "m": 1867,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 19,
+      "sign": -1,
+      "m": 1830,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 9,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 6,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 7,
+          "t": 3,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 43,
+      "s": 19,
+      "sign": 1,
+      "m": 1868,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 10,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 11,
+          "t": 5,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 43,
+      "s": 20,
+      "sign": -1,
+      "m": 1829,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 20,
+      "sign": 1,
+      "m": 1869,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 21,
+      "sign": -1,
+      "m": 1828,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 10,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 21,
+      "sign": 1,
+      "m": 1870,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 11,
+          "coefficient": 0
+        },
+        {
+          "quotient": 11,
+          "a": 4,
+          "t": 2,
+          "coefficient": 0
+        },
+        {
+          "quotient": 22,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 43,
+      "s": 22,
+      "sign": -1,
+      "m": 1827,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 7,
+          "coefficient": 0
+        },
+        {
+          "quotient": 7,
+          "a": 6,
+          "t": 3,
+          "coefficient": 1
+        },
+        {
+          "quotient": 21,
+          "a": 2,
+          "t": 1,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 22,
+      "sign": 1,
+      "m": 1871,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 23,
+      "sign": -1,
+      "m": 1826,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 11,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 23,
+      "sign": 1,
+      "m": 1872,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 12,
+          "coefficient": 1
+        },
+        {
+          "quotient": 4,
+          "a": 11,
+          "t": 6,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 43,
+      "s": 24,
+      "sign": -1,
+      "m": 1825,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 24,
+      "sign": 1,
+      "m": 1873,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 25,
+      "sign": -1,
+      "m": 1824,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 12,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 8,
+          "coefficient": 1
+        },
+        {
+          "quotient": 6,
+          "a": 7,
+          "t": 4,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 43,
+      "s": 25,
+      "sign": 1,
+      "m": 1874,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 13,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 26,
+      "sign": -1,
+      "m": 1823,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 26,
+      "sign": 1,
+      "m": 1875,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 27,
+      "sign": -1,
+      "m": 1822,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 13,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 43,
+      "s": 27,
+      "sign": 1,
+      "m": 1876,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 14,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 11,
+          "t": 7,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 28,
+      "sign": -1,
+      "m": 1821,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 9,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 28,
+      "sign": 1,
+      "m": 1877,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 29,
+      "sign": -1,
+      "m": 1820,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 14,
+          "coefficient": 0
+        },
+        {
+          "quotient": 7,
+          "a": 6,
+          "t": 4,
+          "coefficient": 1
+        },
+        {
+          "quotient": 14,
+          "a": 3,
+          "t": 2,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 29,
+      "sign": 1,
+      "m": 1878,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 15,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 30,
+      "sign": -1,
+      "m": 1819,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 30,
+      "sign": 1,
+      "m": 1879,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 31,
+      "sign": -1,
+      "m": 1818,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 15,
+          "coefficient": 1
+        },
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 10,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 7,
+          "t": 5,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 43,
+      "s": 31,
+      "sign": 1,
+      "m": 1880,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 16,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 11,
+          "t": 8,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 32,
+      "sign": -1,
+      "m": 1817,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 32,
+      "sign": 1,
+      "m": 1881,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 11,
+          "a": 4,
+          "t": 3,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 43,
+      "s": 33,
+      "sign": -1,
+      "m": 1816,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 16,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 33,
+      "sign": 1,
+      "m": 1882,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 17,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 34,
+      "sign": -1,
+      "m": 1815,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 11,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 43,
+      "s": 34,
+      "sign": 1,
+      "m": 1883,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 35,
+      "sign": -1,
+      "m": 1814,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 17,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 43,
+      "s": 35,
+      "sign": 1,
+      "m": 1884,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 18,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 11,
+          "t": 9,
+          "coefficient": 0
+        }
+      ],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 36,
+      "sign": -1,
+      "m": 1813,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 7,
+          "a": 6,
+          "t": 5,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 43,
+      "s": 36,
+      "sign": 1,
+      "m": 1885,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 37,
+      "sign": -1,
+      "m": 1812,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 18,
+          "coefficient": 0
+        },
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 12,
+          "coefficient": 0
+        },
+        {
+          "quotient": 6,
+          "a": 7,
+          "t": 6,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 43,
+      "s": 37,
+      "sign": 1,
+      "m": 1886,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 19,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 43,
+      "s": 38,
+      "sign": -1,
+      "m": 1811,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 38,
+      "sign": 1,
+      "m": 1887,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 39,
+      "sign": -1,
+      "m": 1810,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 19,
+          "coefficient": 1
+        }
+      ],
+      "valuation_of_D": 1
+    },
+    {
+      "p": 43,
+      "s": 39,
+      "sign": 1,
+      "m": 1888,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 20,
+          "coefficient": 0
+        },
+        {
+          "quotient": 4,
+          "a": 11,
+          "t": 10,
+          "coefficient": -1
+        }
+      ],
+      "valuation_of_D": -1
+    },
+    {
+      "p": 43,
+      "s": 40,
+      "sign": -1,
+      "m": 1809,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 3,
+          "a": 14,
+          "t": 13,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    },
+    {
+      "p": 43,
+      "s": 40,
+      "sign": 1,
+      "m": 1889,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [],
+      "valuation_of_D": 0
+    },
+    {
+      "p": 43,
+      "s": 41,
+      "sign": -1,
+      "m": 1808,
+      "scaled_strict_band": [
+        42,
+        43
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 21,
+          "t": 20,
+          "coefficient": -3
+        }
+      ],
+      "valuation_of_D": -3
+    },
+    {
+      "p": 43,
+      "s": 41,
+      "sign": 1,
+      "m": 1890,
+      "scaled_strict_band": [
+        43,
+        44
+      ],
+      "formula_terms": [
+        {
+          "quotient": 2,
+          "a": 22,
+          "t": 21,
+          "coefficient": -2
+        }
+      ],
+      "valuation_of_D": -2
+    }
+  ],
+  "failures": []
+}

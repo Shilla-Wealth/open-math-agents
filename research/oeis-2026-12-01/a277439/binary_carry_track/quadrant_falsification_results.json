@@ -1,0 +1,268 @@
+{
+  "status": "Exact counterexample to smooth-single-ideal quadrant lemma only; A277439 remains open.",
+  "candidate_refuted": "If odd composite m has every prime factor ell satisfying ell^2<m, then min(v2(D(m)),v3(D(m)))<0.",
+  "construction": "m=3*p*q, primes 3<p<q<3*p, ordered by p*q",
+  "prime_ceiling": 2000,
+  "case_ceiling": 5000,
+  "cases_actually_tested": 156,
+  "stopped_at_first_failure_in_construction": true,
+  "m": 15369,
+  "factorization": {
+    "3": 1,
+    "47": 1,
+    "109": 1
+  },
+  "precursor_principal_closure_checks": [
+    {
+      "multiplier": 1,
+      "m": 13695,
+      "v2": -321,
+      "v3": 144
+    },
+    {
+      "multiplier": 3,
+      "m": 41085,
+      "v2": -1021,
+      "v3": 439
+    },
+    {
+      "multiplier": 5,
+      "m": 68475,
+      "v2": -1125,
+      "v3": 335
+    },
+    {
+      "multiplier": 7,
+      "m": 95865,
+      "v2": -866,
+      "v3": 810
+    },
+    {
+      "multiplier": 11,
+      "m": 150645,
+      "v2": -2186,
+      "v3": 333
+    },
+    {
+      "multiplier": 13,
+      "m": 178035,
+      "v2": -2628,
+      "v3": 341
+    },
+    {
+      "multiplier": 17,
+      "m": 232815,
+      "v2": -2358,
+      "v3": 944
+    },
+    {
+      "multiplier": 19,
+      "m": 260205,
+      "v2": -3416,
+      "v3": 1059
+    },
+    {
+      "multiplier": 23,
+      "m": 314985,
+      "v2": -891,
+      "v3": 210
+    },
+    {
+      "multiplier": 29,
+      "m": 397155,
+      "v2": -4256,
+      "v3": 888
+    },
+    {
+      "multiplier": 31,
+      "m": 424545,
+      "v2": -2048,
+      "v3": 719
+    },
+    {
+      "multiplier": 37,
+      "m": 506715,
+      "v2": -4162,
+      "v3": 954
+    },
+    {
+      "multiplier": 41,
+      "m": 561495,
+      "v2": -3173,
+      "v3": 607
+    },
+    {
+      "multiplier": 43,
+      "m": 588885,
+      "v2": -4782,
+      "v3": 470
+    },
+    {
+      "multiplier": 47,
+      "m": 643665,
+      "v2": -2880,
+      "v3": 1325
+    },
+    {
+      "multiplier": 53,
+      "m": 725835,
+      "v2": -6668,
+      "v3": 1273
+    },
+    {
+      "multiplier": 59,
+      "m": 808005,
+      "v2": -7092,
+      "v3": 1962
+    },
+    {
+      "multiplier": 61,
+      "m": 835395,
+      "v2": -5406,
+      "v3": 1488
+    },
+    {
+      "multiplier": 67,
+      "m": 917565,
+      "v2": -7356,
+      "v3": 1129
+    },
+    {
+      "multiplier": 71,
+      "m": 972345,
+      "v2": -5255,
+      "v3": 282
+    },
+    {
+      "multiplier": 73,
+      "m": 999735,
+      "v2": -3515,
+      "v3": 1081
+    },
+    {
+      "multiplier": 79,
+      "m": 1081905,
+      "v2": -5966,
+      "v3": 1428
+    },
+    {
+      "multiplier": 83,
+      "m": 1136685,
+      "v2": -5653,
+      "v3": 1055
+    },
+    {
+      "multiplier": 89,
+      "m": 1218855,
+      "v2": -5440,
+      "v3": 713
+    },
+    {
+      "multiplier": 97,
+      "m": 1328415,
+      "v2": -6698,
+      "v3": 1617
+    }
+  ],
+  "largest_prime_square": 11881,
+  "coordinates": {
+    "2": 21,
+    "3": 1
+  },
+  "proper_divisors_and_rational_checks": [
+    {
+      "d": 3,
+      "v2": -1,
+      "v3": 1,
+      "numerator": "3",
+      "denominator": "2"
+    },
+    {
+      "d": 47,
+      "v2": -13,
+      "v3": -3,
+      "numerator": "2585",
+      "denominator": "5087232"
+    },
+    {
+      "d": 109,
+      "v2": -6,
+      "v3": -13,
+      "numerator": "1831963",
+      "denominator": "61732186560"
+    },
+    {
+      "d": 141,
+      "v2": -7,
+      "v3": 18,
+      "numerator": "418801548609",
+      "denominator": "15307600000"
+    },
+    {
+      "d": 327,
+      "v2": -47,
+      "v3": 30,
+      "numerator": "3209225075959293963",
+      "denominator": "32122557520180173340672"
+    },
+    {
+      "d": 5123,
+      "v2": 95,
+      "v3": -32,
+      "numerator": "13665333064560138286180931804995262129411381479551795200000000000",
+      "denominator": "721807755744113605355540319194339440437031156645497476494482921"
+    }
+  ],
+  "D_exact": {
+    "numerator": "127590555092666573179144309958664682635264000000",
+    "denominator": "109006730539299910910276238772025676709748590089416271547"
+  },
+  "D_bits": {
+    "numerator": 157,
+    "denominator": 187
+  },
+  "adjacent_original_indices_are_H1": [
+    {
+      "n": 15368,
+      "neighbor_factorizations": {
+        "15367": {
+          "11": 2,
+          "127": 1
+        },
+        "15369": {
+          "3": 1,
+          "47": 1,
+          "109": 1
+        }
+      },
+      "large_prime_obstructions": [
+        [
+          15367,
+          127
+        ]
+      ]
+    },
+    {
+      "n": 15370,
+      "neighbor_factorizations": {
+        "15369": {
+          "3": 1,
+          "47": 1,
+          "109": 1
+        },
+        "15371": {
+          "19": 1,
+          "809": 1
+        }
+      },
+      "large_prime_obstructions": [
+        [
+          15371,
+          809
+        ]
+      ]
+    }
+  ],
+  "independent_rational_recursion_nodes": 123,
+  "failures": []
+}

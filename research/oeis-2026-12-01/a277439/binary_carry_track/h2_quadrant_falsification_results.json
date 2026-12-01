@@ -1,0 +1,12 @@
+{
+  "requested_ceiling": 1000000,
+  "actual_last_index": 18230,
+  "H2_even_non_twin_candidates_tested": 1252,
+  "max_abs_coordinate_seen": 1111,
+  "counterexample_to_quadrant_lemma": true,
+  "n": 18230,
+  "S2": 52,
+  "S3": 52,
+  "largest_neighbor_primes": [18229,103],
+  "claim": "Finite falsification test only. No original-conjecture counterexample or global proof."
+}

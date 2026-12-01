@@ -1,0 +1,462 @@
+{
+  "status": "Exact exceptional-family H1-shortcut counterexample and certified non-equality at this one original input; universal A277439 remains open.",
+  "parameter_scope": {
+    "odd_r_max": 43,
+    "parameters_checked": 22,
+    "prime_parameters": [
+      1,
+      3,
+      7,
+      11,
+      43
+    ],
+    "rows": [
+      {
+        "r": 1,
+        "p": 5,
+        "primality": {
+          "n": 5,
+          "prime": true,
+          "method": "exhaustive odd trial division",
+          "square_root_bound": 2,
+          "last_odd_divisor": 1,
+          "divisors_tested": 0
+        },
+        "upper_neighbor_factorization": {
+          "3": 3
+        },
+        "H1_available": false
+      },
+      {
+        "r": 3,
+        "p": 23,
+        "primality": {
+          "n": 23,
+          "prime": true,
+          "method": "exhaustive odd trial division",
+          "square_root_bound": 4,
+          "last_odd_divisor": 3,
+          "divisors_tested": 1
+        },
+        "upper_neighbor_factorization": {
+          "3": 2,
+          "59": 1
+        },
+        "H1_available": true
+      },
+      {
+        "r": 5,
+        "p": 95,
+        "primality": {
+          "n": 95,
+          "prime": false,
+          "factor": 5,
+          "method": "exact odd trial division",
+          "divisors_tested": 2
+        }
+      },
+      {
+        "r": 7,
+        "p": 383,
+        "primality": {
+          "n": 383,
+          "prime": true,
+          "method": "exhaustive odd trial division",
+          "square_root_bound": 19,
+          "last_odd_divisor": 19,
+          "divisors_tested": 9
+        },
+        "upper_neighbor_factorization": {
+          "3": 4,
+          "1811": 1
+        },
+        "H1_available": true
+      },
+      {
+        "r": 9,
+        "p": 1535,
+        "primality": {
+          "n": 1535,
+          "prime": false,
+          "factor": 5,
+          "method": "exact odd trial division",
+          "divisors_tested": 2
+        }
+      },
+      {
+        "r": 11,
+        "p": 6143,
+        "primality": {
+          "n": 6143,
+          "prime": true,
+          "method": "exhaustive odd trial division",
+          "square_root_bound": 78,
+          "last_odd_divisor": 77,
+          "divisors_tested": 38
+        },
+        "upper_neighbor_factorization": {
+          "3": 2,
+          "19": 1,
+          "220681": 1
+        },
+        "H1_available": true
+      },
+      {
+        "r": 13,
+        "p": 24575,
+        "primality": {
+          "n": 24575,
+          "prime": false,
+          "factor": 5,
+          "method": "exact odd trial division",
+          "divisors_tested": 2
+        }
+      },
+      {
+        "r": 15,
+        "p": 98303,
+        "primality": {
+          "n": 98303,
+          "prime": false,
+          "factor": 197,
+          "method": "exact odd trial division",
+          "divisors_tested": 98
+        }
+      },
+      {
+        "r": 17,
+        "p": 393215,
+        "primality": {
+          "n": 393215,
+          "prime": false,
+          "factor": 5,
+          "method": "exact odd trial division",
+          "divisors_tested": 2
+        }
+      },
+      {
+        "r": 19,
+        "p": 1572863,
+        "primality": {
+          "n": 1572863,
+          "prime": false,
+          "factor": 71,
+          "method": "exact odd trial division",
+          "divisors_tested": 35
+        }
+      },
+      {
+        "r": 21,
+        "p": 6291455,
+        "primality": {
+          "n": 6291455,
+          "prime": false,
+          "factor": 5,
+          "method": "exact odd trial division",
+          "divisors_tested": 2
+        }
+      },
+      {
+        "r": 23,
+        "p": 25165823,
+        "primality": {
+          "n": 25165823,
+          "prime": false,
+          "factor": 19,
+          "method": "exact odd trial division",
+          "divisors_tested": 9
+        }
+      },
+      {
+        "r": 25,
+        "p": 100663295,
+        "primality": {
+          "n": 100663295,
+          "prime": false,
+          "factor": 5,
+          "method": "exact odd trial division",
+          "divisors_tested": 2
+        }
+      },
+      {
+        "r": 27,
+        "p": 402653183,
+        "primality": {
+          "n": 402653183,
+          "prime": false,
+          "factor": 47,
+          "method": "exact odd trial division",
+          "divisors_tested": 23
+        }
+      },
+      {
+        "r": 29,
+        "p": 1610612735,
+        "primality": {
+          "n": 1610612735,
+          "prime": false,
+          "factor": 5,
+          "method": "exact odd trial division",
+          "divisors_tested": 2
+        }
+      },
+      {
+        "r": 31,
+        "p": 6442450943,
+        "primality": {
+          "n": 6442450943,
+          "prime": false,
+          "factor": 101,
+          "method": "exact odd trial division",
+          "divisors_tested": 50
+        }
+      },
+      {
+        "r": 33,
+        "p": 25769803775,
+        "primality": {
+          "n": 25769803775,
+          "prime": false,
+          "factor": 5,
+          "method": "exact odd trial division",
+          "divisors_tested": 2
+        }
+      },
+      {
+        "r": 35,
+        "p": 103079215103,
+        "primality": {
+          "n": 103079215103,
+          "prime": false,
+          "factor": 53,
+          "method": "exact odd trial division",
+          "divisors_tested": 26
+        }
+      },
+      {
+        "r": 37,
+        "p": 412316860415,
+        "primality": {
+          "n": 412316860415,
+          "prime": false,
+          "factor": 5,
+          "method": "exact odd trial division",
+          "divisors_tested": 2
+        }
+      },
+      {
+        "r": 39,
+        "p": 1649267441663,
+        "primality": {
+          "n": 1649267441663,
+          "prime": false,
+          "factor": 577,
+          "method": "exact odd trial division",
+          "divisors_tested": 288
+        }
+      },
+      {
+        "r": 41,
+        "p": 6597069766655,
+        "primality": {
+          "n": 6597069766655,
+          "prime": false,
+          "factor": 5,
+          "method": "exact odd trial division",
+          "divisors_tested": 2
+        }
+      },
+      {
+        "r": 43,
+        "p": 26388279066623,
+        "primality": {
+          "n": 26388279066623,
+          "prime": true,
+          "method": "exhaustive odd trial division",
+          "square_root_bound": 5136952,
+          "last_odd_divisor": 5136951,
+          "divisors_tested": 2568475
+        },
+        "upper_neighbor_factorization": {
+          "3": 5,
+          "491": 1,
+          "883": 1,
+          "470689": 1,
+          "3691403": 1,
+          "3804067": 1
+        },
+        "H1_available": false
+      }
+    ]
+  },
+  "r": 43,
+  "p": 26388279066623,
+  "n": 696341272097973628072624130,
+  "upper_neighbor": 696341272097973628072624131,
+  "lower_neighbor_factorization": {
+    "26388279066623": 2
+  },
+  "upper_neighbor_factorization": {
+    "3": 5,
+    "491": 1,
+    "883": 1,
+    "470689": 1,
+    "3691403": 1,
+    "3804067": 1
+  },
+  "H2": true,
+  "own_prime_denominator_coordinate": 0,
+  "p_primality": {
+    "n": 26388279066623,
+    "prime": true,
+    "method": "exhaustive odd trial division",
+    "square_root_bound": 5136952,
+    "last_odd_divisor": 5136951,
+    "divisors_tested": 2568475
+  },
+  "upper_factor_primality": [
+    {
+      "n": 3,
+      "prime": true,
+      "method": "exhaustive odd trial division",
+      "square_root_bound": 1,
+      "last_odd_divisor": 1,
+      "divisors_tested": 0
+    },
+    {
+      "n": 491,
+      "prime": true,
+      "method": "exhaustive odd trial division",
+      "square_root_bound": 22,
+      "last_odd_divisor": 21,
+      "divisors_tested": 10
+    },
+    {
+      "n": 883,
+      "prime": true,
+      "method": "exhaustive odd trial division",
+      "square_root_bound": 29,
+      "last_odd_divisor": 29,
+      "divisors_tested": 14
+    },
+    {
+      "n": 470689,
+      "prime": true,
+      "method": "exhaustive odd trial division",
+      "square_root_bound": 686,
+      "last_odd_divisor": 685,
+      "divisors_tested": 342
+    },
+    {
+      "n": 3691403,
+      "prime": true,
+      "method": "exhaustive odd trial division",
+      "square_root_bound": 1921,
+      "last_odd_divisor": 1921,
+      "divisors_tested": 960
+    },
+    {
+      "n": 3804067,
+      "prime": true,
+      "method": "exhaustive odd trial division",
+      "square_root_bound": 1950,
+      "last_odd_divisor": 1949,
+      "divisors_tested": 974
+    }
+  ],
+  "valuation_witness": {
+    "ell": 17197934878705583,
+    "Lucas_base": 5,
+    "ell_minus_one_factorization": {
+      "2": 1,
+      "229": 1,
+      "37550076154379": 1
+    },
+    "prime_factor_checks": [
+      {
+        "n": 2,
+        "prime": true,
+        "method": "base case"
+      },
+      {
+        "n": 229,
+        "prime": true,
+        "method": "exhaustive odd trial division",
+        "square_root_bound": 15,
+        "last_odd_divisor": 15,
+        "divisors_tested": 7
+      },
+      {
+        "n": 37550076154379,
+        "prime": true,
+        "method": "exhaustive odd trial division",
+        "square_root_bound": 6127811,
+        "last_odd_divisor": 6127811,
+        "divisors_tested": 3063905
+      }
+    ],
+    "base_to_ell_minus_one_mod_ell": 1,
+    "order_checks": [
+      {
+        "q": 2,
+        "residue": 17197934878705582,
+        "gcd_residue_minus_one_with_ell": 1
+      },
+      {
+        "q": 229,
+        "residue": 8230129515889178,
+        "gcd_residue_minus_one_with_ell": 1
+      },
+      {
+        "q": 37550076154379,
+        "residue": 2376795381136731,
+        "gcd_residue_minus_one_with_ell": 1
+      }
+    ],
+    "Q": 232113757365991209357541377,
+    "Q_plus_one_cofactor": 13496606366,
+    "cofactor_odd_prime_checks": [
+      {
+        "n": 101,
+        "prime": true,
+        "method": "exhaustive odd trial division",
+        "square_root_bound": 10,
+        "last_odd_divisor": 9,
+        "divisors_tested": 4
+      },
+      {
+        "n": 181,
+        "prime": true,
+        "method": "exhaustive odd trial division",
+        "square_root_bound": 13,
+        "last_odd_divisor": 13,
+        "divisors_tested": 6
+      },
+      {
+        "n": 369143,
+        "prime": true,
+        "method": "exhaustive odd trial division",
+        "square_root_bound": 607,
+        "last_odd_divisor": 607,
+        "divisors_tested": 303
+      }
+    ],
+    "A": 40489819098,
+    "b": -4,
+    "band_lower": 40489819098,
+    "band_upper": 40489819098,
+    "kernel_u_offset_one": -7,
+    "kernel_2u_offset_one": -8,
+    "kernel_A_offset_minus_four": 8,
+    "e_ell_c_n": 8,
+    "v_ell_n": 0,
+    "S_ell_n": -8
+  },
+  "limitations": [
+    "The full rational c(n) was not expanded.",
+    "This is not a counterexample to A277439; the exact nonzero coordinate proves c(n)!=n.",
+    "No claim of a uniform complementary witness for every exceptional prime is made.",
+    "These are exact integer certificates and a written application of the reviewed global identity, not a new Lean theorem."
+  ],
+  "failures": []
+}

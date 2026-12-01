@@ -1,0 +1,29 @@
+Standalone Lean compile of CofactorValuation.lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Source SHA256: 7413942fde98f343c9058dd612a11143aa1c7c4a8953a5f5862f6a21492fd19d
+Working directory: /workspace/scratch/2dc84075b2cf/lean-cofactor-project
+LEAN_PATH: /workspace/scratch/2dc84075b2cf/lean-cofactor-project/.lake/build/lib/lean:/workspace/scratch/2dc84075b2cf/lean-cofactor-project/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/2dc84075b2cf/lean-cofactor-project/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/2dc84075b2cf/lean-cofactor-project/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/2dc84075b2cf/lean-cofactor-project/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/2dc84075b2cf/lean-cofactor-project/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/2dc84075b2cf/lean-cofactor-project/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/2dc84075b2cf/lean-cofactor-project/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/2dc84075b2cf/lean-cofactor-project/.lake/packages/proofwidgets/.lake/build/lib/lean
+Command: /workspace/scratch/d850dbad56ba/lean-runtime/lean-4.33.1-linux/bin/lean -j1 -o .lake/build/lib/lean/OMAResearch/A277439/CofactorValuation.olean OMAResearch/A277439/CofactorValuation.lean
+
+'ResearchCheckpoint.A277439.valuation_at_prime_multiple_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.sum_divisors_mul_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.properDivisorProduct_mul_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.cofactor_divisor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_cofactor_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_cofactor_product_divisor_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.cofactor_product_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.factor_sum_eq_properDivisor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_recurrence_properDivisorProducts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.cofactor_prime_neighbor_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.valuation_divisor_prime_square_add_one_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Exit code: 0
+Elapsed seconds: 927.781

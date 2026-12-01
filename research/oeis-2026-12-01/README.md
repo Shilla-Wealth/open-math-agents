@@ -11,7 +11,7 @@ new relative to all prior research.
 
 | Target | Work completed | What remains |
 | --- | --- | --- |
-| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Six Lean-verified modules, including the unrestricted global valuation identity, two large-input certificates, and the 4p±3 families**; reviewed 20p±14/16 families; consecutive scan through 100,000,000 | Prove a global obstruction in the remaining small-prime-factor case |
+| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Seven Lean-verified modules, including the unrestricted global valuation identity and exact cofactor reduction**; reviewed near-square and cancellation classifications; consecutive scan through 100,000,000 | Prove a global obstruction in the remaining small-prime-factor case |
 | [A398769](https://lefttosolve.com/p/oeis-a398769) | No counterexample through 23 decimal digits, also excluding 24 digits by parity; the 5/7-only branch checked through 10,000,000 digits | A bound valid for arbitrary digit length |
 | [A401001](https://lefttosolve.com/p/oeis-a401001) | Exhaustive scan through 100,000,000, plus 1,005,879 selected structured candidates up to 10^18; no counterexample | A structural obstruction or a counterexample outside the tested sets |
 
@@ -148,6 +148,50 @@ unprocessed. It found additional exact cancellations of the original
 neighbor primes, then certified non-equality using other primes. Its counts
 must not be added to the earlier 97 as if the datasets were disjoint.
 
+The new [CofactorValuation.lean](a277439/CofactorValuation.lean) proves
+the exact identity
+
+    v_p(D(pt)) = tau(t) - 1 + v_p(c(t))
+
+for prime p, positive t, p not dividing t, and all proper divisors of t
+below p. It uses the canonical rational recurrence, including an explicit
+bridge to its guarded neighboring products. Its conditional original-root
+obstruction requires a nonzero coordinate and a prime other neighbor;
+it does not assume that the coordinate always survives. The
+[standalone log](a277439/cofactor-valuation-check.log) records exit 0 and
+eleven standard-only axiom audits. The [formalization notes](a277439/cofactor_valuation_notes.md)
+state the exact hypotheses and the additional support-vanishing theorem.
+
+For composite t, the cofactor hypotheses force t<p², leaving at most two
+adjacent kernel aliases. In the subcase t=ap±1, a
+[reviewed classification](a277439/cofactor_coupling_track/PM_ONE_CLASSIFICATION_REVIEW.md)
+describes cancellation exactly for square and distinct-prime cofactors.
+The [coupling attempt](a277439/cofactor_coupling_track/COUPLING_ATTEMPT.md)
+shows why this alone does not provide a surviving prime: both primes
+dividing 2657·163² have zero valuation in its D-product, while external
+prime coordinates remain nonzero. Separate literal rational arithmetic
+checks the critical failures. These are failed stronger lemmas, not
+counterexamples to A277439.
+
+A further [near-square product formula](a277439/cofactor_coupling_track/SQUARE_OFFSET_PRODUCT_REVIEW.md)
+evaluates v_p(D(p²±s)) for every odd prime p and 1≤s≤p−2, with the
+negative boundary s=1 handled separately. At n=p²+1, p≥5, the p-coordinate
+cancels precisely when p+1=3·2^r with r odd; outside that class c(n) is
+nonintegral. The written proof has been independently reviewed and checked
+against 506 literal-rational product cases. These general formulas are not
+additional Lean certificates or a proof of the unrestricted statement.
+
+Within that exceptional class, an
+[exact H2 example and complementary certificate](a277439/binary_carry_track/EXCEPTIONAL_SQUARE_FAMILY.md)
+rule out an automatic application of the large-prime theorem. For
+p=3·2^43−1, the root n=696341272097973628072624130 is in H2 and its
+p-coordinate is zero. A different prime ell=17197934878705583 has
+v_ell(c(n))=8 while v_ell(n)=0, certifying c(n)!=n. Independent trial
+division and a Lucas certificate establish the required primality;
+the valuation reduces to a single exact kernel coefficient. This is
+one rigorously audited written certificate, not a universal proof or
+an interval extension to that large index.
+
 ## Evidence and reproduction
 
 - **A277439:** [argument](a277439/large_prime_lemma.md),
@@ -215,12 +259,16 @@ For the A277439 proof modules, after preparing the pinned project and placing
 Lean 4.33.1 on PATH, run
 `bash research/oeis-2026-12-01/a277439/verify_lean.sh` from the repository.
 The script stages the canonical statement and builds LargePrime,
-ValuationKernel, KernelParity, GlobalValuation, EfficientValuation, and
-ExtremalFamilies in dependency order, printing their axiom audits. It does
+ValuationKernel, KernelParity, GlobalValuation, EfficientValuation,
+ExtremalFamilies, and CofactorValuation in dependency order, printing their axiom audits. It does
 not require an OMAResearch library entry in the Lake file. The first three
-modules passed the original full script; each of the three later modules
-passed its own standalone compile. The revised six-module script has not
-been rerun as one job.
+modules passed the original full script; each of the four later modules
+passed its own standalone compile. An optional rerun of the six unchanged
+prerequisites was stopped during ValuationKernel, after canonical and
+LargePrime completed. The [interrupted log](a277439/six-module-rerun-interrupted.log)
+records exit 130 explicitly. No successful whole seven-module invocation
+is claimed. The exact standalone reproduction command for CofactorValuation
+is in its formalization notes linked above.
 
 ## Next research priority
 
@@ -276,3 +324,11 @@ checked example shows why the available prime constraints do not imply
 that condition. A targeted 20,416-case repair attempt found no integral
 product, within the already unresolved prefix rather than a new scan.
 The global noncancellation gap remains the next research priority.
+
+The latest [binary-odd continuation](a277439/binary_carry_track/README.md)
+refutes a proposed H2 sign shortcut at n=18230. Both coordinates
+v_2(D(n-1)D(n+1)) and v_3(D(n-1)D(n+1)) are +52, as independently
+verified by literal rational arithmetic. The full product still has a
+negative 11-coordinate. Thus an argument that one of these two low-prime
+coordinates must be negative cannot close the H2 gap. Their weaker joint
+nonvanishing conjecture remains unproved and is not refuted by this example.

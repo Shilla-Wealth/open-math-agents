@@ -19,7 +19,7 @@ cp "$repo_dir/statements/oeis-a277439.lean" \
 cd -- "$project_dir"
 lake env lean -o .lake/build/lib/lean/OMAStatements/S_oeis_a277439.olean \
   OMAStatements/S_oeis_a277439.lean
-for module in LargePrime ValuationKernel KernelParity GlobalValuation EfficientValuation ExtremalFamilies; do
+for module in LargePrime ValuationKernel KernelParity GlobalValuation EfficientValuation ExtremalFamilies CofactorValuation; do
   cp "$proof_dir/$module.lean" "OMAResearch/A277439/$module.lean"
   lake env lean -o ".lake/build/lib/lean/OMAResearch/A277439/$module.olean" \
     "OMAResearch/A277439/$module.lean"

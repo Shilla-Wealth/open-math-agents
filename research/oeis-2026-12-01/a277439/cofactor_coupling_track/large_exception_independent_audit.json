@@ -1,0 +1,152 @@
+{
+  "status": "Independent exact one-input certificate accepted; unrestricted A277439 remains open.",
+  "scope": "Only the supplied r=43 input; no parameter or interval extension.",
+  "r": 43,
+  "p": 26388279066623,
+  "n": 696341272097973628072624130,
+  "certified_small_and_parameter_primes": [
+    {
+      "n": 2,
+      "prime": true,
+      "method": "small prime"
+    },
+    {
+      "n": 3,
+      "prime": true,
+      "method": "small prime"
+    },
+    {
+      "n": 101,
+      "prime": true,
+      "method": "exhaustive 6k+-1 trial division",
+      "square_root_bound": 10,
+      "candidates_checked": 2
+    },
+    {
+      "n": 181,
+      "prime": true,
+      "method": "exhaustive 6k+-1 trial division",
+      "square_root_bound": 13,
+      "candidates_checked": 4
+    },
+    {
+      "n": 229,
+      "prime": true,
+      "method": "exhaustive 6k+-1 trial division",
+      "square_root_bound": 15,
+      "candidates_checked": 4
+    },
+    {
+      "n": 491,
+      "prime": true,
+      "method": "exhaustive 6k+-1 trial division",
+      "square_root_bound": 22,
+      "candidates_checked": 6
+    },
+    {
+      "n": 883,
+      "prime": true,
+      "method": "exhaustive 6k+-1 trial division",
+      "square_root_bound": 29,
+      "candidates_checked": 9
+    },
+    {
+      "n": 369143,
+      "prime": true,
+      "method": "exhaustive 6k+-1 trial division",
+      "square_root_bound": 607,
+      "candidates_checked": 202
+    },
+    {
+      "n": 470689,
+      "prime": true,
+      "method": "exhaustive 6k+-1 trial division",
+      "square_root_bound": 686,
+      "candidates_checked": 228
+    },
+    {
+      "n": 3691403,
+      "prime": true,
+      "method": "exhaustive 6k+-1 trial division",
+      "square_root_bound": 1921,
+      "candidates_checked": 640
+    },
+    {
+      "n": 3804067,
+      "prime": true,
+      "method": "exhaustive 6k+-1 trial division",
+      "square_root_bound": 1950,
+      "candidates_checked": 649
+    },
+    {
+      "n": 26388279066623,
+      "prime": true,
+      "method": "exhaustive 6k+-1 trial division",
+      "square_root_bound": 5136952,
+      "candidates_checked": 1712316
+    },
+    {
+      "n": 37550076154379,
+      "prime": true,
+      "method": "exhaustive 6k+-1 trial division",
+      "square_root_bound": 6127811,
+      "candidates_checked": 2042603
+    }
+  ],
+  "upper_neighbor_factorization": {
+    "3": 5,
+    "491": 1,
+    "883": 1,
+    "470689": 1,
+    "3691403": 1,
+    "3804067": 1
+  },
+  "H2": true,
+  "own_p_coordinate_vanishes_by_square_offset_theorem": true,
+  "ell": 17197934878705583,
+  "ell_minus_one_complete_factorization": {
+    "2": 1,
+    "229": 1,
+    "37550076154379": 1
+  },
+  "lucas_base": 5,
+  "base_to_ell_minus_one_mod_ell": 1,
+  "lucas_checks": [
+    {
+      "prime_factor": 2,
+      "residue": 17197934878705582,
+      "gcd": 1
+    },
+    {
+      "prime_factor": 229,
+      "residue": 8230129515889178,
+      "gcd": 1
+    },
+    {
+      "prime_factor": 37550076154379,
+      "residue": 2376795381136731,
+      "gcd": 1
+    }
+  ],
+  "A": 40489819098,
+  "b": -4,
+  "strict_band": [
+    40489819098,
+    40489819098
+  ],
+  "n_below_ell_squared": true,
+  "independent_coefficients": {
+    "C(u,1)": -7,
+    "C(2u,1)": -8,
+    "C(A,-4)": 8
+  },
+  "e_ell_c_n": 8,
+  "v_ell_n": 0,
+  "conclusion": "c(n) != n by the reviewed unrestricted global valuation identity.",
+  "limitations": [
+    "No literal expansion of the full rational c(n).",
+    "No new Lean formalization.",
+    "This is not a counterexample to A277439."
+  ],
+  "failures": []
+}

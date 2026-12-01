@@ -1,0 +1,196 @@
+{
+  "status": "Candidate lower bound refuted exactly; original A277439 is not refuted.",
+  "candidate": "e_p(q*r) >= -2 for distinct odd primes r<q<p",
+  "requested_cap_p": 200,
+  "stopped_at_first_failure": true,
+  "visited_prime_triples": 156,
+  "p": 37,
+  "q": 29,
+  "r": 23,
+  "cofactor": 667,
+  "cofactor_valuation": -3,
+  "nonzero_cofactor_aliases": [
+    [
+      1,
+      18,
+      1,
+      -3
+    ]
+  ],
+  "n": 24678,
+  "neighbor_factorizations": {
+    "24677": [
+      [
+        24677,
+        1
+      ]
+    ],
+    "24679": [
+      [
+        23,
+        1
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        37,
+        1
+      ]
+    ]
+  },
+  "h2": true,
+  "proper_divisor_valuations": {
+    "37": {
+      "terms": [
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          37,
+          1
+        ],
+        [
+          667,
+          -3
+        ],
+        [
+          851,
+          1
+        ],
+        [
+          1073,
+          1
+        ]
+      ],
+      "valuation_of_D": 0
+    },
+    "29": {
+      "terms": [
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          37,
+          0
+        ],
+        [
+          667,
+          1
+        ],
+        [
+          851,
+          -2
+        ],
+        [
+          1073,
+          2
+        ]
+      ],
+      "valuation_of_D": 2
+    },
+    "23": {
+      "terms": [
+        [
+          23,
+          1
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          37,
+          0
+        ],
+        [
+          667,
+          1
+        ],
+        [
+          851,
+          2
+        ],
+        [
+          1073,
+          -1
+        ]
+      ],
+      "valuation_of_D": 3
+    },
+    "2": {
+      "terms": [
+        [
+          23,
+          -7
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          37,
+          -2
+        ],
+        [
+          667,
+          2
+        ],
+        [
+          851,
+          -61
+        ],
+        [
+          1073,
+          -50
+        ]
+      ],
+      "valuation_of_D": -118
+    },
+    "3": {
+      "terms": [
+        [
+          23,
+          -1
+        ],
+        [
+          29,
+          -2
+        ],
+        [
+          37,
+          -5
+        ],
+        [
+          667,
+          -18
+        ],
+        [
+          851,
+          -2
+        ],
+        [
+          1073,
+          -35
+        ]
+      ],
+      "valuation_of_D": -63
+    }
+  },
+  "c_n_numerator": "11034798118995054820137745627972011427145390137158633909617032442193611090132555557905629184000000000",
+  "c_n_denominator": "10121589432316631397034618652432682463",
+  "c_n_numerator_bits": 333,
+  "c_n_denominator_bits": 123,
+  "failures_of_audit": []
+}

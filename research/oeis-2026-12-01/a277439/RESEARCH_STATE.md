@@ -26,6 +26,13 @@ counterexample. None of the partial results below constitutes completion.
 - `ExtremalFamilies.lean`: c(4p-3)!=4p-3 for every prime p>=7, and
   c(4p+3)!=4p+3 for every prime p>=11. In each case the p-valuation of
   c(n) is exactly one, while p does not divide n.
+- `CofactorValuation.lean`: for prime p, positive t, p not dividing t,
+  and every proper divisor of t below p, the exact identity
+  v_p(D(pt))=tau(t)-1+v_p(c(t)). It also proves the canonical bridge
+  between neighboring guarded products and proper-divisor products, a
+  conditional original-root obstruction when the other neighbor is prime,
+  and v_p(c(d))=0 if kd=p^2+1 with p>=3 and k>=3. The conditional
+  obstruction retains an explicit nonzero-coordinate hypothesis.
 
 All printed axiom dependencies are exactly `propext`, `Classical.choice`,
 and `Quot.sound`. The imported canonical target contains an unproved main,
@@ -37,9 +44,16 @@ six axiom audits standard-only. `EfficientValuation` and `ExtremalFamilies`
 also passed standalone builds, exit 0, with thirteen and four standard-only
 audits respectively. See `global-valuation-check.log`,
 `efficient-valuation-check.log`, `extremal-families-check.log`, and their
-build notes. The build script now includes all six modules; the revised
-whole script has not been rerun as one invocation. No full-range finite
-scan is being relabeled as a Lean-certified computation.
+build notes. `CofactorValuation` passed the persistent checker and its
+standalone pinned compiler, exit 0, with eleven standard-only axiom audits;
+see `cofactor-valuation-check.log` and `cofactor_valuation_notes.md`.
+The updated `verify_lean.sh` includes all seven modules. An optional
+rerun of the six unchanged prerequisites was interrupted at ValuationKernel
+after canonical and LargePrime completed, with observed exit code 130;
+see `six-module-rerun-interrupted.log`. No successful whole seven-module
+invocation is claimed. Each delivered module retains its individual
+successful check and standard-only axiom audit.
+No full-range finite scan is being relabeled as a Lean-certified computation.
 
 ## Reviewed mathematical arguments outside Lean
 
@@ -80,6 +94,66 @@ scan is being relabeled as a Lean-certified computation.
   essential: even the H2 graph at n=28 crosses the unit value at a real
   shift between 0 and 1. This does not yield the original noncancellation
   theorem.
+- Under the cofactor theorem's hypotheses, a composite cofactor t is
+  automatically below p^2. Its entire p-valuation therefore has at most
+  two adjacent kernel aliases, without a fixed band cutoff. For odd t
+  with t=ap+/-1 the alias is isolated automatically. Writing a=2^r u,
+  u odd, gives
+  v_p(D(pt))=tau(t)-1+indicator(r even)-(floor(r/2)+1)tau(u).
+  For t=q^2, q<p odd primes, cancellation in this +/-1 subcase occurs
+  exactly when q^2=2*ell*p-1 for an odd prime ell. For t=qs with distinct
+  odd primes q,s<p, it occurs exactly when a is 2*ell^2, 4*ell, 32, or 64.
+  These are conditional classifications, not classifications of every
+  possible cofactor cancellation. See `cofactor_coupling_track/`.
+- For an odd prime p and 1<=s<=p-2, the new near-square formula is
+  v_p(D(p^2+s))=sum_{k>=2, k|gcd(p+1,s+1)} E((p+1)/k,(s+1)/k).
+  For 2<=s<=p-2 the negative-offset formula replaces p+1,s+1 by p-1,s-1;
+  at s=1 on the negative side the value is zero. At an original root
+  n=p^2+1 with p>=5, its own-prime denominator coordinate vanishes exactly
+  when p+1=3*2^r with r odd. Outside that parameter class the p-coordinate
+  proves nonintegrality. The reviewed all-parameter proofs and 506
+  independent literal-rational product checks are in
+  `cofactor_coupling_track/SQUARE_OFFSET_PRODUCT_REVIEW.md`.
+- The exceptional prime p=3*2^43-1 gives the genuine H2 index
+  n=696341272097973628072624130 with zero p-coordinate. Thus H1 does
+  not automatically dispose of the exceptional square family beyond
+  p=5. The same individual input is nevertheless excluded by the prime
+  ell=17197934878705583: n=40489819098*ell-4, its only alias is
+  C(40489819098,-4)=8, and ell does not divide n. Primality, the H2
+  factorization, exact band isolation, and the coefficient were
+  independently audited. This is a written exact valuation certificate,
+  not a new Lean certificate or a uniform exceptional-family proof.
+  See `binary_carry_track/EXCEPTIONAL_SQUARE_FAMILY.md`.
+
+## Latest cofactor route and its limits
+
+The earlier conversational cofactor note was absent from the latest remote
+checkpoint. This pass reconstructed it from the canonical recurrence,
+independently checked its bounded ten-band and repeated-largest-prime
+arguments, and saved the proofs and reproducible audits in
+`cofactor_coupling_track/COFACTOR_INDEPENDENT_REVIEW.md`. The cofactor
+identity itself is now checked in Lean as described above.
+
+Three exact examples reject the proposed own-prime shortcuts:
+
+- p=127,t=107^2 gives v_p(D(pt))=-2, disproving an unrestricted
+  nonnegative cofactor bound.
+- At actual H2 root n=24678, n-1=24677 is prime and
+  n+1=23*29*37. The denominator coordinates at 37,29,23 are 0,2,3.
+  Thus even a squarefree three-prime neighbor can lose its largest own
+  prime when the other neighbor is prime.
+- At m=2657*163^2=70593833, both primes dividing m disappear from D(m):
+  their valuations are zero. The external coordinates at 2 and 3 are
+  -3757 and -1707. Both m-2 and m+2 are composite, so this one-neighbor
+  example does not by itself evaluate either original root m+/-1.
+
+All three failures have independent literal rational and scalar-valuation
+checks. A targeted parameter experiment for q^2=10p-1, 17<=q<=10000,
+contains 163 prime pairs and six simultaneous own-coordinate zeros.
+Each of these six has composite m+2, and m-2=(2p-1)(5p+2) is always
+composite in this family. This observation does not prove a coupling
+theorem with a prime opposite neighbor. See
+`cofactor_coupling_track/COUPLING_ATTEMPT.md` and `STRUCTURAL_EXTENSION.md`.
 
 ## Current sufficient route under investigation
 
@@ -107,6 +181,14 @@ prime-integrality constraints at primes>=5 but overlaps the proposed
 completion; its 2- and 3-valuations are negative. A targeted 20,416-case
 repair attempt within the existing 5,001 prefix found no integral product.
 This excludes only that repair construction, not the full finite prefix.
+
+A proposed principal-divisor shortcut to this route is now decisively
+false: an even non-twin H2 input need not have a negative 2- or
+3-coordinate in S(n)=D(n-1)D(n+1). At n=18230, n-1=18229 is prime,
+n+1=3*59*103, and (v_2(S),v_3(S))=(52,52). Independent exact rational
+arithmetic verifies the full product; it is still nonintegral because
+v_11(S)=-10. This refutes neither binary odd nonintegrality nor the
+weaker joint-nonvanishing candidate. See `binary_carry_track/README.md`.
 
 ## Exact computational evidence
 
@@ -178,9 +260,19 @@ coefficients: at n=14,p=3 the two extremal terms C(5,-1)=-1 and C(6,-4)=1
 cancel. Positivity of whole polynomials, outer coefficients, or parity
 sums must not be substituted for the missing joint noncancellation proof.
 
+The cofactor and near-square reductions likewise leave an explicit
+cancellation problem. The special paired divisor structure still must
+control a coordinate outside the primes of one neighbor when all of
+that neighbor's own coordinates vanish. A sign requirement on the 2-
+and 3-coordinates cannot supply that control, even in H2.
+
 The next priority is an unrestricted obstruction or a descent preserving
 the actual neighboring-divisor structure. The two large formal
 certificates validate the method; further sample certification should
-not displace work on that universal gap. All six delivered proof modules
+not displace work on that universal gap. All seven delivered proof modules
 are checked. New or unfinished files in a later workspace are not checked
 merely because they import them.
+The optional prime-square formalization attempt is preserved explicitly as
+unverified text in `unverified_prime_square_draft/`; its checker was
+interrupted without a completed-check or axiom report. It is not an eighth
+checked module and is not included in `verify_lean.sh`.

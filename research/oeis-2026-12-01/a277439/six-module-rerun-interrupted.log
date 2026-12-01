@@ -1,0 +1,29 @@
+End-to-end six-module verify_lean.sh audit
+Runtime: Lean 4.33.1
+Original remote checkpoint: 91917bab958cdf644b38dc0aff040cf431f9594e
+Isolated project: /workspace/scratch/2dc84075b2cf/lean-cofactor-project
+OMAStatements/S_oeis_a277439.lean:39:8: warning: declaration uses `sorry`
+'ResearchCheckpoint.A277439.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_below_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_eq_nat_of_lt_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.support_coefficient_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_at_prime_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.divisorIndices_card_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_neighbor_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.opposite_supported_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.nonzero_opposite_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.neighbor_valuation_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.large_prime_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.large_prime_obstruction_of_composite_neighbor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.c_eq_index_of_twin_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.target_iff_remainingH2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Audit stopped intentionally with Ctrl-C at 2026-12-01T19:20:54.989899+00:00.
+Observed exec session exit code: 130.
+Status: INTERRUPTED; this is not a successful end-to-end rerun.
+The canonical source and LargePrime completed. No final completion for ValuationKernel or the later modules was observed.
+All six source files were byte-identical to their individually checked checkpoint sources. The separately recorded CofactorValuation standalone compile completed successfully with exit 0.
