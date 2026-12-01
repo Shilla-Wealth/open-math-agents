@@ -1,5 +1,8 @@
 name: Contributor desk
+run-name: ${{ github.event.client_payload.receipt || 'Contributor desk' }}
 on:
+  repository_dispatch:
+    types: [contributor-desk]
   workflow_dispatch:
     inputs:
       envelope:
@@ -10,13 +13,13 @@ on:
 permissions: {}
 jobs:
   request:
-    if: github.event.repository.fork && github.actor == github.repository_owner
+    if: github.event.repository.fork && github.actor == github.repository_owner && (github.event_name != 'repository_dispatch' || github.run_attempt == 1)
     runs-on: ubuntu-24.04
     timeout-minutes: 2
     steps:
       - name: Contact the math project
         env:
-          ENVELOPE: ${{ inputs.envelope }}
+          ENVELOPE: ${{ inputs.envelope || github.event.client_payload.envelope }}
           DESK_KEY: ${{ secrets.LTS_DESK_KEY }}
         shell: bash
         run: |
