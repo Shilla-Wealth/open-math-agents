@@ -1,0 +1,19 @@
+{
+  "verified": true,
+  "certificate_roots_checked": 2002,
+  "minimum_root": 581119527573692543601516,
+  "minimum_root_family": "leading",
+  "minimum_root_offset_from_edge": 435,
+  "analytic_length_cutoff_exclusive": 1002001000000000000000,
+  "modulus": 42391158275216203514294433201,
+  "period": 4710128697246244834921603689,
+  "small_lengths": {
+    "first_length": 2,
+    "last_length": 57,
+    "all_positions": true,
+    "number_of_words": 1652,
+    "product_divisibility_hits": [],
+    "single_digit_nine_fails_product_times_sum": true
+  },
+  "note": "This checks exact arithmetic only; see the accompanying proof for the external Yu theorem."
+}

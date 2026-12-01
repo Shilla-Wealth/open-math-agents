@@ -1,0 +1,74 @@
+{
+  "status": "all exact signed-expansion and dominance checks passed",
+  "scope": "finite implementation evidence; unrestricted proof is in bounded_runs.md",
+  "alphabet": [
+    3,
+    5,
+    7,
+    9
+  ],
+  "counts": [
+    {
+      "length": 1,
+      "words_checked": 4
+    },
+    {
+      "length": 2,
+      "words_checked": 16
+    },
+    {
+      "length": 3,
+      "words_checked": 64
+    },
+    {
+      "length": 4,
+      "words_checked": 256
+    },
+    {
+      "length": 5,
+      "words_checked": 1024
+    },
+    {
+      "length": 6,
+      "words_checked": 4096
+    },
+    {
+      "length": 7,
+      "words_checked": 16384
+    }
+  ],
+  "additional_examples": [
+    {
+      "length": 1,
+      "runs": 1,
+      "terms": 2
+    },
+    {
+      "length": 3,
+      "runs": 3,
+      "terms": 4
+    },
+    {
+      "length": 6,
+      "runs": 5,
+      "terms": 6
+    },
+    {
+      "length": 15,
+      "runs": 13,
+      "terms": 14
+    },
+    {
+      "length": 303,
+      "runs": 3,
+      "terms": 4
+    },
+    {
+      "length": 558,
+      "runs": 4,
+      "terms": 5
+    }
+  ],
+  "original_target_proved": false,
+  "counterexample_found": false
+}

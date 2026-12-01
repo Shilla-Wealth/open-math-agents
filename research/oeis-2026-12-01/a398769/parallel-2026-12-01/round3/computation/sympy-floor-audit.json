@@ -1,0 +1,49 @@
+{
+  "sympy_version": "1.14.0",
+  "rational_type": "<class 'sympy.external.pythonmpq.PythonMPQ'>",
+  "checks": [
+    {
+      "numerator": "100000000000000000000000000000000000000000000000002",
+      "denominator": 3,
+      "math_floor": "33333333333333332415058708007410582077990770835456",
+      "exact_floor": "33333333333333333333333333333333333333333333333334",
+      "math_floor_correct": false
+    },
+    {
+      "numerator": "-100000000000000000000000000000000000000000000000002",
+      "denominator": 3,
+      "math_floor": "-33333333333333332415058708007410582077990770835456",
+      "exact_floor": "-33333333333333333333333333333333333333333333333334",
+      "math_floor_correct": false
+    },
+    {
+      "numerator": "1606938044258990275541962092341162602522202993782792835301377",
+      "denominator": 7,
+      "math_floor": "229562577751284312334140185459810005197047129027049544482816",
+      "exact_floor": "229562577751284325077423156048737514646028999111827547900196",
+      "math_floor_correct": false
+    },
+    {
+      "numerator": "-1606938044258990275541962092341162602522202993782792835301377",
+      "denominator": 7,
+      "math_floor": "-229562577751284312334140185459810005197047129027049544482816",
+      "exact_floor": "-229562577751284325077423156048737514646028999111827547900197",
+      "math_floor_correct": false
+    },
+    {
+      "numerator": "1",
+      "denominator": 2,
+      "math_floor": "0",
+      "exact_floor": "0",
+      "math_floor_correct": true
+    },
+    {
+      "numerator": "-1",
+      "denominator": 2,
+      "math_floor": "-1",
+      "exact_floor": "-1",
+      "math_floor_correct": true
+    }
+  ],
+  "conclusion": "The installed PythonMPQ backend may round through float in math.floor. The isolated LLL worker replaces this helper with exact numerator//denominator; it keeps all reduction assertions."
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "profile": {
+      "label": "L25-b0-d0-seed20263701",
+      "length": 25,
+      "fives": 0,
+      "nines": 0,
+      "sevens": 6,
+      "seed": 20263701,
+      "fixed": {},
+      "modulus_kind": "PS"
+    },
+    "status": "lower_bound_insufficient",
+    "n_variables": 25,
+    "target_squared_norm": 61,
+    "minimum_gram_schmidt_squared_norm": "29853159095354354218669728/1287333790011158103937685",
+    "certificate": null,
+    "seconds": 0.17199946100117813,
+    "limitation": "Only this fixed count and fixed-position profile; not all words of this length."
+  },
+  {
+    "profile": {
+      "label": "L25-b2-d0-seed20263721",
+      "length": 25,
+      "fives": 2,
+      "nines": 0,
+      "sevens": 5,
+      "seed": 20263721,
+      "fixed": {
+        "0": 5,
+        "1": 7,
+        "9": 5
+      },
+      "modulus_kind": "PS"
+    },
+    "status": "lower_bound_insufficient",
+    "n_variables": 22,
+    "target_squared_norm": 47,
+    "minimum_gram_schmidt_squared_norm": "567316804625825071422978/15000420582136413027397",
+    "certificate": null,
+    "seconds": 0.10017589299968677,
+    "limitation": "Only this fixed count and fixed-position profile; not all words of this length."
+  },
+  {
+    "profile": {
+      "label": "L25-b3-d3-seed20263734",
+      "length": 25,
+      "fives": 3,
+      "nines": 3,
+      "sevens": 9,
+      "seed": 20263734,
+      "fixed": {
+        "0": 5,
+        "1": 7,
+        "2": 3,
+        "5": 9,
+        "13": 5,
+        "15": 9,
+        "19": 5,
+        "21": 9
+      },
+      "modulus_kind": "PS"
+    },
+    "status": "exact_certificate_created_pending_independent_check",
+    "n_variables": 17,
+    "target_squared_norm": 42,
+    "minimum_gram_schmidt_squared_norm": "3354849266734433293352933/15245370156882737043384",
+    "certificate": "certificate-L25-b3-d3-seed20263734.json",
+    "seconds": 0.10584157000084815,
+    "limitation": "Only this fixed count and fixed-position profile; not all words of this length."
+  },
+  {
+    "profile": {
+      "label": "L25-b4-d2-seed20263743",
+      "length": 25,
+      "fives": 4,
+      "nines": 2,
+      "sevens": 10,
+      "seed": 20263743,
+      "fixed": {
+        "0": 5,
+        "1": 7,
+        "2": 3,
+        "3": 9,
+        "7": 9,
+        "13": 5,
+        "17": 5,
+        "20": 5
+      },
+      "modulus_kind": "PS"
+    },
+    "status": "exact_certificate_created_pending_independent_check",
+    "n_variables": 17,
+    "target_squared_norm": 42,
+    "minimum_gram_schmidt_squared_norm": "478568524217305750483933467187552/2247413896619735221279279367299",
+    "certificate": "certificate-L25-b4-d2-seed20263743.json",
+    "seconds": 0.04339519499990274,
+    "limitation": "Only this fixed count and fixed-position profile; not all words of this length."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "certificate": "certificate-pareto-7-4.json",
+    "status": "independently_verified_closed_primewise_invariant",
+    "alpha_max": 7,
+    "gamma_max": 4,
+    "states": 8787,
+    "labels": 8787,
+    "checked_closure_edges": 8789,
+    "conclusion": "No accepted word in this exponent box; not an unrestricted A398769 proof."
+  }
+]

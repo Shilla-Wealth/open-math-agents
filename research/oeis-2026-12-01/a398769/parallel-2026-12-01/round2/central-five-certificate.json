@@ -1,0 +1,205 @@
+{
+  "status": "exact modular and finite arithmetic certificate",
+  "family": "two 5s at positions 0,j, all other digits7, length2j+1, j>=1",
+  "analytic_source": "Chim (2025), Theorem2.1; human derivation in central_five.md",
+  "analytic_bound_exclusive": 10000000000000000,
+  "precision": 23,
+  "modulus": 27368747340080916343,
+  "order": 23458926291497928294,
+  "order_residue": 1,
+  "proper_divisor_order_residues": {
+    "2": 27368747340080916342,
+    "3": 21326678678738024027,
+    "7": 3909821048582988050
+  },
+  "least_root": 15007579780622412309,
+  "polynomial_at_root_residue": 0,
+  "lifts": [
+    {
+      "precision": 1,
+      "least_root": 3,
+      "period": 6
+    },
+    {
+      "precision": 2,
+      "least_root": 39,
+      "period": 42
+    },
+    {
+      "precision": 3,
+      "least_root": 39,
+      "period": 294
+    },
+    {
+      "precision": 4,
+      "least_root": 1509,
+      "period": 2058
+    },
+    {
+      "precision": 5,
+      "least_root": 1509,
+      "period": 14406
+    },
+    {
+      "precision": 6,
+      "least_root": 30321,
+      "period": 100842
+    },
+    {
+      "precision": 7,
+      "least_root": 131163,
+      "period": 705894
+    },
+    {
+      "precision": 8,
+      "least_root": 2954739,
+      "period": 4941258
+    },
+    {
+      "precision": 9,
+      "least_root": 2954739,
+      "period": 34588806
+    },
+    {
+      "precision": 10,
+      "least_root": 210487575,
+      "period": 242121642
+    },
+    {
+      "precision": 11,
+      "least_root": 694730859,
+      "period": 1694851494
+    },
+    {
+      "precision": 12,
+      "least_root": 10863839823,
+      "period": 11863960458
+    },
+    {
+      "precision": 13,
+      "least_root": 58319681655,
+      "period": 83047723206
+    },
+    {
+      "precision": 14,
+      "least_root": 307462851273,
+      "period": 581334062442
+    },
+    {
+      "precision": 15,
+      "least_root": 2051465038599,
+      "period": 4069338437094
+    },
+    {
+      "precision": 16,
+      "least_root": 6120803475693,
+      "period": 28485369059658
+    },
+    {
+      "precision": 17,
+      "least_root": 120062279714325,
+      "period": 199397583417606
+    },
+    {
+      "precision": 18,
+      "least_root": 120062279714325,
+      "period": 1395783083923242
+    },
+    {
+      "precision": 19,
+      "least_root": 120062279714325,
+      "period": 9770481587462694
+    },
+    {
+      "precision": 20,
+      "least_root": 29431507042102407,
+      "period": 68393371112238858
+    },
+    {
+      "precision": 21,
+      "least_root": 166218249266580123,
+      "period": 478753597785672006
+    },
+    {
+      "precision": 22,
+      "least_root": 1602479042623596141,
+      "period": 3351275184499704042
+    },
+    {
+      "precision": 23,
+      "least_root": 15007579780622412309,
+      "period": 23458926291497928294
+    }
+  ],
+  "small_checks": [
+    {
+      "j": 1,
+      "N": "755",
+      "P": "175",
+      "N_mod_P": 55
+    },
+    {
+      "j": 2,
+      "N": "77575",
+      "P": "8575",
+      "N_mod_P": 400
+    },
+    {
+      "j": 3,
+      "N": "7775775",
+      "P": "420175",
+      "N_mod_P": 212625
+    },
+    {
+      "j": 4,
+      "N": "777757775",
+      "P": "20588575",
+      "N_mod_P": 15980500
+    },
+    {
+      "j": 5,
+      "N": "77777577775",
+      "P": "1008840175",
+      "N_mod_P": 96884300
+    },
+    {
+      "j": 6,
+      "N": "7777775777775",
+      "P": "49433168575",
+      "N_mod_P": 16768311500
+    },
+    {
+      "j": 7,
+      "N": "777777757777775",
+      "P": "2422225260175",
+      "N_mod_P": 243449261600
+    },
+    {
+      "j": 8,
+      "N": "77777777577777775",
+      "P": "118689037748575",
+      "N_mod_P": 36457852461150
+    },
+    {
+      "j": 9,
+      "N": "7777777775777777775",
+      "P": "5815762849680175",
+      "N_mod_P": 2102845755383800
+    },
+    {
+      "j": 10,
+      "N": "777777777757777777775",
+      "P": "284972379634328575",
+      "N_mod_P": 88153735695096600
+    },
+    {
+      "j": 11,
+      "N": "77777777777577777777775",
+      "P": "13963646602082100175",
+      "N_mod_P": 266203980479803025
+    }
+  ],
+  "lean_formalized": false,
+  "original_target_proved": false,
+  "generator_sha256": "f3affd8da9b3ae52469a3f630354b50f57c8e5afc6ce10c0efea6f35c3ad1517"
+}

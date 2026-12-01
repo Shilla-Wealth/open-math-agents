@@ -1,0 +1,512 @@
+{
+  "status": "obstructions to proposed proof relaxations; original inequalities remain open",
+  "positive_coefficient_relaxations": [
+    {
+      "number": "1112211",
+      "digits": [
+        1,
+        2
+      ],
+      "length": 7,
+      "digit_sum": 9,
+      "valuation": 5,
+      "unit_quotient": "4577",
+      "unit_quotient_mod_3": 2,
+      "weighted_inequality_holds": false
+    },
+    {
+      "number": "13122",
+      "digits": [
+        1,
+        2,
+        3
+      ],
+      "length": 5,
+      "digit_sum": 9,
+      "valuation": 8,
+      "unit_quotient": "2",
+      "unit_quotient_mod_3": 2,
+      "weighted_inequality_holds": false
+    }
+  ],
+  "partial_endpoint_relaxation": {
+    "number": "21111111",
+    "digits": [
+      1,
+      2
+    ],
+    "length": 8,
+    "digit_sum": 9,
+    "valuation": 7,
+    "unit_quotient": "9653",
+    "unit_quotient_mod_3": 2,
+    "weighted_inequality_holds": false
+  },
+  "taylor_profile_pairs": [
+    {
+      "low": {
+        "number": "111311111313",
+        "digits": [
+          1,
+          3
+        ],
+        "length": 12,
+        "digit_sum": 18,
+        "valuation": 2,
+        "unit_quotient": "12367901257",
+        "unit_quotient_mod_3": 1,
+        "weighted_inequality_holds": true
+      },
+      "high": {
+        "number": "111311111331",
+        "digits": [
+          1,
+          3
+        ],
+        "length": 12,
+        "digit_sum": 18,
+        "valuation": 8,
+        "unit_quotient": "16965571",
+        "unit_quotient_mod_3": 1,
+        "weighted_inequality_holds": true
+      },
+      "shifted_coefficients_low": [
+        18,
+        86,
+        278,
+        607,
+        932,
+        1036,
+        848,
+        511,
+        222,
+        66,
+        12,
+        1
+      ],
+      "shifted_coefficients_high": [
+        18,
+        88,
+        278,
+        607,
+        932,
+        1036,
+        848,
+        511,
+        222,
+        66,
+        12,
+        1
+      ],
+      "common_shifted_coefficient_valuation_profile": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "difference": "18",
+      "difference_valuation": 2
+    },
+    {
+      "low": {
+        "number": "311111111111111131113",
+        "digits": [
+          1,
+          3
+        ],
+        "length": 21,
+        "digit_sum": 27,
+        "valuation": 4,
+        "unit_quotient": "3840877914951989273",
+        "unit_quotient_mod_3": 2,
+        "weighted_inequality_holds": true
+      },
+      "high": {
+        "number": "313111111111111131111",
+        "digits": [
+          1,
+          3
+        ],
+        "length": 21,
+        "digit_sum": 27,
+        "valuation": 12,
+        "unit_quotient": "589173795606871",
+        "unit_quotient_mod_3": 1,
+        "weighted_inequality_holds": true
+      },
+      "shifted_coefficients_low": [
+        27,
+        258,
+        1722,
+        8273,
+        30041,
+        85272,
+        193800,
+        358530,
+        545870,
+        688636,
+        722228,
+        629850,
+        455430,
+        271320,
+        131784,
+        51357,
+        15675,
+        3610,
+        590,
+        61,
+        3
+      ],
+      "shifted_coefficients_high": [
+        27,
+        294,
+        2028,
+        9905,
+        36161,
+        102408,
+        230928,
+        422178,
+        633386,
+        785876,
+        809744,
+        693498,
+        492558,
+        288456,
+        137904,
+        52989,
+        15981,
+        3646,
+        592,
+        61,
+        3
+      ],
+      "common_shifted_coefficient_valuation_profile": [
+        3,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "difference": "1999999999999999998",
+      "difference_valuation": 4
+    }
+  ],
+  "fixed_polynomial": {
+    "coefficients_constant_first": [
+      1,
+      1,
+      3,
+      3,
+      1
+    ],
+    "value_at_10": 13311,
+    "valuation_at_10": 3,
+    "derivative_at_10": 4961,
+    "hensel_bases": [
+      {
+        "precision": 3,
+        "modulus": 27,
+        "least_root": 10,
+        "even_base": 10,
+        "value": "13311",
+        "value_valuation": 3,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 4,
+        "modulus": 81,
+        "least_root": 37,
+        "even_base": 118,
+        "value": "198848763",
+        "value_valuation": 4,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 5,
+        "modulus": 243,
+        "least_root": 37,
+        "even_base": 280,
+        "value": "6212651481",
+        "value_valuation": 5,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 6,
+        "modulus": 729,
+        "least_root": 37,
+        "even_base": 766,
+        "value": "345632729859",
+        "value_valuation": 7,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 7,
+        "modulus": 2187,
+        "least_root": 766,
+        "even_base": 766,
+        "value": "345632729859",
+        "value_valuation": 7,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 8,
+        "modulus": 6561,
+        "least_root": 5140,
+        "even_base": 5140,
+        "value": "698402733655941",
+        "value_valuation": 8,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 9,
+        "modulus": 19683,
+        "least_root": 11701,
+        "even_base": 31384,
+        "value": "970229988785159001",
+        "value_valuation": 10,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 10,
+        "modulus": 59049,
+        "least_root": 31384,
+        "even_base": 31384,
+        "value": "970229988785159001",
+        "value_valuation": 10,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 11,
+        "modulus": 177147,
+        "least_root": 90433,
+        "even_base": 267580,
+        "value": "5126482353011712932781",
+        "value_valuation": 11,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 12,
+        "modulus": 531441,
+        "least_root": 90433,
+        "even_base": 621874,
+        "value": "149558704300720214843751",
+        "value_valuation": 15,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 13,
+        "modulus": 1594323,
+        "least_root": 621874,
+        "even_base": 621874,
+        "value": "149558704300720214843751",
+        "value_valuation": 15,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 14,
+        "modulus": 4782969,
+        "least_root": 621874,
+        "even_base": 621874,
+        "value": "149558704300720214843751",
+        "value_valuation": 15,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 15,
+        "modulus": 14348907,
+        "least_root": 621874,
+        "even_base": 621874,
+        "value": "149558704300720214843751",
+        "value_valuation": 15,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 16,
+        "modulus": 43046721,
+        "least_root": 14970781,
+        "even_base": 58017502,
+        "value": "11330162170768916481884105667555",
+        "value_valuation": 16,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 17,
+        "modulus": 129140163,
+        "least_root": 101064223,
+        "even_base": 230204386,
+        "value": "2808370361255433243151772764212759",
+        "value_valuation": 18,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 18,
+        "modulus": 387420489,
+        "least_root": 230204386,
+        "even_base": 230204386,
+        "value": "2808370361255433243151772764212759",
+        "value_valuation": 18,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 19,
+        "modulus": 1162261467,
+        "least_root": 617624875,
+        "even_base": 1779886342,
+        "value": "10036194810753324398819679090512099595",
+        "value_valuation": 20,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 20,
+        "modulus": 3486784401,
+        "least_root": 1779886342,
+        "even_base": 1779886342,
+        "value": "10036194810753324398819679090512099595",
+        "value_valuation": 20,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 21,
+        "modulus": 10460353203,
+        "least_root": 8753455144,
+        "even_base": 8753455144,
+        "value": "5871080599921420536023768893606137377001",
+        "value_valuation": 21,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 22,
+        "modulus": 31381059609,
+        "least_root": 29674161550,
+        "even_base": 29674161550,
+        "value": "775378629166914432402677409281823947244051",
+        "value_valuation": 22,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 23,
+        "modulus": 94143178827,
+        "least_root": 61055221159,
+        "even_base": 155198399986,
+        "value": "580161570958358963090920339247333110872030759",
+        "value_valuation": 24,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 24,
+        "modulus": 282429536481,
+        "least_root": 155198399986,
+        "even_base": 155198399986,
+        "value": "580161570958358963090920339247333110872030759",
+        "value_valuation": 24,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 25,
+        "modulus": 847288609443,
+        "least_root": 720057472948,
+        "even_base": 720057472948,
+        "value": "268824376927333065706013143506529133074452386853",
+        "value_valuation": 25,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 26,
+        "modulus": 2541865828329,
+        "least_root": 1567346082391,
+        "even_base": 4109211910720,
+        "value": "285124248131397412903147297547697839379668838969921",
+        "value_valuation": 26,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 27,
+        "modulus": 7625597484987,
+        "least_root": 1567346082391,
+        "even_base": 9192943567378,
+        "value": "7141975836452111287379179488705604132590850246607943",
+        "value_valuation": 27,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 28,
+        "modulus": 22876792454961,
+        "least_root": 1567346082391,
+        "even_base": 24444138537352,
+        "value": "357025261308877115699034096758255147139489362497912905",
+        "value_valuation": 28,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 29,
+        "modulus": 68630377364883,
+        "least_root": 1567346082391,
+        "even_base": 70197723447274,
+        "value": "24282428115675663857235627770650218640127123764297718751",
+        "value_valuation": 29,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      },
+      {
+        "precision": 30,
+        "modulus": 205891132094649,
+        "least_root": 1567346082391,
+        "even_base": 207458478177040,
+        "value": "1852357256981371964877624867969103094256837381258131213841",
+        "value_valuation": 30,
+        "coefficient_sum": 9,
+        "base_minus_one_valuation": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "verified": true,
+  "independent_small_cases": [
+    {
+      "cost": 9,
+      "precision": 1,
+      "independent_full_word_count": 19,
+      "independent_hit_count": 19,
+      "mitm_positive_witnesses": 12
+    },
+    {
+      "cost": 9,
+      "precision": 2,
+      "independent_full_word_count": 19,
+      "independent_hit_count": 19,
+      "mitm_positive_witnesses": 12
+    },
+    {
+      "cost": 9,
+      "precision": 3,
+      "independent_full_word_count": 19,
+      "independent_hit_count": 5,
+      "mitm_positive_witnesses": 5
+    },
+    {
+      "cost": 9,
+      "precision": 4,
+      "independent_full_word_count": 19,
+      "independent_hit_count": 0,
+      "mitm_positive_witnesses": 0
+    },
+    {
+      "cost": 9,
+      "precision": 5,
+      "independent_full_word_count": 19,
+      "independent_hit_count": 0,
+      "mitm_positive_witnesses": 0
+    },
+    {
+      "cost": 9,
+      "precision": 6,
+      "independent_full_word_count": 19,
+      "independent_hit_count": 0,
+      "mitm_positive_witnesses": 0
+    },
+    {
+      "cost": 9,
+      "precision": 7,
+      "independent_full_word_count": 19,
+      "independent_hit_count": 0,
+      "mitm_positive_witnesses": 0
+    },
+    {
+      "cost": 18,
+      "precision": 1,
+      "independent_full_word_count": 595,
+      "independent_hit_count": 595,
+      "mitm_positive_witnesses": 20
+    },
+    {
+      "cost": 18,
+      "precision": 2,
+      "independent_full_word_count": 595,
+      "independent_hit_count": 595,
+      "mitm_positive_witnesses": 20
+    },
+    {
+      "cost": 18,
+      "precision": 3,
+      "independent_full_word_count": 595,
+      "independent_hit_count": 194,
+      "mitm_positive_witnesses": 20
+    },
+    {
+      "cost": 18,
+      "precision": 4,
+      "independent_full_word_count": 595,
+      "independent_hit_count": 66,
+      "mitm_positive_witnesses": 20
+    },
+    {
+      "cost": 18,
+      "precision": 5,
+      "independent_full_word_count": 595,
+      "independent_hit_count": 19,
+      "mitm_positive_witnesses": 18
+    },
+    {
+      "cost": 18,
+      "precision": 6,
+      "independent_full_word_count": 595,
+      "independent_hit_count": 8,
+      "mitm_positive_witnesses": 8
+    },
+    {
+      "cost": 18,
+      "precision": 7,
+      "independent_full_word_count": 595,
+      "independent_hit_count": 5,
+      "mitm_positive_witnesses": 5
+    }
+  ],
+  "positive_control_cases": 10,
+  "checked_result_files": [
+    {
+      "file": "weighted_mitm_cost9.json",
+      "cost": 9,
+      "represented_words": 19
+    },
+    {
+      "file": "weighted_mitm_cost18.json",
+      "cost": 18,
+      "represented_words": 595
+    },
+    {
+      "file": "weighted_mitm_cost27.json",
+      "cost": 27,
+      "represented_words": 18560
+    },
+    {
+      "file": "weighted_mitm_cost36.json",
+      "cost": 36,
+      "represented_words": 578949
+    },
+    {
+      "file": "weighted_mitm_cost45.json",
+      "cost": 45,
+      "represented_words": 18059374
+    },
+    {
+      "file": "weighted_mitm_cost54.json",
+      "cost": 54,
+      "represented_words": 563332848
+    },
+    {
+      "file": "weighted_mitm_cost63.json",
+      "cost": 63,
+      "represented_words": 17572253481
+    },
+    {
+      "file": "weighted_mitm_cost72.json",
+      "cost": 72,
+      "represented_words": 548137914373
+    },
+    {
+      "file": "weighted_mitm_cost81.json",
+      "cost": 81,
+      "represented_words": 17098272199297
+    }
+  ],
+  "arithmetic_bound": "3^41*10^15 < 2^128",
+  "limitation": "Large-cost absence relies on the MITM computation; this script independently checks small positive/negative cases and complete coverage accounting."
+}

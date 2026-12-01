@@ -1,0 +1,7 @@
+L=1 words=3 weighted_violations=0 mixed_weighted_violations=0 best_all=3,3,3,1,0,1,0 best_mixed=0,1,0,0,0,0,0
+L=3 words=27 weighted_violations=0 mixed_weighted_violations=0 best_all=333,27,9,2,0,3,0 best_mixed=973,189,7,0,1,3,1
+L=5 words=243 weighted_violations=0 mixed_weighted_violations=0 best_all=93933,2187,1323,3,2,7,0 best_mixed=33777,3087,243,5,0,2,3
+L=7 words=2187 weighted_violations=0 mixed_weighted_violations=0 best_all=3333393,6561,567,4,1,8,0 best_mixed=3337733,11907,343,0,3,5,2
+L=9 words=19683 weighted_violations=0 mixed_weighted_violations=0 best_all=379337337,750141,6561,8,0,7,3 best_mixed=379337337,750141,6561,8,0,7,3
+L=11 words=177147 weighted_violations=0 mixed_weighted_violations=0 best_all=39799373733,60761421,321489,8,2,11,3 best_mixed=39799373733,60761421,321489,8,2,11,3
+L=13 words=1594323 weighted_violations=0 mixed_weighted_violations=0 best_all=3393377799399,4921675101,234365481,14,2,15,3 best_mixed=3393377799399,4921675101,234365481,14,2,15,3

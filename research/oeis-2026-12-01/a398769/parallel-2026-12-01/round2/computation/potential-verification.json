@@ -1,0 +1,22 @@
+[
+  {
+    "certificate": "certificate-three-nine-3pow11.json",
+    "status": "independently_verified_exact_global_minimum_for_fixed_modulus",
+    "modulus": 177147,
+    "minimum_product": "3486784401",
+    "witness": "9933999333399",
+    "listed_potential_states": 15258,
+    "edge_inequalities_checked": 30516,
+    "scope": "All lengths in the stated language for this fixed modulus; not A398769."
+  },
+  {
+    "certificate": "certificate-mixed-3pow6-7.json",
+    "status": "independently_verified_exact_global_minimum_for_fixed_modulus",
+    "modulus": 5103,
+    "minimum_product": "20253807",
+    "witness": "733979799",
+    "listed_potential_states": 11165,
+    "edge_inequalities_checked": 33495,
+    "scope": "All lengths in the stated language for this fixed modulus; not A398769."
+  }
+]

@@ -1,0 +1,108 @@
+[
+  {
+    "profile": {
+      "label": "L25-b0-d0-seed20263701-full5",
+      "length": 25,
+      "fives": 0,
+      "nines": 0,
+      "sevens": 6,
+      "seed": 20263701,
+      "fixed": {},
+      "modulus_kind": "PS",
+      "full_five_suffix": true,
+      "forced_suffix_length": 0
+    },
+    "status": "lower_bound_insufficient",
+    "n_variables": 25,
+    "target_squared_norm": 61,
+    "minimum_gram_schmidt_squared_norm": "29853159095354354218669728/1287333790011158103937685",
+    "certificate": null,
+    "seconds": 0.17322898899874417,
+    "limitation": "Only this fixed count and fixed-position profile; not all words of this length."
+  },
+  {
+    "profile": {
+      "label": "L25-b2-d0-seed20263721-full5",
+      "length": 25,
+      "fives": 2,
+      "nines": 0,
+      "sevens": 5,
+      "seed": 20263721,
+      "fixed": {
+        "0": 5,
+        "1": 7,
+        "9": 5
+      },
+      "modulus_kind": "PS",
+      "full_five_suffix": true,
+      "forced_suffix_length": 2
+    },
+    "status": "lower_bound_insufficient",
+    "n_variables": 22,
+    "target_squared_norm": 47,
+    "minimum_gram_schmidt_squared_norm": "567316804625825071422978/15000420582136413027397",
+    "certificate": null,
+    "seconds": 0.09471733799909998,
+    "limitation": "Only this fixed count and fixed-position profile; not all words of this length."
+  },
+  {
+    "profile": {
+      "label": "L25-b3-d3-seed20263734-full5",
+      "length": 25,
+      "fives": 3,
+      "nines": 3,
+      "sevens": 9,
+      "seed": 20263734,
+      "fixed": {
+        "0": 5,
+        "1": 7,
+        "2": 3,
+        "3": 9,
+        "6": 9,
+        "14": 5,
+        "16": 9,
+        "20": 5
+      },
+      "modulus_kind": "PS",
+      "full_five_suffix": true,
+      "forced_suffix_length": 4
+    },
+    "status": "exact_certificate_created_pending_independent_check",
+    "n_variables": 17,
+    "target_squared_norm": 42,
+    "minimum_gram_schmidt_squared_norm": "2934489099093830661407710867/17503148177390633318149653",
+    "certificate": "certificate-L25-b3-d3-seed20263734-full5.json",
+    "seconds": 0.04685356099980709,
+    "limitation": "Only this fixed count and fixed-position profile; not all words of this length."
+  },
+  {
+    "profile": {
+      "label": "L25-b4-d2-seed20263743-full5",
+      "length": 25,
+      "fives": 4,
+      "nines": 2,
+      "sevens": 10,
+      "seed": 20263743,
+      "fixed": {
+        "0": 5,
+        "1": 7,
+        "2": 3,
+        "3": 9,
+        "4": 5,
+        "8": 9,
+        "20": 5,
+        "22": 5
+      },
+      "modulus_kind": "PS",
+      "full_five_suffix": true,
+      "forced_suffix_length": 5
+    },
+    "status": "exact_certificate_created_pending_independent_check",
+    "n_variables": 17,
+    "target_squared_norm": 42,
+    "minimum_gram_schmidt_squared_norm": "22921941987546000731535/113250700009751377543",
+    "certificate": "certificate-L25-b4-d2-seed20263743-full5.json",
+    "seconds": 0.045124243000827846,
+    "limitation": "Only this fixed count and fixed-position profile; not all words of this length."
+  }
+]

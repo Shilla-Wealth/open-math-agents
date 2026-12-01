@@ -1,0 +1,57 @@
+{
+  "scope": "round-two independent verification artifacts; original conjecture remains unresolved",
+  "files": {
+    "sparse_effective_edges.md": {
+      "sha256": "ab3549fd69f3605f7d44cbfd6cefe61ffce0dad9939b1cd97ce9ee08fe0e1eb5",
+      "bytes": 6372
+    },
+    "sparse_edge_certificates.py": {
+      "sha256": "bf7a15110c1fbe40cc0154e55e9c8974c3f6acde9b498bc5f20e96c9940be9b0",
+      "bytes": 6166
+    },
+    "verify_sparse_edges.py": {
+      "sha256": "990abf9fa49259014748941642d84aae8c9d2ad8af7a3c752f3370fa14d3c93a",
+      "bytes": 5557
+    },
+    "sparse-edge-certificates.json": {
+      "sha256": "35d0fdc23dfd472869f4e00247aa3d37095712c0202c56ed914036e68f455988",
+      "bytes": 2088974
+    },
+    "sparse-edge-independent-audit.json": {
+      "sha256": "b8dd623f9dbba9eeb52b4efd5ed654dcb6f17d9031c79498575cf72987a34c7a",
+      "bytes": 667
+    },
+    "audit_other_certificates.py": {
+      "sha256": "b7264c87619d64d3a36fa4d0e3ed341682e14729696d5663af41d948b1f7262f",
+      "bytes": 8365
+    },
+    "other-certificates-audit.json": {
+      "sha256": "5e00f7815806a4ef0ba92d7ce05e0fcef6797d89cc0f6ec70edf814805a8ac1e",
+      "bytes": 1710
+    },
+    "EdgeNineCertificates.lean": {
+      "sha256": "eec5472a889f2f0d45beb5df6ddf9e3973545579a15d9af3edc4a5d9e3319272",
+      "bytes": 3020
+    },
+    "CentralCertificates.lean": {
+      "sha256": "e309674c886abddbd2c96c67cecf853d28e04d61f393cfd301c2d06644af407c",
+      "bytes": 6563
+    },
+    "check_round2_formal.py": {
+      "sha256": "f538d61c9472db369256abdaeee32b39cbb2169aa278edbe5a9e9d9c9317c637",
+      "bytes": 5096
+    },
+    "round2-formal-audit.json": {
+      "sha256": "73859916735155e06160faa28868c27fe0d29994093b93ef0692596fdf49a843",
+      "bytes": 2567
+    },
+    "human_review.md": {
+      "sha256": "7ea875f6c1bf02584b5407c7b1200aff14692ae6d6db6b70196a42dfc0d81279",
+      "bytes": 5094
+    },
+    "README.md": {
+      "sha256": "05a2b94ea14e85637b611820b2929fd1cc256a17f10e0eb93681ea6e9813705a",
+      "bytes": 3924
+    }
+  }
+}

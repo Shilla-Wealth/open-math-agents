@@ -1,0 +1,17 @@
+{
+  "status": "independently_verified_exact_arithmetic",
+  "certificate_sha256": "35d0fdc23dfd472869f4e00247aa3d37095712c0202c56ed914036e68f455988",
+  "max_offset": 10000,
+  "family_count": 6667,
+  "small_pair_checks": 65,
+  "greatest_candidate_valuation": 31,
+  "exclusion_counts": {
+    "candidate_at_or_above_analytic_bound": 5262,
+    "candidate_outside_parameter_domain": 134,
+    "constant_divisible_by_49": 238,
+    "fails_higher_required_precision": 1033
+  },
+  "scope": "odd L; 0<j<L; sparse divisibility; j<=cap or L-j<=cap",
+  "analytic_bound": "human derivation from Chim (2025), Theorem 2.1; not Lean-formalized",
+  "complete_conjecture_proved": false
+}

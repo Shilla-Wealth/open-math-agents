@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "restoration": "python restore_large_artifacts.py",
+  "note": "Lossless original certificate bytes; all original audit hashes remain valid.",
+  "artifacts": [
+    {
+      "path": "round2/computation/certificate-mixed-3pow6-7.json",
+      "bytes": 190270,
+      "sha256": "6196485e29821c8bd445a2fab2be66f2b68d5c44acfd11105810f92081f8a554",
+      "encoding": "concatenated xz parts",
+      "parts": [
+        {
+          "path": "large_artifacts/6196485e29821c8b.00.xzpart",
+          "bytes": 31628,
+          "sha256": "0f5a4b9ca037284b9a4980e0722895b916d4a4312641272f5515652682273214"
+        }
+      ]
+    },
+    {
+      "path": "round2/computation/certificate-pareto-7-4.json",
+      "bytes": 184341,
+      "sha256": "5c317d96252127b423e62a1fc88034e7773fa36505ca06a6095aebfe16930fa4",
+      "encoding": "concatenated xz parts",
+      "parts": [
+        {
+          "path": "large_artifacts/5c317d96252127b4.00.xzpart",
+          "bytes": 13968,
+          "sha256": "7139039ce1cf8a4f6f962fde18ff7ac94a403ebaef2c28c25df4bf56806aae93"
+        }
+      ]
+    },
+    {
+      "path": "round2/computation/certificate-three-nine-3pow11.json",
+      "bytes": 322548,
+      "sha256": "96be6ef81fdf9605b4678ea35f657772cafec6379cafa72c9fe3dae194e4ad2d",
+      "encoding": "concatenated xz parts",
+      "parts": [
+        {
+          "path": "large_artifacts/96be6ef81fdf9605.00.xzpart",
+          "bytes": 41796,
+          "sha256": "e0a9118b1fb78b4c60f1998ce0d8361d2dd1da4d7d4d57a786292c3d2c4dc371"
+        }
+      ]
+    },
+    {
+      "path": "round2/verification/sparse-edge-certificates.json",
+      "bytes": 2088974,
+      "sha256": "35d0fdc23dfd472869f4e00247aa3d37095712c0202c56ed914036e68f455988",
+      "encoding": "concatenated xz parts",
+      "parts": [
+        {
+          "path": "large_artifacts/35d0fdc23dfd4728.00.xzpart",
+          "bytes": 48000,
+          "sha256": "323a6a9f9d980e47b7a61dd3272f0d5d7afea323b72f18dffe1b21ae027689fc"
+        },
+        {
+          "path": "large_artifacts/35d0fdc23dfd4728.01.xzpart",
+          "bytes": 48000,
+          "sha256": "8808fd112528ce00300a67cb9694b40697ddf122795f720be64e81ad1ab724cd"
+        },
+        {
+          "path": "large_artifacts/35d0fdc23dfd4728.02.xzpart",
+          "bytes": 48000,
+          "sha256": "3640b87e606537cba15d2a89c89bc7251c5cd0008d944f6aba4febd6497313f6"
+        },
+        {
+          "path": "large_artifacts/35d0fdc23dfd4728.03.xzpart",
+          "bytes": 48000,
+          "sha256": "3d174e5638fcc5a2f73931a4a56e69b4c9138e08c3041d562df3ba8347b4ccd7"
+        },
+        {
+          "path": "large_artifacts/35d0fdc23dfd4728.04.xzpart",
+          "bytes": 23540,
+          "sha256": "8818aa9d2138d4be83912fcaa81a71097d360c99fe947e348cfa076bdf751315"
+        }
+      ]
+    }
+  ]
+}

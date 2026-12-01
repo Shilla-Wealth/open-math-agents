@@ -1,0 +1,10 @@
+{
+  "review": "bounded_runs_review.md",
+  "review_date_utc": "2026-12-01",
+  "files": {
+    "bounded_runs.md": "aac951ed4a83cb0dcab3aee64ba969a9911268740539b8b536ab930ce1c45b12",
+    "check_run_expansion.py": "12df8392d024d0815bb18fa5b6fa0e7090651421ee664574cea046f0229c7198",
+    "run-expansion-results.json": "32fdd007c2605da7af1c03d9553bfdc305fa84db3c0dac0b0f0f17c92ae9122f"
+  },
+  "finding": "Approved as an ineffective human finiteness proof, not a Lean proof or solution to A398769."
+}

@@ -1,0 +1,18 @@
+EdgeNineCertificates.lean
+'A398769.RoundTwo.ten_order_mod_three_pow_thirty_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundTwo.trailing_nine_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundTwo.leading_nine_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundTwo.trailing_nine_modular_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundTwo.leading_nine_modular_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EXIT 0
+CentralCertificates.lean
+'A398769.RoundTwo.central_nine_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundTwo.central_nine_modular_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundTwo.central_nine_required_precision_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundTwo.ten_order_mod_seven_pow_twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundTwo.central_five_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundTwo.central_five_modular_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundTwo.central_five_required_precision_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EXIT 0

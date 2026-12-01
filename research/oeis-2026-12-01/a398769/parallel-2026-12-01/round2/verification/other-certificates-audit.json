@@ -1,0 +1,34 @@
+{
+  "central_nine": {
+    "status": "independently_verified",
+    "root": 4563644819482524,
+    "small_words_checked": 16,
+    "lift_trace_steps_checked": 34,
+    "certificate_sha256": "f49e43fa44161517c18c8be2f29ad26a4dd63d9f7cfb85d4e509df763bc24a29",
+    "source_sha256": "bfab221d8ad138f0c08f4b90015ae068d4c5cc2737b1967f45c618978e3e571f",
+    "proof_sha256": "73cd9a989472b72dc94d96943b079c10828c6f3be926cb5385419b3d1e5eaaec",
+    "analytic_boundary": "Chim Theorem 2.1 specialization reviewed; not Lean-formalized"
+  },
+  "edge_nine": {
+    "status": "independently_verified",
+    "roots_checked": 2002,
+    "minimum_root": 581119527573692543601516,
+    "small_words_checked": 1652,
+    "certificate_sha256": "68c6e3e984419ed4fd37e242713a02fbf49cbb64902345308b92a47d02fd2ab0",
+    "source_sha256": "a5cc83c0f4f5b5676d9490cd479e3f203ddd3c018246a51841aaf25994fa5261",
+    "proof_sha256": "9ee66c252c8f5626429860b77e60b40334680893a43095526ef46ab5ce178f3b",
+    "analytic_boundary": "Bugeaud Theorem 2.3 (Yu) specialization reviewed; not Lean-formalized"
+  },
+  "central_five": {
+    "status": "independently_verified",
+    "root": 15007579780622412309,
+    "small_words_checked": 11,
+    "lift_trace_steps_checked": 23,
+    "certificate_sha256": "69cc0d04f119f97416be75c53c663e6ef8903213116fc12f4745dc3991b137d1",
+    "source_sha256": "f3affd8da9b3ae52469a3f630354b50f57c8e5afc6ce10c0efea6f35c3ad1517",
+    "proof_sha256": "39210ff6271e0f4ac99ec72a103a4959151e7d691cab2921b8f9c165cc7aae02",
+    "analytic_boundary": "Chim Theorem 2.1 specialization reviewed; not Lean-formalized"
+  },
+  "auditor_sha256": "b7264c87619d64d3a36fa4d0e3ed341682e14729696d5663af41d948b1f7262f",
+  "original_target_proved": false
+}

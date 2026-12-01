@@ -1,0 +1,158 @@
+{
+  "fixed_cost": [
+    {
+      "cost": 9,
+      "words": 19,
+      "exact_maximum_v3": 4,
+      "full_independent_histogram_checked": true,
+      "inequality_violations": 0,
+      "witnesses": [
+        {
+          "word": "3333393",
+          "product": "6561",
+          "sum": 27,
+          "v3": 4,
+          "product_divides": false,
+          "canonical_counterexample": false
+        },
+        {
+          "word": "3393333",
+          "product": "6561",
+          "sum": 27,
+          "v3": 4,
+          "product_divides": false,
+          "canonical_counterexample": false
+        },
+        {
+          "word": "33939",
+          "product": "2187",
+          "sum": 27,
+          "v3": 4,
+          "product_divides": false,
+          "canonical_counterexample": false
+        },
+        {
+          "word": "39933",
+          "product": "2187",
+          "sum": 27,
+          "v3": 4,
+          "product_divides": false,
+          "canonical_counterexample": false
+        },
+        {
+          "word": "93393",
+          "product": "2187",
+          "sum": 27,
+          "v3": 4,
+          "product_divides": false,
+          "canonical_counterexample": false
+        }
+      ]
+    },
+    {
+      "cost": 18,
+      "words": 595,
+      "exact_maximum_v3": 9,
+      "full_independent_histogram_checked": true,
+      "inequality_violations": 0,
+      "witnesses": [
+        {
+          "word": "333933333993",
+          "product": "14348907",
+          "sum": 54,
+          "v3": 9,
+          "product_divides": false,
+          "canonical_counterexample": false
+        },
+        {
+          "word": "933339339333",
+          "product": "14348907",
+          "sum": 54,
+          "v3": 9,
+          "product_divides": false,
+          "canonical_counterexample": false
+        }
+      ]
+    },
+    {
+      "cost": 27,
+      "words": 18560,
+      "exact_maximum_v3": 13,
+      "full_independent_histogram_checked": true,
+      "inequality_violations": 0,
+      "witnesses": [
+        {
+          "word": "939333333333333393333",
+          "product": "282429536481",
+          "sum": 81,
+          "v3": 13,
+          "product_divides": false,
+          "canonical_counterexample": false
+        }
+      ]
+    },
+    {
+      "cost": 36,
+      "words": 578949,
+      "exact_maximum_v3": 15,
+      "full_independent_histogram_checked": true,
+      "inequality_violations": 0,
+      "witnesses": [
+        {
+          "word": "3333333933333333393399333333",
+          "product": "1853020188851841",
+          "sum": 108,
+          "v3": 15,
+          "product_divides": false,
+          "canonical_counterexample": false
+        },
+        {
+          "word": "39999333333333333333333933",
+          "product": "617673396283947",
+          "sum": 108,
+          "v3": 15,
+          "product_divides": false,
+          "canonical_counterexample": false
+        },
+        {
+          "word": "93393399393393393933",
+          "product": "22876792454961",
+          "sum": 108,
+          "v3": 15,
+          "product_divides": false,
+          "canonical_counterexample": false
+        }
+      ]
+    },
+    {
+      "cost": 45,
+      "words": 18059374,
+      "exact_maximum_v3": 18,
+      "full_independent_histogram_checked": false,
+      "inequality_violations": 0,
+      "witnesses": [
+        {
+          "word": "999933333333333339333999339",
+          "product": "150094635296999121",
+          "sum": 135,
+          "v3": 18,
+          "product_divides": false,
+          "canonical_counterexample": false
+        }
+      ]
+    }
+  ],
+  "failed_weighted_claim": {
+    "proposed_false_claim": "For every {3,7,9} word, its {3,7}-part is at most its digit product.",
+    "word": "33933333",
+    "length": 8,
+    "product": 19683,
+    "v3": 1,
+    "v7": 5,
+    "smooth_part": 50421,
+    "product_divides": false,
+    "canonical_counterexample": false,
+    "limitation": "Even length and no digit 7; this does not refute an odd-length or mixed-word version."
+  },
+  "scope": "Exact finite-cost evidence, not an unrestricted valuation inequality or A398769 proof."
+}

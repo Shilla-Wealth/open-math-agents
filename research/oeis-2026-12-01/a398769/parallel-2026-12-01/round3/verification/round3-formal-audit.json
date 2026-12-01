@@ -1,0 +1,23 @@
+{
+  "status": "unrestricted_sparse_congruence_reductions_kernel_checked",
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "source_sha256": "d150f8737e25401492562e7ca834800474bc4455530af208f839c7e48c509d1e",
+  "checker_sha256": "89b6f679719fc7bffa15513f340f8495d533f2c0b7c6e9523f0076748176f555",
+  "canonical_sha256_verified": "54c1921a4b2ef85893ea2779816cb83c4a0b9107ed1cb8406e1df34141be51d0",
+  "theorem_axioms": {
+    "A398769.RoundThree.sparse_mod_forty_nine_classes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundThree.sparse_position_not_dvd_seven": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "original_target_proved": false,
+  "analytic_degree_bound_formalized": false,
+  "coprime_lifting_construction_formalized": false
+}

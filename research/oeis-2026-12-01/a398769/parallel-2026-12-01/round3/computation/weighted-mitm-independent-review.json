@@ -1,0 +1,184 @@
+{
+  "status": "algorithm_and_bounds_reviewed_small_cases_independently_verified",
+  "reviewed_file_sha256": {
+    "weighted_mitm.cpp": "dc4f6a7b5971e6b2fc1cf7824e753c3f06bf0779985fe8b7c8df3e96e1c9b3fd",
+    "weighted_mitm_small_checks.json": "0c27b50f548a08c53cabbbc952716c7a589c1cd6350b8e4788c69d181579c2a2",
+    "weighted_mitm_cost9.json": "b4ec40e48b6dc71f06556cbd7a47e5d5b2c120eff640b6a64102254ffe2b7cbe",
+    "weighted_mitm_cost18.json": "e7ca2d8cc692da0db1cd7cb351bb1cd6a88cd68e22864d7e10202250aa8975f0",
+    "weighted_mitm_cost27.json": "cc88f6c7e9657fb12949af9b040363caed29dc1a4378b115da2eb8a07af7081f",
+    "weighted_mitm_cost36.json": "675bb2f6d91bc9800de88f00485d4f0e5639f2bce905e12b6d6a4a990d496fdc",
+    "weighted_mitm_cost45.json": "5a0eac0c535e7e343555a151eac563de72c9fc10352a9a6f752bbf15e13cf0b9",
+    "weighted_mitm_cost54.json": "d987b315b13574bf3f3cbec92894a46c2f92aafb561007ae9133381a4c3e6a8e",
+    "weighted_mitm_cost63.json": "b5b7e3de4f8d965e3dcfc383c0832a3e702e6b284199cbd05906ddae4acbee65",
+    "weighted_mitm_cost72.json": "22724eb3d734a4d0d7dbb244f51bc47116b24583ca0b34ca5cccd95dededeaa6",
+    "weighted_mitm_cost81.json": "e90e3a709e59220d853202a6b51025ccfe402e4e7c020b7afef22e6bd9574d94"
+  },
+  "small_checks": [
+    {
+      "cost": 9,
+      "precision": 1,
+      "independent_word_count": 19,
+      "independent_hit_count": 19,
+      "reported_witnesses": 12
+    },
+    {
+      "cost": 9,
+      "precision": 2,
+      "independent_word_count": 19,
+      "independent_hit_count": 19,
+      "reported_witnesses": 12
+    },
+    {
+      "cost": 9,
+      "precision": 3,
+      "independent_word_count": 19,
+      "independent_hit_count": 5,
+      "reported_witnesses": 5
+    },
+    {
+      "cost": 9,
+      "precision": 4,
+      "independent_word_count": 19,
+      "independent_hit_count": 0,
+      "reported_witnesses": 0
+    },
+    {
+      "cost": 9,
+      "precision": 5,
+      "independent_word_count": 19,
+      "independent_hit_count": 0,
+      "reported_witnesses": 0
+    },
+    {
+      "cost": 9,
+      "precision": 6,
+      "independent_word_count": 19,
+      "independent_hit_count": 0,
+      "reported_witnesses": 0
+    },
+    {
+      "cost": 9,
+      "precision": 7,
+      "independent_word_count": 19,
+      "independent_hit_count": 0,
+      "reported_witnesses": 0
+    },
+    {
+      "cost": 18,
+      "precision": 1,
+      "independent_word_count": 595,
+      "independent_hit_count": 595,
+      "reported_witnesses": 20
+    },
+    {
+      "cost": 18,
+      "precision": 2,
+      "independent_word_count": 595,
+      "independent_hit_count": 595,
+      "reported_witnesses": 20
+    },
+    {
+      "cost": 18,
+      "precision": 3,
+      "independent_word_count": 595,
+      "independent_hit_count": 194,
+      "reported_witnesses": 20
+    },
+    {
+      "cost": 18,
+      "precision": 4,
+      "independent_word_count": 595,
+      "independent_hit_count": 66,
+      "reported_witnesses": 20
+    },
+    {
+      "cost": 18,
+      "precision": 5,
+      "independent_word_count": 595,
+      "independent_hit_count": 19,
+      "reported_witnesses": 18
+    },
+    {
+      "cost": 18,
+      "precision": 6,
+      "independent_word_count": 595,
+      "independent_hit_count": 8,
+      "reported_witnesses": 8
+    },
+    {
+      "cost": 18,
+      "precision": 7,
+      "independent_word_count": 595,
+      "independent_hit_count": 5,
+      "reported_witnesses": 5
+    }
+  ],
+  "large_metadata_checks": [
+    {
+      "cost": 9,
+      "represented_words": 19,
+      "precision": 5,
+      "metadata_verified": true,
+      "full_large_search_repeated": false
+    },
+    {
+      "cost": 18,
+      "represented_words": 595,
+      "precision": 9,
+      "metadata_verified": true,
+      "full_large_search_repeated": false
+    },
+    {
+      "cost": 27,
+      "represented_words": 18560,
+      "precision": 14,
+      "metadata_verified": true,
+      "full_large_search_repeated": false
+    },
+    {
+      "cost": 36,
+      "represented_words": 578949,
+      "precision": 18,
+      "metadata_verified": true,
+      "full_large_search_repeated": false
+    },
+    {
+      "cost": 45,
+      "represented_words": 18059374,
+      "precision": 23,
+      "metadata_verified": true,
+      "full_large_search_repeated": false
+    },
+    {
+      "cost": 54,
+      "represented_words": 563332848,
+      "precision": 27,
+      "metadata_verified": true,
+      "full_large_search_repeated": false
+    },
+    {
+      "cost": 63,
+      "represented_words": 17572253481,
+      "precision": 32,
+      "metadata_verified": true,
+      "full_large_search_repeated": false
+    },
+    {
+      "cost": 72,
+      "represented_words": 548137914373,
+      "precision": 36,
+      "metadata_verified": true,
+      "full_large_search_repeated": false
+    },
+    {
+      "cost": 81,
+      "represented_words": 17098272199297,
+      "precision": 41,
+      "metadata_verified": true,
+      "full_large_search_repeated": false
+    }
+  ],
+  "maximum_initial_product_bound": "36472996377170786403000000000000000",
+  "uint128_limit": "340282366920938463463374607431768211456",
+  "limitation": "No second full production run; no unrestricted valuation inequality or A398769 proof."
+}

@@ -1,0 +1,59 @@
+{
+  "scope": "finite challenge to broader all-odd-decimal-digit conjecture; not a proof",
+  "digits": [
+    1,
+    3,
+    5,
+    7,
+    9
+  ],
+  "enumeration_modulus": 205891132094649,
+  "independent_maximizer_and_count_checks": true,
+  "results": [
+    {
+      "weight": 9,
+      "count": 34,
+      "max_valuation": 4,
+      "maximizer": "51111",
+      "maximizer_unit_quotient": "631",
+      "violation_threshold": 5,
+      "violations": 0
+    },
+    {
+      "weight": 18,
+      "count": 2492,
+      "max_valuation": 8,
+      "maximizer": "1111111911",
+      "maximizer_unit_quotient": "169351",
+      "violation_threshold": 9,
+      "violations": 0
+    },
+    {
+      "weight": 27,
+      "count": 183088,
+      "max_valuation": 12,
+      "maximizer": "131133115111131",
+      "maximizer_unit_quotient": "246750091",
+      "violation_threshold": 14,
+      "violations": 0
+    },
+    {
+      "weight": 36,
+      "count": 13451672,
+      "max_valuation": 17,
+      "maximizer": "111117117131111115",
+      "maximizer_unit_quotient": "860438105",
+      "violation_threshold": 18,
+      "violations": 0
+    },
+    {
+      "weight": 45,
+      "count": 988309189,
+      "max_valuation": 20,
+      "maximizer": "1113173113353131331",
+      "maximizer_unit_quotient": "319254931",
+      "violation_threshold": 23,
+      "violations": 0
+    }
+  ]
+}

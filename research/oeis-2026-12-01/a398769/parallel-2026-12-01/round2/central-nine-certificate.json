@@ -1,0 +1,286 @@
+{
+  "status": "exact modular and finite arithmetic certificate",
+  "family": "j threes, one central nine, j threes; j>=1",
+  "analytic_bound_exclusive": 100000000000000,
+  "analytic_source": "Chim (2025), Theorem 2.1; human derivation in central_nine.md",
+  "precision": 36,
+  "modulus": 150094635296999121,
+  "order": 16677181699666569,
+  "order_residue": 1,
+  "proper_divisor_order_residue": 50031545098999708,
+  "least_root": 4563644819482524,
+  "polynomial_at_root_residue": 0,
+  "lifts": [
+    {
+      "precision": 3,
+      "least_root": 0,
+      "period": 3
+    },
+    {
+      "precision": 4,
+      "least_root": 3,
+      "period": 9
+    },
+    {
+      "precision": 5,
+      "least_root": 12,
+      "period": 27
+    },
+    {
+      "precision": 6,
+      "least_root": 39,
+      "period": 81
+    },
+    {
+      "precision": 7,
+      "least_root": 39,
+      "period": 243
+    },
+    {
+      "precision": 8,
+      "least_root": 282,
+      "period": 729
+    },
+    {
+      "precision": 9,
+      "least_root": 1011,
+      "period": 2187
+    },
+    {
+      "precision": 10,
+      "least_root": 5385,
+      "period": 6561
+    },
+    {
+      "precision": 11,
+      "least_root": 5385,
+      "period": 19683
+    },
+    {
+      "precision": 12,
+      "least_root": 25068,
+      "period": 59049
+    },
+    {
+      "precision": 13,
+      "least_root": 84117,
+      "period": 177147
+    },
+    {
+      "precision": 14,
+      "least_root": 261264,
+      "period": 531441
+    },
+    {
+      "precision": 15,
+      "least_root": 1324146,
+      "period": 1594323
+    },
+    {
+      "precision": 16,
+      "least_root": 1324146,
+      "period": 4782969
+    },
+    {
+      "precision": 17,
+      "least_root": 1324146,
+      "period": 14348907
+    },
+    {
+      "precision": 18,
+      "least_root": 30021960,
+      "period": 43046721
+    },
+    {
+      "precision": 19,
+      "least_root": 116115402,
+      "period": 129140163
+    },
+    {
+      "precision": 20,
+      "least_root": 374395728,
+      "period": 387420489
+    },
+    {
+      "precision": 21,
+      "least_root": 761816217,
+      "period": 1162261467
+    },
+    {
+      "precision": 22,
+      "least_root": 1924077684,
+      "period": 3486784401
+    },
+    {
+      "precision": 23,
+      "least_root": 1924077684,
+      "period": 10460353203
+    },
+    {
+      "precision": 24,
+      "least_root": 22844784090,
+      "period": 31381059609
+    },
+    {
+      "precision": 25,
+      "least_root": 54225843699,
+      "period": 94143178827
+    },
+    {
+      "precision": 26,
+      "least_root": 148369022526,
+      "period": 282429536481
+    },
+    {
+      "precision": 27,
+      "least_root": 148369022526,
+      "period": 847288609443
+    },
+    {
+      "precision": 28,
+      "least_root": 995657631969,
+      "period": 2541865828329
+    },
+    {
+      "precision": 29,
+      "least_root": 3537523460298,
+      "period": 7625597484987
+    },
+    {
+      "precision": 30,
+      "least_root": 11163120945285,
+      "period": 22876792454961
+    },
+    {
+      "precision": 31,
+      "least_root": 34039913400246,
+      "period": 68630377364883
+    },
+    {
+      "precision": 32,
+      "least_root": 34039913400246,
+      "period": 205891132094649
+    },
+    {
+      "precision": 33,
+      "least_root": 239931045494895,
+      "period": 617673396283947
+    },
+    {
+      "precision": 34,
+      "least_root": 857604441778842,
+      "period": 1853020188851841
+    },
+    {
+      "precision": 35,
+      "least_root": 4563644819482524,
+      "period": 5559060566555523
+    },
+    {
+      "precision": 36,
+      "least_root": 4563644819482524,
+      "period": 16677181699666569
+    }
+  ],
+  "small_checks": [
+    {
+      "j": 1,
+      "N": "393",
+      "P": "81",
+      "N_mod_P": 69
+    },
+    {
+      "j": 2,
+      "N": "33933",
+      "P": "729",
+      "N_mod_P": 399
+    },
+    {
+      "j": 3,
+      "N": "3339333",
+      "P": "6561",
+      "N_mod_P": 6345
+    },
+    {
+      "j": 4,
+      "N": "333393333",
+      "P": "59049",
+      "N_mod_P": 2679
+    },
+    {
+      "j": 5,
+      "N": "33333933333",
+      "P": "531441",
+      "N_mod_P": 359490
+    },
+    {
+      "j": 6,
+      "N": "3333339333333",
+      "P": "4782969",
+      "N_mod_P": 2143791
+    },
+    {
+      "j": 7,
+      "N": "333333393333333",
+      "P": "43046721",
+      "N_mod_P": 33101808
+    },
+    {
+      "j": 8,
+      "N": "33333333933333333",
+      "P": "387420489",
+      "N_mod_P": 105563604
+    },
+    {
+      "j": 9,
+      "N": "3333333339333333333",
+      "P": "3486784401",
+      "N_mod_P": 1109716668
+    },
+    {
+      "j": 10,
+      "N": "333333333393333333333",
+      "P": "31381059609",
+      "N_mod_P": 10306501359
+    },
+    {
+      "j": 11,
+      "N": "33333333333933333333333",
+      "P": "282429536481",
+      "N_mod_P": 243665898456
+    },
+    {
+      "j": 12,
+      "N": "3333333333339333333333333",
+      "P": "2541865828329",
+      "N_mod_P": 1151409322062
+    },
+    {
+      "j": 13,
+      "N": "333333333333393333333333333",
+      "P": "22876792454961",
+      "N_mod_P": 4716257193834
+    },
+    {
+      "j": 14,
+      "N": "33333333333333933333333333333",
+      "P": "205891132094649",
+      "N_mod_P": 127396851929814
+    },
+    {
+      "j": 15,
+      "N": "3333333333333339333333333333333",
+      "P": "1853020188851841",
+      "N_mod_P": 535585008195180
+    },
+    {
+      "j": 16,
+      "N": "333333333333333393333333333333333",
+      "P": "16677181699666569",
+      "N_mod_P": 2755830676404057
+    }
+  ],
+  "lean_formalized": false,
+  "original_target_proved": false,
+  "generator_sha256": "bfab221d8ad138f0c08f4b90015ae068d4c5cc2737b1967f45c618978e3e571f"
+}

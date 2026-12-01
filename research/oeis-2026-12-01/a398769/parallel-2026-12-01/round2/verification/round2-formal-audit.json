@@ -1,0 +1,85 @@
+{
+  "status": "bounded modular exclusions kernel-checked",
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sources": [
+    {
+      "source": "EdgeNineCertificates.lean",
+      "sha256": "eec5472a889f2f0d45beb5df6ddf9e3973545579a15d9af3edc4a5d9e3319272",
+      "exit_code": 0
+    },
+    {
+      "source": "CentralCertificates.lean",
+      "sha256": "e309674c886abddbd2c96c67cecf853d28e04d61f393cfd301c2d06644af407c",
+      "exit_code": 0
+    }
+  ],
+  "checker_sha256": "f538d61c9472db369256abdaeee32b39cbb2169aa278edbe5a9e9d9c9317c637",
+  "canonical_sha256_verified": "54c1921a4b2ef85893ea2779816cb83c4a0b9107ed1cb8406e1df34141be51d0",
+  "theorem_axioms": {
+    "A398769.RoundTwo.ten_order_mod_three_pow_thirty_six": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundTwo.trailing_nine_root": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundTwo.leading_nine_root": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundTwo.trailing_nine_modular_exclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundTwo.leading_nine_modular_exclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundTwo.central_nine_root": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundTwo.central_nine_modular_exclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundTwo.central_nine_required_precision_exclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundTwo.ten_order_mod_seven_pow_twenty_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundTwo.central_five_root": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundTwo.central_five_modular_exclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundTwo.central_five_required_precision_exclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "source_imports_original_target": false,
+  "analytic_logarithm_bound_formalized": false,
+  "original_target_proved": false,
+  "scope": "endpoint congruences below 10^15; central-9 required precision for 1<=j<10^14; central-5 required precision for 1<=j<10^16"
+}
