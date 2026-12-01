@@ -1,0 +1,11 @@
+{
+  "old_limit": 5001,
+  "additional_indices": [
+    6077
+  ],
+  "normalization": "a6077=1",
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "seconds": 0.3013896769989515,
+  "warning": "Numerical infeasibility alone is not an exact certificate."
+}

@@ -1,0 +1,103 @@
+{
+  "status": "Independent arithmetic audit passed; all-parameter proof accepted with its stated guard",
+  "modular_residues": {
+    "2^14 modulo 43": 1,
+    "20^14 modulo 43": 36,
+    "2^9 modulo 19": 18,
+    "11^9 modulo 19": 1
+  },
+  "declared_parameters": [
+    {
+      "r": 3,
+      "top_alias_interval": [
+        32,
+        35
+      ],
+      "adjacent_gcds": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "middle_source_count_checked": 1,
+      "all_integer_inequalities_passed": true
+    },
+    {
+      "r": 7,
+      "top_alias_interval": [
+        571,
+        575
+      ],
+      "adjacent_gcds": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "middle_source_count_checked": 5,
+      "all_integer_inequalities_passed": true
+    },
+    {
+      "r": 11,
+      "top_alias_interval": [
+        9211,
+        9215
+      ],
+      "adjacent_gcds": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "middle_source_count_checked": 9,
+      "all_integer_inequalities_passed": true
+    },
+    {
+      "r": 15,
+      "top_alias_interval": [
+        147451,
+        147455
+      ],
+      "adjacent_gcds": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "middle_source_count_checked": 13,
+      "all_integer_inequalities_passed": true
+    },
+    {
+      "r": 19,
+      "top_alias_interval": [
+        2359291,
+        2359295
+      ],
+      "adjacent_gcds": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "middle_source_count_checked": 17,
+      "all_integer_inequalities_passed": true
+    },
+    {
+      "r": 43,
+      "top_alias_interval": [
+        39582418599931,
+        39582418599935
+      ],
+      "adjacent_gcds": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "middle_source_count_checked": 41,
+      "all_integer_inequalities_passed": true
+    }
+  ],
+  "full_original_valuation_at_r43_claimed": false,
+  "failures": []
+}

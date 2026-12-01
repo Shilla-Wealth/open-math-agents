@@ -1,0 +1,1525 @@
+{
+  "status": "Exact all-band identity audits and auxiliary bridge counterexamples; A277439 remains unsolved",
+  "original_conjecture_interval_extended": false,
+  "declared_cases": [
+    {
+      "n": 18258,
+      "p": 37,
+      "M": 961,
+      "q": 19,
+      "a": 26,
+      "s": -1,
+      "epsilon": -1,
+      "neighbors": {
+        "18257": {
+          "18257": 1
+        },
+        "18259": {
+          "19": 1,
+          "31": 2
+        }
+      },
+      "H2": true,
+      "prime_opposite": true,
+      "children": [
+        {
+          "d": 19,
+          "valuation": 0,
+          "fraction": "19/540"
+        },
+        {
+          "d": 31,
+          "valuation": 0,
+          "fraction": "217/230400"
+        },
+        {
+          "d": 589,
+          "valuation": 3,
+          "fraction": "2864378410619687/4087855722426025586722294726656"
+        },
+        {
+          "d": 961,
+          "valuation": -2,
+          "fraction": "8245811231483/1366910679494424435811487698287239431968522240000"
+        }
+      ],
+      "S": "119945664140443368318481/856287036213403645960041604565676078004391550360348713556434056674017280000000",
+      "S_numerator_bits": 77,
+      "S_denominator_bits": 259,
+      "S_vp": 1,
+      "S_v2": -166,
+      "S_v3": -21,
+      "zero_wrap": -2,
+      "baseline_B": 2,
+      "wrapped_correction_W": 3,
+      "opposite_zero_wrap_present": false,
+      "wrap_sums": {
+        "-2": 3,
+        "0": -2
+      },
+      "nonzero_grouped_terms": [
+        {
+          "branch": 18259,
+          "wrap": 0,
+          "cofactor": 19,
+          "child": 961,
+          "coefficient": 26,
+          "offset": -1,
+          "value": -2,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 26,
+              "offset": -1,
+              "value": -2
+            }
+          ]
+        },
+        {
+          "branch": 18259,
+          "wrap": -2,
+          "cofactor": 31,
+          "child": 589,
+          "coefficient": 16,
+          "offset": -3,
+          "value": 3,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 16,
+              "offset": -3,
+              "value": 3
+            }
+          ]
+        }
+      ],
+      "all_global_bands": [
+        {
+          "source_exponent": 1,
+          "source": 37,
+          "eligible": [
+            {
+              "coefficient": 481,
+              "offset": 461,
+              "value": 0
+            },
+            {
+              "coefficient": 482,
+              "offset": 424,
+              "value": 0
+            },
+            {
+              "coefficient": 483,
+              "offset": 387,
+              "value": 0
+            },
+            {
+              "coefficient": 484,
+              "offset": 350,
+              "value": 0
+            },
+            {
+              "coefficient": 485,
+              "offset": 313,
+              "value": 0
+            },
+            {
+              "coefficient": 486,
+              "offset": 276,
+              "value": 0
+            },
+            {
+              "coefficient": 487,
+              "offset": 239,
+              "value": 0
+            },
+            {
+              "coefficient": 488,
+              "offset": 202,
+              "value": 0
+            },
+            {
+              "coefficient": 489,
+              "offset": 165,
+              "value": 0
+            },
+            {
+              "coefficient": 490,
+              "offset": 128,
+              "value": 0
+            },
+            {
+              "coefficient": 491,
+              "offset": 91,
+              "value": 0
+            },
+            {
+              "coefficient": 492,
+              "offset": 54,
+              "value": 0
+            },
+            {
+              "coefficient": 493,
+              "offset": 17,
+              "value": 0
+            },
+            {
+              "coefficient": 494,
+              "offset": -20,
+              "value": 2
+            },
+            {
+              "coefficient": 495,
+              "offset": -57,
+              "value": 0
+            },
+            {
+              "coefficient": 496,
+              "offset": -94,
+              "value": -3
+            },
+            {
+              "coefficient": 497,
+              "offset": -131,
+              "value": 0
+            },
+            {
+              "coefficient": 498,
+              "offset": -168,
+              "value": 0
+            },
+            {
+              "coefficient": 499,
+              "offset": -205,
+              "value": 0
+            },
+            {
+              "coefficient": 500,
+              "offset": -242,
+              "value": 0
+            },
+            {
+              "coefficient": 501,
+              "offset": -279,
+              "value": 0
+            },
+            {
+              "coefficient": 502,
+              "offset": -316,
+              "value": 0
+            },
+            {
+              "coefficient": 503,
+              "offset": -353,
+              "value": 0
+            },
+            {
+              "coefficient": 504,
+              "offset": -390,
+              "value": 0
+            },
+            {
+              "coefficient": 505,
+              "offset": -427,
+              "value": 0
+            },
+            {
+              "coefficient": 506,
+              "offset": -464,
+              "value": 0
+            },
+            {
+              "coefficient": 507,
+              "offset": -501,
+              "value": 0
+            }
+          ]
+        },
+        {
+          "source_exponent": 2,
+          "source": 1369,
+          "eligible": []
+        }
+      ]
+    },
+    {
+      "n": 25440,
+      "p": 89,
+      "M": 1957,
+      "q": 13,
+      "a": 22,
+      "s": -1,
+      "epsilon": -1,
+      "neighbors": {
+        "25439": {
+          "25439": 1
+        },
+        "25441": {
+          "13": 1,
+          "19": 1,
+          "103": 1
+        }
+      },
+      "H2": true,
+      "prime_opposite": true,
+      "children": [
+        {
+          "d": 13,
+          "valuation": 0,
+          "fraction": "13/42"
+        },
+        {
+          "d": 19,
+          "valuation": 0,
+          "fraction": "19/540"
+        },
+        {
+          "d": 103,
+          "valuation": 0,
+          "fraction": "34698125/597354268852224"
+        },
+        {
+          "d": 247,
+          "valuation": 0,
+          "fraction": "219051/352333833699328"
+        },
+        {
+          "d": 1339,
+          "valuation": 2,
+          "fraction": "2615379933215920784605433059747/43033788329035425418199090779866935108722224304922139033600000000000000"
+        },
+        {
+          "d": 1957,
+          "valuation": -2,
+          "fraction": "2938841760384950708348301186176/245775273027321150413765862500829375"
+        }
+      ],
+      "S": "12096765669488740460738200338226672829726187607957/42324049662567727279169149715721351001269129267666365074578609285196141821211060136762350793392128000000000000000",
+      "S_numerator_bits": 164,
+      "S_denominator_bits": 375,
+      "S_vp": 0,
+      "S_v2": -116,
+      "S_v3": -66,
+      "zero_wrap": -2,
+      "baseline_B": 2,
+      "wrapped_correction_W": 2,
+      "opposite_zero_wrap_present": false,
+      "wrap_sums": {
+        "0": -2,
+        "1": 2
+      },
+      "nonzero_grouped_terms": [
+        {
+          "branch": 25441,
+          "wrap": 1,
+          "cofactor": 19,
+          "child": 1339,
+          "coefficient": 15,
+          "offset": 4,
+          "value": 2,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 15,
+              "offset": 4,
+              "value": 2
+            }
+          ]
+        },
+        {
+          "branch": 25441,
+          "wrap": 0,
+          "cofactor": 13,
+          "child": 1957,
+          "coefficient": 22,
+          "offset": -1,
+          "value": -2,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 22,
+              "offset": -1,
+              "value": -2
+            }
+          ]
+        }
+      ],
+      "all_global_bands": [
+        {
+          "source_exponent": 1,
+          "source": 89,
+          "eligible": [
+            {
+              "coefficient": 283,
+              "offset": 253,
+              "value": 0
+            },
+            {
+              "coefficient": 284,
+              "offset": 164,
+              "value": 0
+            },
+            {
+              "coefficient": 285,
+              "offset": 75,
+              "value": -2
+            },
+            {
+              "coefficient": 286,
+              "offset": -14,
+              "value": 2
+            },
+            {
+              "coefficient": 287,
+              "offset": -103,
+              "value": 0
+            },
+            {
+              "coefficient": 288,
+              "offset": -192,
+              "value": 0
+            },
+            {
+              "coefficient": 289,
+              "offset": -281,
+              "value": 0
+            }
+          ]
+        },
+        {
+          "source_exponent": 2,
+          "source": 7921,
+          "eligible": []
+        }
+      ]
+    },
+    {
+      "n": 934,
+      "p": 31,
+      "M": 311,
+      "q": 3,
+      "a": 10,
+      "s": 1,
+      "epsilon": 1,
+      "neighbors": {
+        "933": {
+          "3": 1,
+          "311": 1
+        },
+        "935": {
+          "5": 1,
+          "11": 1,
+          "17": 1
+        }
+      },
+      "H2": false,
+      "prime_opposite": false,
+      "children": [
+        {
+          "d": 3,
+          "valuation": 0,
+          "fraction": "3/2"
+        },
+        {
+          "d": 5,
+          "valuation": 0,
+          "fraction": "5/6"
+        },
+        {
+          "d": 11,
+          "valuation": 0,
+          "fraction": "11/120"
+        },
+        {
+          "d": 17,
+          "valuation": 0,
+          "fraction": "85/2592"
+        },
+        {
+          "d": 55,
+          "valuation": 0,
+          "fraction": "715/18289152"
+        },
+        {
+          "d": 85,
+          "valuation": 0,
+          "fraction": "6171/9439360"
+        },
+        {
+          "d": 187,
+          "valuation": -2,
+          "fraction": "58607381/18544341657600"
+        },
+        {
+          "d": 311,
+          "valuation": -2,
+          "fraction": "4657236507/19038344660893302784"
+        }
+      ],
+      "S": "238769453001233/3215939810460441849880714075222006824960",
+      "S_numerator_bits": 48,
+      "S_denominator_bits": 132,
+      "S_vp": -4,
+      "S_v2": -68,
+      "S_v3": -12,
+      "zero_wrap": -4,
+      "baseline_B": 4,
+      "wrapped_correction_W": 0,
+      "opposite_zero_wrap_present": true,
+      "wrap_sums": {
+        "0": -4
+      },
+      "nonzero_grouped_terms": [
+        {
+          "branch": 933,
+          "wrap": 0,
+          "cofactor": 3,
+          "child": 311,
+          "coefficient": 10,
+          "offset": 1,
+          "value": -2,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 10,
+              "offset": 1,
+              "value": -2
+            }
+          ]
+        },
+        {
+          "branch": 935,
+          "wrap": 0,
+          "cofactor": 5,
+          "child": 187,
+          "coefficient": 6,
+          "offset": 1,
+          "value": -2,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 6,
+              "offset": 1,
+              "value": -2
+            }
+          ]
+        }
+      ],
+      "all_global_bands": [
+        {
+          "source_exponent": 1,
+          "source": 31,
+          "eligible": [
+            {
+              "coefficient": 30,
+              "offset": 4,
+              "value": 4
+            },
+            {
+              "coefficient": 31,
+              "offset": -27,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 728,
+      "p": 11,
+      "M": 243,
+      "q": 3,
+      "a": 22,
+      "s": 1,
+      "epsilon": -1,
+      "neighbors": {
+        "727": {
+          "727": 1
+        },
+        "729": {
+          "3": 6
+        }
+      },
+      "H2": true,
+      "prime_opposite": true,
+      "children": [
+        {
+          "d": 3,
+          "valuation": 0,
+          "fraction": "3/2"
+        },
+        {
+          "d": 9,
+          "valuation": 0,
+          "fraction": "27/40"
+        },
+        {
+          "d": 27,
+          "valuation": 0,
+          "fraction": "1215/728"
+        },
+        {
+          "d": 81,
+          "valuation": -1,
+          "fraction": "12538071/92364800"
+        },
+        {
+          "d": 243,
+          "valuation": -2,
+          "fraction": "22696959375/4701697"
+        }
+      ],
+      "S": "8578797170610375/7747278995456",
+      "S_numerator_bits": 53,
+      "S_denominator_bits": 43,
+      "S_vp": -3,
+      "S_v2": -20,
+      "S_v3": 29,
+      "zero_wrap": -3,
+      "baseline_B": 3,
+      "wrapped_correction_W": 0,
+      "opposite_zero_wrap_present": false,
+      "wrap_sums": {
+        "0": -3
+      },
+      "nonzero_grouped_terms": [
+        {
+          "branch": 729,
+          "wrap": 0,
+          "cofactor": 3,
+          "child": 243,
+          "coefficient": 22,
+          "offset": 1,
+          "value": -3,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 22,
+              "offset": 1,
+              "value": -2
+            },
+            {
+              "source_exponent": 2,
+              "coefficient": 2,
+              "offset": 1,
+              "value": -1
+            }
+          ]
+        },
+        {
+          "branch": 729,
+          "wrap": -6,
+          "cofactor": 3,
+          "child": 243,
+          "coefficient": 24,
+          "offset": -21,
+          "value": 1,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 24,
+              "offset": -21,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "branch": 729,
+          "wrap": -6,
+          "cofactor": 9,
+          "child": 81,
+          "coefficient": 8,
+          "offset": -7,
+          "value": -1,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 8,
+              "offset": -7,
+              "value": -1
+            }
+          ]
+        }
+      ],
+      "all_global_bands": [
+        {
+          "source_exponent": 1,
+          "source": 11,
+          "eligible": [
+            {
+              "coefficient": 61,
+              "offset": 57,
+              "value": 0
+            },
+            {
+              "coefficient": 62,
+              "offset": 46,
+              "value": 0
+            },
+            {
+              "coefficient": 63,
+              "offset": 35,
+              "value": 0
+            },
+            {
+              "coefficient": 64,
+              "offset": 24,
+              "value": 0
+            },
+            {
+              "coefficient": 65,
+              "offset": 13,
+              "value": 0
+            },
+            {
+              "coefficient": 66,
+              "offset": 2,
+              "value": 2
+            },
+            {
+              "coefficient": 67,
+              "offset": -9,
+              "value": 0
+            },
+            {
+              "coefficient": 68,
+              "offset": -20,
+              "value": 0
+            },
+            {
+              "coefficient": 69,
+              "offset": -31,
+              "value": 0
+            },
+            {
+              "coefficient": 70,
+              "offset": -42,
+              "value": 0
+            },
+            {
+              "coefficient": 71,
+              "offset": -53,
+              "value": 0
+            },
+            {
+              "coefficient": 72,
+              "offset": -64,
+              "value": 0
+            }
+          ]
+        },
+        {
+          "source_exponent": 2,
+          "source": 121,
+          "eligible": [
+            {
+              "coefficient": 6,
+              "offset": 2,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 1466,
+      "p": 7,
+      "M": 489,
+      "q": 3,
+      "a": 70,
+      "s": -1,
+      "epsilon": -1,
+      "neighbors": {
+        "1465": {
+          "5": 1,
+          "293": 1
+        },
+        "1467": {
+          "3": 2,
+          "163": 1
+        }
+      },
+      "H2": false,
+      "prime_opposite": false,
+      "children": [
+        {
+          "d": 3,
+          "valuation": 0,
+          "fraction": "3/2"
+        },
+        {
+          "d": 5,
+          "valuation": 0,
+          "fraction": "5/6"
+        },
+        {
+          "d": 9,
+          "valuation": 0,
+          "fraction": "27/40"
+        },
+        {
+          "d": 163,
+          "valuation": 0,
+          "fraction": "3672064000/7647967431"
+        },
+        {
+          "d": 293,
+          "valuation": -7,
+          "fraction": "18297754189/503322864690240000"
+        },
+        {
+          "d": 489,
+          "valuation": -6,
+          "fraction": "1366309747358867932806393/4255770970355337310440551088128000"
+        }
+      ],
+      "S": "1953709375764147067317885777/413199621193057644165714371252582434734080000",
+      "S_numerator_bits": 91,
+      "S_denominator_bits": 149,
+      "S_vp": -13,
+      "S_v2": -67,
+      "S_v3": 18,
+      "zero_wrap": -12,
+      "baseline_B": 12,
+      "wrapped_correction_W": -1,
+      "opposite_zero_wrap_present": true,
+      "wrap_sums": {
+        "-30": -1,
+        "-6": 1,
+        "0": -12,
+        "18": -1
+      },
+      "nonzero_grouped_terms": [
+        {
+          "branch": 1467,
+          "wrap": 18,
+          "cofactor": 3,
+          "child": 489,
+          "coefficient": 64,
+          "offset": 41,
+          "value": -1,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 64,
+              "offset": 41,
+              "value": -1
+            }
+          ]
+        },
+        {
+          "branch": 1467,
+          "wrap": 0,
+          "cofactor": 3,
+          "child": 489,
+          "coefficient": 70,
+          "offset": -1,
+          "value": -6,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 70,
+              "offset": -1,
+              "value": -4
+            },
+            {
+              "source_exponent": 2,
+              "coefficient": 10,
+              "offset": -1,
+              "value": -2
+            }
+          ]
+        },
+        {
+          "branch": 1467,
+          "wrap": -6,
+          "cofactor": 3,
+          "child": 489,
+          "coefficient": 72,
+          "offset": -15,
+          "value": 1,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 72,
+              "offset": -15,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "branch": 1465,
+          "wrap": 0,
+          "cofactor": 5,
+          "child": 293,
+          "coefficient": 42,
+          "offset": -1,
+          "value": -6,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 42,
+              "offset": -1,
+              "value": -4
+            },
+            {
+              "source_exponent": 2,
+              "coefficient": 6,
+              "offset": -1,
+              "value": -2
+            }
+          ]
+        },
+        {
+          "branch": 1465,
+          "wrap": -30,
+          "cofactor": 5,
+          "child": 293,
+          "coefficient": 48,
+          "offset": -43,
+          "value": -1,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 48,
+              "offset": -43,
+              "value": -1
+            }
+          ]
+        }
+      ],
+      "all_global_bands": [
+        {
+          "source_exponent": 1,
+          "source": 7,
+          "eligible": [
+            {
+              "coefficient": 184,
+              "offset": 178,
+              "value": 0
+            },
+            {
+              "coefficient": 185,
+              "offset": 171,
+              "value": 0
+            },
+            {
+              "coefficient": 186,
+              "offset": 164,
+              "value": 0
+            },
+            {
+              "coefficient": 187,
+              "offset": 157,
+              "value": 0
+            },
+            {
+              "coefficient": 188,
+              "offset": 150,
+              "value": 0
+            },
+            {
+              "coefficient": 189,
+              "offset": 143,
+              "value": 0
+            },
+            {
+              "coefficient": 190,
+              "offset": 136,
+              "value": 0
+            },
+            {
+              "coefficient": 191,
+              "offset": 129,
+              "value": 0
+            },
+            {
+              "coefficient": 192,
+              "offset": 122,
+              "value": 1
+            },
+            {
+              "coefficient": 193,
+              "offset": 115,
+              "value": 0
+            },
+            {
+              "coefficient": 194,
+              "offset": 108,
+              "value": 0
+            },
+            {
+              "coefficient": 195,
+              "offset": 101,
+              "value": 0
+            },
+            {
+              "coefficient": 196,
+              "offset": 94,
+              "value": 0
+            },
+            {
+              "coefficient": 197,
+              "offset": 87,
+              "value": 0
+            },
+            {
+              "coefficient": 198,
+              "offset": 80,
+              "value": 0
+            },
+            {
+              "coefficient": 199,
+              "offset": 73,
+              "value": 0
+            },
+            {
+              "coefficient": 200,
+              "offset": 66,
+              "value": 0
+            },
+            {
+              "coefficient": 201,
+              "offset": 59,
+              "value": 0
+            },
+            {
+              "coefficient": 202,
+              "offset": 52,
+              "value": 0
+            },
+            {
+              "coefficient": 203,
+              "offset": 45,
+              "value": 0
+            },
+            {
+              "coefficient": 204,
+              "offset": 38,
+              "value": 0
+            },
+            {
+              "coefficient": 205,
+              "offset": 31,
+              "value": 0
+            },
+            {
+              "coefficient": 206,
+              "offset": 24,
+              "value": 0
+            },
+            {
+              "coefficient": 207,
+              "offset": 17,
+              "value": 0
+            },
+            {
+              "coefficient": 208,
+              "offset": 10,
+              "value": 0
+            },
+            {
+              "coefficient": 209,
+              "offset": 3,
+              "value": 0
+            },
+            {
+              "coefficient": 210,
+              "offset": -4,
+              "value": 8
+            },
+            {
+              "coefficient": 211,
+              "offset": -11,
+              "value": 0
+            },
+            {
+              "coefficient": 212,
+              "offset": -18,
+              "value": 0
+            },
+            {
+              "coefficient": 213,
+              "offset": -25,
+              "value": 0
+            },
+            {
+              "coefficient": 214,
+              "offset": -32,
+              "value": 0
+            },
+            {
+              "coefficient": 215,
+              "offset": -39,
+              "value": 0
+            },
+            {
+              "coefficient": 216,
+              "offset": -46,
+              "value": -1
+            },
+            {
+              "coefficient": 217,
+              "offset": -53,
+              "value": 0
+            },
+            {
+              "coefficient": 218,
+              "offset": -60,
+              "value": 0
+            },
+            {
+              "coefficient": 219,
+              "offset": -67,
+              "value": 0
+            },
+            {
+              "coefficient": 220,
+              "offset": -74,
+              "value": 0
+            },
+            {
+              "coefficient": 221,
+              "offset": -81,
+              "value": 0
+            },
+            {
+              "coefficient": 222,
+              "offset": -88,
+              "value": 0
+            },
+            {
+              "coefficient": 223,
+              "offset": -95,
+              "value": 0
+            },
+            {
+              "coefficient": 224,
+              "offset": -102,
+              "value": 0
+            },
+            {
+              "coefficient": 225,
+              "offset": -109,
+              "value": 0
+            },
+            {
+              "coefficient": 226,
+              "offset": -116,
+              "value": 0
+            },
+            {
+              "coefficient": 227,
+              "offset": -123,
+              "value": 0
+            },
+            {
+              "coefficient": 228,
+              "offset": -130,
+              "value": 0
+            },
+            {
+              "coefficient": 229,
+              "offset": -137,
+              "value": 0
+            },
+            {
+              "coefficient": 230,
+              "offset": -144,
+              "value": 0
+            },
+            {
+              "coefficient": 231,
+              "offset": -151,
+              "value": 0
+            },
+            {
+              "coefficient": 232,
+              "offset": -158,
+              "value": 0
+            },
+            {
+              "coefficient": 233,
+              "offset": -165,
+              "value": 0
+            },
+            {
+              "coefficient": 234,
+              "offset": -172,
+              "value": 0
+            },
+            {
+              "coefficient": 235,
+              "offset": -179,
+              "value": 0
+            },
+            {
+              "coefficient": 236,
+              "offset": -186,
+              "value": 0
+            },
+            {
+              "coefficient": 237,
+              "offset": -193,
+              "value": 0
+            },
+            {
+              "coefficient": 238,
+              "offset": -200,
+              "value": 0
+            },
+            {
+              "coefficient": 239,
+              "offset": -207,
+              "value": 0
+            },
+            {
+              "coefficient": 240,
+              "offset": -214,
+              "value": 1
+            },
+            {
+              "coefficient": 241,
+              "offset": -221,
+              "value": 0
+            },
+            {
+              "coefficient": 242,
+              "offset": -228,
+              "value": 0
+            },
+            {
+              "coefficient": 243,
+              "offset": -235,
+              "value": 0
+            },
+            {
+              "coefficient": 244,
+              "offset": -242,
+              "value": 0
+            }
+          ]
+        },
+        {
+          "source_exponent": 2,
+          "source": 49,
+          "eligible": [
+            {
+              "coefficient": 30,
+              "offset": -4,
+              "value": 4
+            }
+          ]
+        },
+        {
+          "source_exponent": 3,
+          "source": 343,
+          "eligible": []
+        }
+      ]
+    },
+    {
+      "n": 590,
+      "p": 7,
+      "M": 197,
+      "q": 3,
+      "a": 28,
+      "s": 1,
+      "epsilon": -1,
+      "neighbors": {
+        "589": {
+          "19": 1,
+          "31": 1
+        },
+        "591": {
+          "3": 1,
+          "197": 1
+        }
+      },
+      "H2": false,
+      "prime_opposite": false,
+      "children": [
+        {
+          "d": 3,
+          "valuation": 0,
+          "fraction": "3/2"
+        },
+        {
+          "d": 19,
+          "valuation": 0,
+          "fraction": "19/540"
+        },
+        {
+          "d": 31,
+          "valuation": 1,
+          "fraction": "217/230400"
+        },
+        {
+          "d": 197,
+          "valuation": -4,
+          "fraction": "3078125/751022350848"
+        }
+      ],
+      "S": "14504125/71191768992841728",
+      "S_numerator_bits": 24,
+      "S_denominator_bits": 56,
+      "S_vp": -3,
+      "S_v2": -22,
+      "S_v3": -7,
+      "zero_wrap": -4,
+      "baseline_B": 4,
+      "wrapped_correction_W": 1,
+      "opposite_zero_wrap_present": false,
+      "wrap_sums": {
+        "-12": 1,
+        "-6": -2,
+        "0": -4,
+        "3": 1,
+        "8": 1
+      },
+      "nonzero_grouped_terms": [
+        {
+          "branch": 591,
+          "wrap": 3,
+          "cofactor": 3,
+          "child": 197,
+          "coefficient": 27,
+          "offset": 8,
+          "value": 1,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 27,
+              "offset": 8,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "branch": 591,
+          "wrap": 0,
+          "cofactor": 3,
+          "child": 197,
+          "coefficient": 28,
+          "offset": 1,
+          "value": -4,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 28,
+              "offset": 1,
+              "value": -3
+            },
+            {
+              "source_exponent": 2,
+              "coefficient": 4,
+              "offset": 1,
+              "value": -1
+            }
+          ]
+        },
+        {
+          "branch": 591,
+          "wrap": -6,
+          "cofactor": 3,
+          "child": 197,
+          "coefficient": 30,
+          "offset": -13,
+          "value": -2,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 30,
+              "offset": -13,
+              "value": -2
+            }
+          ]
+        },
+        {
+          "branch": 591,
+          "wrap": -12,
+          "cofactor": 3,
+          "child": 197,
+          "coefficient": 32,
+          "offset": -27,
+          "value": 1,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 32,
+              "offset": -27,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "branch": 589,
+          "wrap": 8,
+          "cofactor": 19,
+          "child": 31,
+          "coefficient": 4,
+          "offset": 3,
+          "value": 1,
+          "prime_power_components": [
+            {
+              "source_exponent": 1,
+              "coefficient": 4,
+              "offset": 3,
+              "value": 1
+            }
+          ]
+        }
+      ],
+      "all_global_bands": [
+        {
+          "source_exponent": 1,
+          "source": 7,
+          "eligible": [
+            {
+              "coefficient": 74,
+              "offset": 72,
+              "value": 0
+            },
+            {
+              "coefficient": 75,
+              "offset": 65,
+              "value": 0
+            },
+            {
+              "coefficient": 76,
+              "offset": 58,
+              "value": -1
+            },
+            {
+              "coefficient": 77,
+              "offset": 51,
+              "value": 0
+            },
+            {
+              "coefficient": 78,
+              "offset": 44,
+              "value": 0
+            },
+            {
+              "coefficient": 79,
+              "offset": 37,
+              "value": 0
+            },
+            {
+              "coefficient": 80,
+              "offset": 30,
+              "value": 0
+            },
+            {
+              "coefficient": 81,
+              "offset": 23,
+              "value": -1
+            },
+            {
+              "coefficient": 82,
+              "offset": 16,
+              "value": 0
+            },
+            {
+              "coefficient": 83,
+              "offset": 9,
+              "value": 0
+            },
+            {
+              "coefficient": 84,
+              "offset": 2,
+              "value": 3
+            },
+            {
+              "coefficient": 85,
+              "offset": -5,
+              "value": 0
+            },
+            {
+              "coefficient": 86,
+              "offset": -12,
+              "value": 0
+            },
+            {
+              "coefficient": 87,
+              "offset": -19,
+              "value": 0
+            },
+            {
+              "coefficient": 88,
+              "offset": -26,
+              "value": 0
+            },
+            {
+              "coefficient": 89,
+              "offset": -33,
+              "value": 0
+            },
+            {
+              "coefficient": 90,
+              "offset": -40,
+              "value": 2
+            },
+            {
+              "coefficient": 91,
+              "offset": -47,
+              "value": 0
+            },
+            {
+              "coefficient": 92,
+              "offset": -54,
+              "value": 0
+            },
+            {
+              "coefficient": 93,
+              "offset": -61,
+              "value": 0
+            },
+            {
+              "coefficient": 94,
+              "offset": -68,
+              "value": 0
+            },
+            {
+              "coefficient": 95,
+              "offset": -75,
+              "value": 0
+            },
+            {
+              "coefficient": 96,
+              "offset": -82,
+              "value": -1
+            },
+            {
+              "coefficient": 97,
+              "offset": -89,
+              "value": 0
+            },
+            {
+              "coefficient": 98,
+              "offset": -96,
+              "value": 0
+            }
+          ]
+        },
+        {
+          "source_exponent": 2,
+          "source": 49,
+          "eligible": [
+            {
+              "coefficient": 12,
+              "offset": 2,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "source_exponent": 3,
+          "source": 343,
+          "eligible": []
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

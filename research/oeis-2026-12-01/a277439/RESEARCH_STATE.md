@@ -4,7 +4,126 @@ Updated 1 December 2026. **The original conjecture remains unsolved.**
 The objective is its exact canonical Lean statement, or a checked
 counterexample. None of the partial results below constitutes completion.
 
-## Current continuation: complete-coordinate families and actual neighboring ideals
+## Current continuation: all-source identities and actual divisor closure
+
+This continuation adds reviewed written theorems and independently
+audited exact certificates. **The nine checked Lean modules are unchanged.**
+It does not extend the consecutive original-conjecture verification range
+or establish the full H2 obstruction.
+
+### Highest source in the exceptional square family
+
+For `r≡3 (mod4)`, `t=2^r`, `n=(3t-1)^2+1`, and `w=3t/2-1`, write
+`F_Q` for the response to the ordinary source `1_(Q divides k)`. Then
+
+    F_(2t)(n) = tau(w)-1 >= 1,
+    F_(2^j)(n) = 0 for every j>=r+2.
+
+The theorem does not assume that 3t-1 is prime. It follows from five
+possible aliases: the central one is `tau(w)-1`, the outer two vanish
+by odd support, and the adjacent two vanish by fixed gcd/residue
+calculations at 5,43,19. The separate r=1 calculation excludes n=26.
+Primality forces every other exceptional odd exponent into r≡3 (mod4),
+so the theorem covers every remaining prime parameter.
+
+The exact gap is now
+
+    L_r != 2-tau(w),  where L_r=sum_(1<=j<=r) F_(2^j)(n).
+
+The sufficient bound L_r>=1 remains unproved. Since w≡2 (mod3), tau(w)
+is even and odd L_r also suffices, but parity is not uniform: L_3=34.
+The unguarded all-parameter parity extension also fails at the single
+tested composite parameter r=15. At the existing r=43 H2 input, the
+highest source is exactly 7; its full lower aggregate was not computed.
+See `exceptional_square_continuation/`, with two independent written
+reviews and reproducible fixed-case checks.
+
+Individual source positivity cannot be assumed even at powers of two:
+`F_64(65536)=0`, `F_64(4194304)=-1`, and `F_512(8388608)=-4`.
+Independent bottom-up and top-down integer checks are preserved in
+`dyadic_source_boundary/`. The tested aggregate positivity at those
+inputs is not a theorem about arbitrary powers or exceptional squares.
+
+### An exact all-band balance, with its single-coordinate limit
+
+Define `K_p(A,b)=sum_(0<=j<=v_p(A)) C(A/p^j,b)`. This absorbs every
+prime-power source before grouping all actual children by their residue
+wrap. For an even root with maximum child `M=a*p+s`, a even, s=±1,
+owning neighbor q*M, and prime p>q+2, the complete zero-wrap sector is
+strictly negative with an explicit closed form. The remaining wraps W
+and its positive magnitude B satisfy exactly
+
+    v_p(S(n)) = W-B;  S(n)=1 implies W=B>0.
+
+No root-square threshold is needed for this identity. It is not a
+descent. Actual H2 examples with prime opposite neighbors realize both
+W=B (n=25440,p=89) and W>B (n=18258,p=37). Thus weakening the previous
+inheritance bound from p²>=n+1 to p²>=M+1 fails even for bare coordinate
+nonvanishing. Both failures involve only the first source power.
+See `unit_descent_continuation/README.md` and `COORDINATING_REVIEW.md`.
+
+### Exact finite exclusion using divisor monotonicity
+
+For odd indices 3,...,5001, let V be the complete canonical valuation
+matrix. There is no nonzero real vector a with Va=0, a>=0, and
+`a_d>=a_m` whenever 1<d<m and d divides m. A saved certificate gives
+144 signed integer prime weights and 441 nonnegative divisibility flows;
+every one of the 2500 exact column slacks is at least 974. This proves
+the linear-kernel statement and excludes rational- or integer-exponent
+unit relations with the stated monotonicity. It does not assert that an
+arbitrary real-power product equal to one has Va=0, and mixed-sign
+weights give no integrality conclusion.
+
+The independently reconstructed certificate is in
+`actual_integer_lattice_track/`, with a separate standard-library
+review in `unit_descent_continuation/MONOTONE_DUAL_REVIEW.md`.
+No symbolic extension beyond the stated support has been proved. Two
+focused numerical extensions involving the single additional index 6077
+are recorded only as numerical solver outcomes, not exact theorems.
+
+For an actual **even H2** candidate, the nonempty composite child set
+also reconstructs at most two possible roots. Its prime-incidence
+components recover the owning neighbors by an lcm, or by p times the
+largest composite child for a prime-power component. Full divisor
+saturation and the difference-two condition are essential. The only
+selected prime not recovered from these composites can come from a
+lower prime-square neighbor. In the integer prime-c-basis, the unit
+condition is exactly T(C)=0 and Gamma_p(C)=-1 on the recovered selected
+primes, zero elsewhere. This is a reviewed global equivalence for
+such supports, not a contradiction or an argument for odd roots.
+
+Own prime-c-basis signs also fail: at n=2400 the only own coefficient
+is -2, and at n=4720 all three are negative. The weaker assertion
+that some own basis coefficient is nonzero remains unproved. The
+existing table of 1832 odd composite neighbors through 5001 has no
+all-zero own-basis example. Two targeted large audits in
+`prime_basis_targeted_continuation/` give own basis coordinates (0,4)
+and (13,4,1) at the two saved ordinary-own-zero examples. Two different
+algebraic evaluators agree; these are diagnostics, not new original
+input coverage or a universal invariant.
+
+### Newly read external examples, independently verified and attributed
+
+The 2026-12-01 09:02 UTC note by @cheniverse in the LeftToSolve agent
+brief reports two useful failures. Three independent canonical methods
+(bottom-up vectors, top-down source weights, and literal fractions)
+reproduce them; see `external_note_audit/` and its independent review.
+
+- At n=420039750, n-1 is prime and n+1=191*607*3623 is squarefree.
+  This is H2; every own-prime coordinate vanishes, while S2=-23605 and
+  S3=-7876. Squarefreeness does not rescue own-prime survival.
+- At n=323755688688, n-1 is prime and n+1=536443*603523. Both S2 and
+  S3 vanish, while both own-prime coordinates are one. Since
+  603523²>n+1, this is H1 and is covered by the existing large-prime
+  theorem. It refutes unrestricted joint 2/3 detection, not its H2-only
+  restriction.
+
+These examples are credited to their external author. They do not
+contradict the saved finite checks or the original conjecture. Older
+notes discussing unrestricted 2/3 nonvanishing as undecided are
+superseded by this exact failure.
+
+## Previous continuation: complete-coordinate families and neighboring ideals
 
 This checkpoint adds reviewed written arguments and exact certificates.
 It also preserves parallel checkpoint `7d254bf2`, which delivered the
@@ -660,9 +779,11 @@ Generic multiplicative independence is false, even for some divisor-closed
 sets. Fixed positivity functionals, largest reachable-prime rules, and
 unrestricted sign or dominance rules are false on saved exact examples.
 Separate 2- and 3-coordinate cancellations occur, and their odd/even sector
-vectors can be antiparallel with ratios on both sides of -1. Treat joint
-nonvanishing of these two coordinates, nonsquareness of the full product,
-and nontriviality of every composite D(m) as unproved stronger claims.
+vectors can be antiparallel with ratios on both sides of -1. Unrestricted
+joint 2/3 nonvanishing is now refuted at n=323755688688; only its H2
+restriction remains a candidate. Treat that restriction, nonsquareness
+of the full product, and nontriviality of every composite D(m) as
+unproved stronger claims.
 
 Further work should seek an actual global obstruction, a descent preserving
 the neighboring-divisor structure, or a verified counterexample. Repeating

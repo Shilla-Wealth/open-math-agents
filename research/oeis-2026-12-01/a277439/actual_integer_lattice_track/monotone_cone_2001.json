@@ -1,0 +1,10 @@
+{
+  "limit": 2001,
+  "variables": 1000,
+  "prime_rows": 303,
+  "divisor_monotonicity_rows": 2577,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "seconds": 0.09301031199720455,
+  "warning": "Numerical infeasibility alone is not a certificate. A monotone witness need not be binary or an actual root product."
+}

@@ -1,0 +1,740 @@
+{
+  "scope": "Four fixed prime parameters, two fixed auxiliary failures, and the top-source certificate at the existing r=43 H2 input. No prefix scan; no family noncancellation claim.",
+  "modular_residues": {
+    "2^14 mod43": 1,
+    "20^14 mod43": 36,
+    "2^9 mod19": 18,
+    "11^9 mod19": 1
+  },
+  "small_parameters": [
+    {
+      "r": 1,
+      "p": 5,
+      "n": 26,
+      "w": 2,
+      "w_factors": [
+        [
+          2,
+          1
+        ]
+      ],
+      "top_source_modulus": 4,
+      "top_source_value": 1,
+      "top_aliases": [
+        {
+          "a": 6,
+          "b": 2,
+          "coefficient": 1
+        },
+        {
+          "a": 7,
+          "b": -2,
+          "coefficient": 0
+        },
+        {
+          "a": 8,
+          "b": -6,
+          "coefficient": 0
+        }
+      ],
+      "higher_sources": [
+        {
+          "j": 3,
+          "aliases": [
+            {
+              "a": 3,
+              "b": 2,
+              "coefficient": 0
+            }
+          ]
+        },
+        {
+          "j": 4,
+          "aliases": []
+        }
+      ],
+      "source_vector": [
+        5,
+        1,
+        0,
+        0
+      ],
+      "valuation_2": 6,
+      "lower_aggregate": 5,
+      "denominator_valuation_2": -5
+    },
+    {
+      "r": 3,
+      "p": 23,
+      "n": 530,
+      "w": 11,
+      "w_factors": [
+        [
+          11,
+          1
+        ]
+      ],
+      "top_source_modulus": 16,
+      "top_source_value": 1,
+      "top_aliases": [
+        {
+          "a": 32,
+          "b": 18,
+          "coefficient": 0
+        },
+        {
+          "a": 33,
+          "b": 2,
+          "coefficient": 1
+        },
+        {
+          "a": 34,
+          "b": -14,
+          "coefficient": 0
+        },
+        {
+          "a": 35,
+          "b": -30,
+          "coefficient": 0
+        }
+      ],
+      "higher_sources": [
+        {
+          "j": 5,
+          "aliases": [
+            {
+              "a": 17,
+              "b": -14,
+              "coefficient": 0
+            }
+          ]
+        },
+        {
+          "j": 6,
+          "aliases": []
+        },
+        {
+          "j": 7,
+          "aliases": []
+        },
+        {
+          "j": 8,
+          "aliases": []
+        },
+        {
+          "j": 9,
+          "aliases": []
+        }
+      ],
+      "source_vector": [
+        23,
+        9,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "valuation_2": 35,
+      "lower_aggregate": 34,
+      "denominator_valuation_2": -34
+    },
+    {
+      "r": 7,
+      "p": 383,
+      "n": 146690,
+      "w": 191,
+      "w_factors": [
+        [
+          191,
+          1
+        ]
+      ],
+      "top_source_modulus": 256,
+      "top_source_value": 1,
+      "top_aliases": [
+        {
+          "a": 571,
+          "b": 514,
+          "coefficient": 0
+        },
+        {
+          "a": 572,
+          "b": 258,
+          "coefficient": 0
+        },
+        {
+          "a": 573,
+          "b": 2,
+          "coefficient": 1
+        },
+        {
+          "a": 574,
+          "b": -254,
+          "coefficient": 0
+        },
+        {
+          "a": 575,
+          "b": -510,
+          "coefficient": 0
+        }
+      ],
+      "higher_sources": [
+        {
+          "j": 9,
+          "aliases": [
+            {
+              "a": 286,
+              "b": 258,
+              "coefficient": 0
+            },
+            {
+              "a": 287,
+              "b": -254,
+              "coefficient": 0
+            }
+          ]
+        },
+        {
+          "j": 10,
+          "aliases": []
+        },
+        {
+          "j": 11,
+          "aliases": []
+        },
+        {
+          "j": 12,
+          "aliases": []
+        },
+        {
+          "j": 13,
+          "aliases": []
+        },
+        {
+          "j": 14,
+          "aliases": []
+        },
+        {
+          "j": 15,
+          "aliases": []
+        },
+        {
+          "j": 16,
+          "aliases": []
+        },
+        {
+          "j": 17,
+          "aliases": []
+        }
+      ],
+      "source_vector": [
+        788,
+        251,
+        100,
+        36,
+        9,
+        4,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "valuation_2": 1192,
+      "lower_aggregate": 1191,
+      "denominator_valuation_2": -1191
+    },
+    {
+      "r": 11,
+      "p": 6143,
+      "n": 37736450,
+      "w": 3071,
+      "w_factors": [
+        [
+          37,
+          1
+        ],
+        [
+          83,
+          1
+        ]
+      ],
+      "top_source_modulus": 4096,
+      "top_source_value": 3,
+      "top_aliases": [
+        {
+          "a": 9211,
+          "b": 8194,
+          "coefficient": 0
+        },
+        {
+          "a": 9212,
+          "b": 4098,
+          "coefficient": 0
+        },
+        {
+          "a": 9213,
+          "b": 2,
+          "coefficient": 3
+        },
+        {
+          "a": 9214,
+          "b": -4094,
+          "coefficient": 0
+        },
+        {
+          "a": 9215,
+          "b": -8190,
+          "coefficient": 0
+        }
+      ],
+      "higher_sources": [
+        {
+          "j": 13,
+          "aliases": [
+            {
+              "a": 4606,
+              "b": 4098,
+              "coefficient": 0
+            },
+            {
+              "a": 4607,
+              "b": -4094,
+              "coefficient": 0
+            }
+          ]
+        },
+        {
+          "j": 14,
+          "aliases": []
+        },
+        {
+          "j": 15,
+          "aliases": []
+        },
+        {
+          "j": 16,
+          "aliases": []
+        },
+        {
+          "j": 17,
+          "aliases": []
+        },
+        {
+          "j": 18,
+          "aliases": []
+        },
+        {
+          "j": 19,
+          "aliases": []
+        },
+        {
+          "j": 20,
+          "aliases": []
+        },
+        {
+          "j": 21,
+          "aliases": []
+        },
+        {
+          "j": 22,
+          "aliases": []
+        },
+        {
+          "j": 23,
+          "aliases": []
+        },
+        {
+          "j": 24,
+          "aliases": []
+        },
+        {
+          "j": 25,
+          "aliases": []
+        }
+      ],
+      "source_vector": [
+        21861,
+        6562,
+        2096,
+        606,
+        253,
+        100,
+        63,
+        30,
+        16,
+        12,
+        4,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "valuation_2": 31606,
+      "lower_aggregate": 31603,
+      "denominator_valuation_2": -31605
+    }
+  ],
+  "r1_literal_value": "832/27",
+  "auxiliary_failures": [
+    {
+      "n": 27890,
+      "source_vector": [
+        175,
+        42,
+        15,
+        2,
+        -4,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_tail_sums": [
+        {
+          "j": 4,
+          "sum": -4
+        },
+        {
+          "j": 5,
+          "sum": -6
+        },
+        {
+          "j": 6,
+          "sum": -2
+        }
+      ],
+      "valuation_2": 228,
+      "denominator_valuation_2": -227,
+      "literal_numerator_bits": 497,
+      "literal_denominator_bits": 354
+    },
+    {
+      "n": 47450,
+      "source_vector": [
+        -51,
+        -15,
+        -2,
+        -6,
+        -1,
+        -2,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_tail_sums": [
+        {
+          "j": 1,
+          "sum": -78
+        },
+        {
+          "j": 2,
+          "sum": -27
+        },
+        {
+          "j": 3,
+          "sum": -12
+        },
+        {
+          "j": 4,
+          "sum": -10
+        },
+        {
+          "j": 5,
+          "sum": -4
+        },
+        {
+          "j": 6,
+          "sum": -3
+        },
+        {
+          "j": 7,
+          "sum": -1
+        }
+      ],
+      "valuation_2": -78,
+      "denominator_valuation_2": 79,
+      "literal_numerator_bits": 452,
+      "literal_denominator_bits": 361
+    }
+  ],
+  "r43_top_source_only": {
+    "r": 43,
+    "p": 26388279066623,
+    "n": 696341272097973628072624130,
+    "w": 13194139533311,
+    "w_factors": [
+      [
+        11,
+        1
+      ],
+      [
+        2389,
+        1
+      ],
+      [
+        502079209,
+        1
+      ]
+    ],
+    "top_source_modulus": 17592186044416,
+    "top_source_value": 7,
+    "top_aliases": [
+      {
+        "a": 39582418599931,
+        "b": 35184372088834,
+        "coefficient": 0
+      },
+      {
+        "a": 39582418599932,
+        "b": 17592186044418,
+        "coefficient": 0
+      },
+      {
+        "a": 39582418599933,
+        "b": 2,
+        "coefficient": 7
+      },
+      {
+        "a": 39582418599934,
+        "b": -17592186044414,
+        "coefficient": 0
+      },
+      {
+        "a": 39582418599935,
+        "b": -35184372088830,
+        "coefficient": 0
+      }
+    ],
+    "higher_sources": [
+      {
+        "j": 45,
+        "aliases": [
+          {
+            "a": 19791209299966,
+            "b": 17592186044418,
+            "coefficient": 0
+          },
+          {
+            "a": 19791209299967,
+            "b": -17592186044414,
+            "coefficient": 0
+          }
+        ]
+      },
+      {
+        "j": 46,
+        "aliases": []
+      },
+      {
+        "j": 47,
+        "aliases": []
+      },
+      {
+        "j": 48,
+        "aliases": []
+      },
+      {
+        "j": 49,
+        "aliases": []
+      },
+      {
+        "j": 50,
+        "aliases": []
+      },
+      {
+        "j": 51,
+        "aliases": []
+      },
+      {
+        "j": 52,
+        "aliases": []
+      },
+      {
+        "j": 53,
+        "aliases": []
+      },
+      {
+        "j": 54,
+        "aliases": []
+      },
+      {
+        "j": 55,
+        "aliases": []
+      },
+      {
+        "j": 56,
+        "aliases": []
+      },
+      {
+        "j": 57,
+        "aliases": []
+      },
+      {
+        "j": 58,
+        "aliases": []
+      },
+      {
+        "j": 59,
+        "aliases": []
+      },
+      {
+        "j": 60,
+        "aliases": []
+      },
+      {
+        "j": 61,
+        "aliases": []
+      },
+      {
+        "j": 62,
+        "aliases": []
+      },
+      {
+        "j": 63,
+        "aliases": []
+      },
+      {
+        "j": 64,
+        "aliases": []
+      },
+      {
+        "j": 65,
+        "aliases": []
+      },
+      {
+        "j": 66,
+        "aliases": []
+      },
+      {
+        "j": 67,
+        "aliases": []
+      },
+      {
+        "j": 68,
+        "aliases": []
+      },
+      {
+        "j": 69,
+        "aliases": []
+      },
+      {
+        "j": 70,
+        "aliases": []
+      },
+      {
+        "j": 71,
+        "aliases": []
+      },
+      {
+        "j": 72,
+        "aliases": []
+      },
+      {
+        "j": 73,
+        "aliases": []
+      },
+      {
+        "j": 74,
+        "aliases": []
+      },
+      {
+        "j": 75,
+        "aliases": []
+      },
+      {
+        "j": 76,
+        "aliases": []
+      },
+      {
+        "j": 77,
+        "aliases": []
+      },
+      {
+        "j": 78,
+        "aliases": []
+      },
+      {
+        "j": 79,
+        "aliases": []
+      },
+      {
+        "j": 80,
+        "aliases": []
+      },
+      {
+        "j": 81,
+        "aliases": []
+      },
+      {
+        "j": 82,
+        "aliases": []
+      },
+      {
+        "j": 83,
+        "aliases": []
+      },
+      {
+        "j": 84,
+        "aliases": []
+      },
+      {
+        "j": 85,
+        "aliases": []
+      },
+      {
+        "j": 86,
+        "aliases": []
+      },
+      {
+        "j": 87,
+        "aliases": []
+      },
+      {
+        "j": 88,
+        "aliases": []
+      },
+      {
+        "j": 89,
+        "aliases": []
+      }
+    ]
+  },
+  "cache_sizes": {
+    "source_vector": 3120,
+    "scalar_valuation": 3120,
+    "literal_c": 246,
+    "kernel": 45
+  },
+  "all_assertions_passed": true
+}

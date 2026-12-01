@@ -1,0 +1,35 @@
+{
+  "scope": "Exactly r=15, a composite proposed p. This refutes an unguarded all-parameter parity claim, not the exceptional prime-family conjecture.",
+  "r": 15,
+  "p": 98303,
+  "p_factors": [
+    [
+      197,
+      1
+    ],
+    [
+      499,
+      1
+    ]
+  ],
+  "n": 9663479810,
+  "w": 49151,
+  "w_factors": [
+    [
+      23,
+      1
+    ],
+    [
+      2137,
+      1
+    ]
+  ],
+  "top_source_from_proved_identity": 3,
+  "valuation_2": 785011,
+  "lower_aggregate": 785008,
+  "lower_aggregate_mod2": 0,
+  "source_DAG_mod2_audit": 1,
+  "nodes": 24846,
+  "edges_with_multiplicity": 441288,
+  "all_assertions_passed": true
+}

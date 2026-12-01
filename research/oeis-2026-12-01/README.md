@@ -11,7 +11,7 @@ new relative to all prior research.
 
 | Target | Work completed | What remains |
 | --- | --- | --- |
-| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Eight Lean-verified modules, including the global valuation identity, exact cofactor reduction and prime-square obstructions**; reviewed near-square and cancellation classifications; consecutive scan through 100,000,000 | Prove a global obstruction in the remaining small-prime-factor case |
+| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Nine Lean-verified modules, including the global valuation identity, exact cofactor reduction, prime-square obstructions and divisor closure**; reviewed near-square and cancellation classifications; consecutive scan through 100,000,000 | Prove a global obstruction in the remaining small-prime-factor case |
 | [A398769](https://lefttosolve.com/p/oeis-a398769) | No counterexample through 23 decimal digits, also excluding 24 digits by parity; the 5/7-only branch checked through 10,000,000 digits | A bound valid for arbitrary digit length |
 | [A401001](https://lefttosolve.com/p/oeis-a401001) | Exhaustive scan through 100,000,000, plus 1,005,879 selected structured candidates up to 10^18; no counterexample | A structural obstruction or a counterexample outside the tested sets |
 
@@ -20,6 +20,34 @@ the ordinary scan. The 5/7-only A398769 bound does not apply to the mixed
 3/9 branch.
 
 ## Most promising mathematical development
+
+### Latest continuation: exact source and divisor-closure reductions
+
+The [current research state](a277439/RESEARCH_STATE.md) records the latest
+reviewed deductions and their remaining obligations. The nine checked Lean
+modules are unchanged in this continuation.
+
+For the exceptional square family, a new
+[written theorem](a277439/exceptional_square_continuation/README.md)
+evaluates its highest dyadic source as `tau(3*2^(r-1)-1)-1` and proves
+that every higher source vanishes. It leaves an explicit lower-source
+sum to control. A separate [all-band identity](a277439/unit_descent_continuation/README.md)
+retains every prime-power source and reduces a possible unit equality to
+exact balances between a negative central sector and all wrapped terms.
+Two actual H2 cancellations show why that balance cannot be replaced by
+a one-coordinate sign assertion. Both written arguments received
+independent review; neither proves the original conjecture.
+
+An exact [finite divisor-monotone certificate](a277439/unit_descent_continuation/MONOTONE_DUAL_REVIEW.md)
+excludes every nonzero rational-exponent unit relation on odd indices
+through 5001 whose exponents decrease along divisibility. All 2500
+canonical columns and 441 integer flows were independently audited.
+This is a finite structural result, not a universal extension or a new
+original-conjecture scan. The complete audit of two newly read external
+examples also rules out squarefree own-prime survival and unrestricted
+joint 2/3 detection; see [the attributed audit](a277439/external_note_audit/README.md).
+
+### Checked large-prime obstruction and prior developments
 
 For A277439, write the rational recurrence as
 
@@ -50,9 +78,12 @@ the valuation bound and non-equality directly; it does not formalize this
 closed-form formula.** No claim of originality or external peer review is
 made.
 
-The two-valuation scan suggests a stronger sufficient lemma: outside twin
-prime centers, the exponents of 2 and 3 in n/c(n) are never both zero. It
-holds through 100,000,000 but remains an unproved universal conjecture.
+The two-valuation scan through 100,000,000 found no non-twin center with
+both coordinates zero. A subsequently read example by @cheniverse,
+independently audited in [external_note_audit](a277439/external_note_audit/README.md),
+refutes the unrestricted extension: at n=323755688688 both coordinates
+vanish, but the 603523-coordinate is one. That input is already covered
+by H1. The restricted H2-only two-coordinate candidate remains unproved.
 An independently implemented squareclass homomorphism certifies that every
 non-twin denominator product through 10,000,000 is nonsquare. Nonzero images
 are deterministic certificates of nonsquareness; the searched range is not

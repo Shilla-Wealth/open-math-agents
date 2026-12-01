@@ -1,0 +1,310 @@
+{
+  "scope": "Exactly two previously saved actual H2 own-valuation-zero examples. No interval search or positivity theorem.",
+  "basis": "2 and c(r) for odd primes r",
+  "coordinate_meaning": "beta_r in the unique integral multiplicative prime-c-basis normal form",
+  "factorization_method": "Complete Eratosthenes prime sieve and exhaustive trial factorization; exact product and domain guards.",
+  "trial_prime_bound": 106400,
+  "trial_prime_count": 10143,
+  "maximum_factor_input": 11320998810,
+  "cases": [
+    {
+      "name": "saved repeated-prime H2 example",
+      "root": 78986608690392,
+      "m": 78986608690393,
+      "m_factors": [
+        [
+          6977,
+          2
+        ],
+        [
+          1622617,
+          1
+        ]
+      ],
+      "opposite_neighbor": 78986608690391,
+      "existing_root_and_opposite_primality_certificate": "../principal_gap_review/LARGE_COUPLING_REVIEW.md",
+      "H2_neighbor_prime_squares": {
+        "6977": 48678529,
+        "1622617": 2632885928689
+      },
+      "coordinates": [
+        1622617,
+        6977
+      ],
+      "children": [
+        6977,
+        1622617,
+        48678529,
+        11320998809
+      ],
+      "beta_rows_recursive": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "beta_rows_descending_rewrite": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "D_beta_recursive": [
+        0,
+        4
+      ],
+      "D_beta_descending_rewrite": [
+        0,
+        4
+      ],
+      "ordinary_prime_source_weights_at_own_primes": {
+        "1622617": [
+          1,
+          0
+        ],
+        "6977": [
+          0,
+          1
+        ]
+      },
+      "recursive_beta_states": 34232,
+      "recursive_source_weight_states": 1527,
+      "individual_rewrite_statistics": [
+        {
+          "processed_indices": 1,
+          "rewrite_edge_occurrences": 0,
+          "largest_absolute_pending_weight": 1,
+          "no_recursive_beta_or_source_weight_calls": true
+        },
+        {
+          "processed_indices": 1,
+          "rewrite_edge_occurrences": 0,
+          "largest_absolute_pending_weight": 1,
+          "no_recursive_beta_or_source_weight_calls": true
+        },
+        {
+          "processed_indices": 1271,
+          "rewrite_edge_occurrences": 2457,
+          "largest_absolute_pending_weight": 11,
+          "no_recursive_beta_or_source_weight_calls": true
+        },
+        {
+          "processed_indices": 25799,
+          "rewrite_edge_occurrences": 73927,
+          "largest_absolute_pending_weight": 133,
+          "no_recursive_beta_or_source_weight_calls": true
+        }
+      ],
+      "combined_rewrite_statistics": {
+        "processed_indices": 26456,
+        "rewrite_edge_occurrences": 75999,
+        "largest_absolute_pending_weight": 133,
+        "no_recursive_beta_or_source_weight_calls": true
+      },
+      "all_algorithms_agree": true
+    },
+    {
+      "name": "reported squarefree H2 example",
+      "root": 420039750,
+      "m": 420039751,
+      "m_factors": [
+        [
+          191,
+          1
+        ],
+        [
+          607,
+          1
+        ],
+        [
+          3623,
+          1
+        ]
+      ],
+      "opposite_neighbor": 420039749,
+      "existing_root_and_opposite_primality_certificate": "../exceptional_square_continuation/EXTERNAL_EXAMPLES_REVIEW.md",
+      "H2_neighbor_prime_squares": {
+        "191": 36481,
+        "607": 368449,
+        "3623": 13126129
+      },
+      "coordinates": [
+        191,
+        607,
+        3623
+      ],
+      "children": [
+        191,
+        607,
+        3623,
+        115937,
+        691993,
+        2199161
+      ],
+      "beta_rows_recursive": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          -2
+        ],
+        [
+          -2,
+          -1,
+          1
+        ],
+        [
+          13,
+          3,
+          1
+        ]
+      ],
+      "beta_rows_descending_rewrite": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          -2
+        ],
+        [
+          -2,
+          -1,
+          1
+        ],
+        [
+          13,
+          3,
+          1
+        ]
+      ],
+      "D_beta_recursive": [
+        13,
+        4,
+        1
+      ],
+      "D_beta_descending_rewrite": [
+        13,
+        4,
+        1
+      ],
+      "ordinary_prime_source_weights_at_own_primes": {
+        "191": [
+          1,
+          0,
+          0
+        ],
+        "607": [
+          0,
+          1,
+          0
+        ],
+        "3623": [
+          0,
+          0,
+          1
+        ]
+      },
+      "recursive_beta_states": 1464,
+      "recursive_source_weight_states": 108,
+      "individual_rewrite_statistics": [
+        {
+          "processed_indices": 1,
+          "rewrite_edge_occurrences": 0,
+          "largest_absolute_pending_weight": 1,
+          "no_recursive_beta_or_source_weight_calls": true
+        },
+        {
+          "processed_indices": 1,
+          "rewrite_edge_occurrences": 0,
+          "largest_absolute_pending_weight": 1,
+          "no_recursive_beta_or_source_weight_calls": true
+        },
+        {
+          "processed_indices": 1,
+          "rewrite_edge_occurrences": 0,
+          "largest_absolute_pending_weight": 1,
+          "no_recursive_beta_or_source_weight_calls": true
+        },
+        {
+          "processed_indices": 239,
+          "rewrite_edge_occurrences": 438,
+          "largest_absolute_pending_weight": 7,
+          "no_recursive_beta_or_source_weight_calls": true
+        },
+        {
+          "processed_indices": 547,
+          "rewrite_edge_occurrences": 1286,
+          "largest_absolute_pending_weight": 44,
+          "no_recursive_beta_or_source_weight_calls": true
+        },
+        {
+          "processed_indices": 937,
+          "rewrite_edge_occurrences": 2816,
+          "largest_absolute_pending_weight": 25,
+          "no_recursive_beta_or_source_weight_calls": true
+        }
+      ],
+      "combined_rewrite_statistics": {
+        "processed_indices": 1336,
+        "rewrite_edge_occurrences": 4377,
+        "largest_absolute_pending_weight": 61,
+        "no_recursive_beta_or_source_weight_calls": true
+      },
+      "all_algorithms_agree": true
+    }
+  ],
+  "all_assertions_passed": true,
+  "original_conjecture_solved": false
+}
