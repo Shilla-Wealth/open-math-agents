@@ -194,3 +194,23 @@ A [focused H2 falsification attempt](a277439/odd_sector_track/h2_falsification/R
 found 11 antiparallel sector pairs through 100,000,000, all already in H1.
 This leaves H2-only sector separation as an unproved candidate. The concise
 [research state](a277439/RESEARCH_STATE.md) identifies the exact outstanding gap.
+
+The later [H2 proof attempt](a277439/odd_sector_track/h2_separation_attempt.md)
+derives the exact remaining scalar nonvanishing question and rejects several
+gcd and sign shortcuts. In particular, a separately verified
+[example at 59,562](a277439/independent-track/balanced_h2_falsification.md)
+refutes the fixed determinant sign even in the residue class 0 modulo 6.
+It does not refute the original conjecture. The
+[quotient-2 elimination](a277439/independent-track/dyadic_elimination.md)
+is an exact recurrence transformation, but does not preserve the neighboring
+pair needed for descent. A further
+[arithmetic attempt](a277439/fresh_arithmetic_attempt.md) gives exact local
+squareclass and cofactor identities, while demonstrating why source norm
+obstructions can disappear after recursive corrections. Its finite test
+through one million supplies no global proof. An
+[independent arithmetic audit](a277439/fresh_arithmetic_review.md) validates
+the local encodings, all 120 saved survivor squareclasses, and all 360
+full Hilbert pairs; it found no defects and did not extend the interval.
+The accompanying
+[primary-source follow-up](a277439/independent-track/literature_followup.md)
+found no applicable resolving theorem in the sources checked.

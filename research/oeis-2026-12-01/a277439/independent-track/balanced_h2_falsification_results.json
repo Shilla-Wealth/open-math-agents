@@ -1,0 +1,21 @@
+{
+  "requested_bound": 1000000,
+  "first_nonpositive": {
+    "n": 59562,
+    "gpf_neighbors": [59561,127],
+    "prime_neighbors": [true,false],
+    "e": [150,-146],
+    "O": [195,129],
+    "S": [-149,149],
+    "U": [-194,129],
+    "V": [45,20],
+    "determinant": -9685
+  },
+  "last_index_evaluated": 59562,
+  "scoped_candidates": 1165,
+  "both_composite_candidates": 167,
+  "zero_U_excluded": 0,
+  "max_abs_valuation": 2318,
+  "max_odd_sector": 804,
+  "seconds": 0.147869
+}

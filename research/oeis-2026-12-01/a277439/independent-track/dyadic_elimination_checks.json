@@ -1,0 +1,201 @@
+{
+  "status": "An exact transformed recurrence and finite boundary checks, not a nonvanishing theorem",
+  "operator_identity": "B2 Bq = B(2q,offset1) + B(2q,offset3)",
+  "operator_checks": 19800,
+  "operator_n_range": [
+    1,
+    200
+  ],
+  "operator_q_range": [
+    2,
+    100
+  ],
+  "recurrence_checks": 2500,
+  "recurrence_n_range": [
+    1,
+    500
+  ],
+  "primes": [
+    2,
+    3,
+    5,
+    7,
+    11
+  ],
+  "shared_child_matching_checks_odd_n_ge_13": 244,
+  "shared_child_small_boundary": {
+    "n": 11,
+    "odd_child4_multiplicity": 1,
+    "auxiliary_child4_multiplicity": 0
+  },
+  "all_checks_passed": true,
+  "examples": [
+    {
+      "n": 17,
+      "p": 3,
+      "original_source": 0,
+      "B2_source": 2,
+      "new_source": -2,
+      "odd_quotient_sum": 1,
+      "offset3_sum": -1,
+      "reconstructed_e": -4,
+      "canonical_e": -4,
+      "offset3_children": [
+        {
+          "d": 2,
+          "multiplicity": 1,
+          "valuation": 0
+        },
+        {
+          "d": 5,
+          "multiplicity": 1,
+          "valuation": -1
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "p": 2,
+      "original_source": 0,
+      "B2_source": 1,
+      "new_source": -1,
+      "odd_quotient_sum": 5,
+      "offset3_sum": 7,
+      "reconstructed_e": 1,
+      "canonical_e": 1,
+      "offset3_children": [
+        {
+          "d": 2,
+          "multiplicity": 1,
+          "valuation": 1
+        },
+        {
+          "d": 4,
+          "multiplicity": 1,
+          "valuation": 2
+        },
+        {
+          "d": 8,
+          "multiplicity": 1,
+          "valuation": 4
+        }
+      ]
+    },
+    {
+      "n": 99,
+      "p": 2,
+      "original_source": 0,
+      "B2_source": 1,
+      "new_source": -1,
+      "odd_quotient_sum": 12,
+      "offset3_sum": 13,
+      "reconstructed_e": 0,
+      "canonical_e": 0,
+      "offset3_children": [
+        {
+          "d": 2,
+          "multiplicity": 1,
+          "valuation": 1
+        },
+        {
+          "d": 3,
+          "multiplicity": 2,
+          "valuation": -1
+        },
+        {
+          "d": 4,
+          "multiplicity": 1,
+          "valuation": 2
+        },
+        {
+          "d": 6,
+          "multiplicity": 1,
+          "valuation": 1
+        },
+        {
+          "d": 8,
+          "multiplicity": 1,
+          "valuation": 4
+        },
+        {
+          "d": 12,
+          "multiplicity": 1,
+          "valuation": 2
+        },
+        {
+          "d": 16,
+          "multiplicity": 1,
+          "valuation": 6
+        },
+        {
+          "d": 17,
+          "multiplicity": 1,
+          "valuation": -5
+        },
+        {
+          "d": 24,
+          "multiplicity": 1,
+          "valuation": 4
+        }
+      ]
+    },
+    {
+      "n": 99,
+      "p": 3,
+      "original_source": 2,
+      "B2_source": 0,
+      "new_source": 2,
+      "odd_quotient_sum": 0,
+      "offset3_sum": 1,
+      "reconstructed_e": 3,
+      "canonical_e": 3,
+      "offset3_children": [
+        {
+          "d": 2,
+          "multiplicity": 1,
+          "valuation": 0
+        },
+        {
+          "d": 3,
+          "multiplicity": 2,
+          "valuation": 1
+        },
+        {
+          "d": 4,
+          "multiplicity": 1,
+          "valuation": 0
+        },
+        {
+          "d": 6,
+          "multiplicity": 1,
+          "valuation": 1
+        },
+        {
+          "d": 8,
+          "multiplicity": 1,
+          "valuation": -1
+        },
+        {
+          "d": 12,
+          "multiplicity": 1,
+          "valuation": 1
+        },
+        {
+          "d": 16,
+          "multiplicity": 1,
+          "valuation": 0
+        },
+        {
+          "d": 17,
+          "multiplicity": 1,
+          "valuation": -4
+        },
+        {
+          "d": 24,
+          "multiplicity": 1,
+          "valuation": 2
+        }
+      ]
+    }
+  ]
+}

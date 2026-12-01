@@ -1,0 +1,23 @@
+{
+  "audited_probe_sha256": "db0d0c72ffa1f3c914780fad298ab3475269c87cc115f1c0dfbb0099a5a48ea7",
+  "audited_data_sha256": "1f7d99bc55c96178faeb7449b1f41b969abd9380ab9e68f63cafb8e4a4c36819",
+  "existing_probe_limit": 1000000,
+  "additional_interval_scan": false,
+  "rational_source_encoding_checks": 3600,
+  "dyadic_squareclass_pairs_checked_by_primitive_mod8_conics": 64,
+  "odd_place_squareclass_pairs_checked_by_residue_cases": 160,
+  "literal_Fraction_indices_checked": {
+    "first": 2,
+    "last": 2000,
+    "count": 1999
+  },
+  "full_survivor_squareclasses_independently_recomputed": 120,
+  "full_Hilbert_pairs_independently_recomputed": 360,
+  "worked_rational_S_certificates_checked": 4,
+  "worked_Hilbert_symbol_certificates_checked": 7,
+  "worked_tame_symbol_certificates_checked": 12,
+  "signed_vector_recursion_states": 8999,
+  "failures": [],
+  "seconds": 0.530845652001517,
+  "scope": "Code audit plus independent checks of the saved survivors; no universal theorem or Lean claim."
+}

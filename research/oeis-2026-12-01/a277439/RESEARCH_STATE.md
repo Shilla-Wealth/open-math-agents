@@ -33,6 +33,10 @@ but none of these results depends on it or on `sorryAx`. The portable
 - The odd-coefficient sector alone detects every non-twin input, with small
   cases explicitly handled. This does not settle the original problem:
   the even-coefficient sector can oppose and even overtake it.
+- An exact quotient-2 elimination replaces even quotients by offsets 3.
+  Its two remaining direct child sets are disjoint after explicit small
+  cancellations, but their rational prime supports still overlap. No
+  descent preserving the original target was obtained.
 
 ## Exact computational evidence
 
@@ -47,6 +51,15 @@ but none of these results depends on it or on `sorryAx`. The portable
 - A focused sector test through 100,000,000 found 11 antiparallel odd/even
   sector pairs, all in H1. Thus the proposed H2-only separation survived
   this finite falsification attempt; it remains unproved.
+- The stronger fixed determinant-sign route fails in every residue class
+  modulo 6, including H2 index 59,562 in the balanced class. Its exact
+  rational recurrence was checked independently. This is a counterexample
+  to that proposed lemma, not to the original conjecture.
+- A capped triple-Hilbert falsification test through 1,000,000 left 120
+  local-filter candidates; full squareclass checks rejected all of them.
+  An independent audit checked all saved survivors and the local formulas
+  without extending the bound. This does not prove the proposed arithmetic
+  obstruction.
 
 These computations are independently cross-checked as described in their
 notes. They are not Lean certificates for the full finite ranges and do
@@ -73,3 +86,13 @@ Further work should seek an actual global obstruction, a descent preserving
 the neighboring-divisor structure, or a verified counterexample. Repeating
 finite scans or promoting a convenient stronger conjecture to a lemma does
 not close the gap.
+
+The latest failed-route analyses are in
+`odd_sector_track/h2_separation_attempt.md`,
+`independent-track/balanced_h2_falsification.md`,
+`independent-track/dyadic_elimination.md`, and `fresh_arithmetic_attempt.md`.
+The arithmetic note shows explicitly that cofactor-source norm obstructions
+can disappear after descendant corrections. No transfer identity from
+child obstructions to root obstructions has been established. A primary-source
+follow-up in `independent-track/literature_followup.md` found no applicable
+published theorem or complete upstream proof among the sources checked.
