@@ -1,0 +1,1 @@
+N=100000000 twin_centers=440312 zero2_non_twins=1122 zero3_non_twins=5939 joint_zeros_non_twins=0 composite_D_joint_zeros=1 maxabs=381711 seconds=37.9573

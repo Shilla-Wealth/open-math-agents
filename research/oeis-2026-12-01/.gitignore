@@ -1,5 +1,9 @@
 **/search
 **/two_valuations
+**/low_valuation_scan
+**/squareclass_scan
+**/make_base
+**/valuation_base.bin
 **/state.pickle
 **/structured_candidates.txt
 **/__pycache__/

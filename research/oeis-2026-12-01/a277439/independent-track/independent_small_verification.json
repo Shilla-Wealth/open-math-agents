@@ -1,0 +1,8 @@
+{
+  "method": "Independent Python complete prime-exponent recurrence, computed directly over proper-divisor lists",
+  "checked": {
+    "first_2000.csv": 1999,
+    "squareclass_first_2000.csv": 1999
+  },
+  "mismatches": 0
+}

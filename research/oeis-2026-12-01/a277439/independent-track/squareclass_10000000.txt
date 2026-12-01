@@ -1,0 +1,1 @@
+N=10000000 twin_centers=58980 non_twin_squareclass_candidates=0 composite_D_squareclass_candidates=1 seconds=0.945488

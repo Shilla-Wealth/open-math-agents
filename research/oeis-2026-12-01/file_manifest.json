@@ -1,11 +1,11 @@
 {
   "date": "2026-12-01",
-  "status": "research checkpoint; no complete conjecture solved",
+  "status": "Lean-verified large-prime partial theorem; full conjectures remain unsolved",
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 111,
-      "sha256": "d05dba85eb1e1c7b58dd1dbe6aa66ce4f7fab7a4c689edfaee4da155c348dd4c"
+      "bytes": 188,
+      "sha256": "bf3936dc52f309ad916a2547a2b637acaa94c66240e6b28c573409d27ffcfdc5"
     },
     {
       "path": "DefinitionChecks.lean",
@@ -14,8 +14,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 5427,
-      "sha256": "36112498e3d30c62af0881870845618052f8e8c1953bb20505d1fac50ada4cca"
+      "bytes": 6363,
+      "sha256": "98f6ca944a160acfbc892338d39d0be4918b41347414906e8ce432e0ee80d7ce"
+    },
+    {
+      "path": "a277439/LargePrime.lean",
+      "bytes": 32541,
+      "sha256": "0f528543b0295d6e7441c1d3d2e3bd8e75d0c949999a83d10fe8a153cfdf2ba8"
     },
     {
       "path": "a277439/crosscheck.py",
@@ -26,6 +31,91 @@
       "path": "a277439/crosscheck_results.json",
       "bytes": 316,
       "sha256": "fb2da70416e13218128a88e41fc1cac525dd83469d1daa79ea88a8d0d1f0349e"
+    },
+    {
+      "path": "a277439/formal_proof_guide.md",
+      "bytes": 4346,
+      "sha256": "4f4b5ee7b5515ec51f9536a61568993046512b7204b2004c2c0c9de5b0b37c6e"
+    },
+    {
+      "path": "a277439/independent-track/README.md",
+      "bytes": 3950,
+      "sha256": "4b92cec1efd7b07bad79422c9633ed246e3328ccbc58a531dbac9ce745a9c84e"
+    },
+    {
+      "path": "a277439/independent-track/crosscheck.json",
+      "bytes": 403,
+      "sha256": "922845ad6ed24922451ff358a3543e4cab3ccadda6ce9a22a9b1980f2153ddb7"
+    },
+    {
+      "path": "a277439/independent-track/d_joint_zeros.csv",
+      "bytes": 54,
+      "sha256": "60d011ae4b7a3b6046e8d78fc121dffc65ee1cde59341e15a3716b9fd08d3871"
+    },
+    {
+      "path": "a277439/independent-track/d_squareclass_candidates.csv",
+      "bytes": 5,
+      "sha256": "20d3930f54d01dbb00bec89ecffae7c0087cf08e82a484087223e60f6839f1e5"
+    },
+    {
+      "path": "a277439/independent-track/first_2000.csv",
+      "bytes": 35203,
+      "sha256": "2cc012f0654c0ead1801d1f5c7116d3a7d8b477f244c785e8737145ce9f2b811"
+    },
+    {
+      "path": "a277439/independent-track/independent_small_verification.json",
+      "bytes": 223,
+      "sha256": "0b6c947ed71ab9f67a166a2eba25557ea8ad7393acd7a97490602b53606fd817"
+    },
+    {
+      "path": "a277439/independent-track/joint_zeros.csv",
+      "bytes": 8,
+      "sha256": "5daad9be0eefdf19ff485f2c4b45ffd5f0dd1ba32fbc4d26fc96b63fb355b253"
+    },
+    {
+      "path": "a277439/independent-track/low_valuation_scan.cpp",
+      "bytes": 2162,
+      "sha256": "e0c3ee12eb27a1adab21dc59a59f1630093b068b912db09999c384abcedb5f1d"
+    },
+    {
+      "path": "a277439/independent-track/odd_unit_relation.json",
+      "bytes": 8043,
+      "sha256": "98399997de3e0823ee673f5089eba9b6ca6de12c202a8b1833a434e03c1e6d0a"
+    },
+    {
+      "path": "a277439/independent-track/scan_100000000.txt",
+      "bytes": 154,
+      "sha256": "f157e965e732d4ce05e4075c07ce3ddcbf9b39c9e17437ebaba48f8e9a946f3d"
+    },
+    {
+      "path": "a277439/independent-track/squareclass_10000000.txt",
+      "bytes": 118,
+      "sha256": "e4c93a3ec2cdaa9a863d8cf05a91278cfaf94b6643348b7dd923bc3202c06a5f"
+    },
+    {
+      "path": "a277439/independent-track/squareclass_candidates.csv",
+      "bytes": 2,
+      "sha256": "a4fb621495a0122493b2203591c448903c472e306a1ede54fabad829e01075c0"
+    },
+    {
+      "path": "a277439/independent-track/squareclass_crosscheck.json",
+      "bytes": 129,
+      "sha256": "a6644dea2c79dac70b34294d720f5cc835d0516b316a8eb63c102a23f99ece63"
+    },
+    {
+      "path": "a277439/independent-track/squareclass_first_2000.csv",
+      "bytes": 124526,
+      "sha256": "d4407fddebcf97004beb92ecaa824425feabfa407a8df6c577e772df4646c9b4"
+    },
+    {
+      "path": "a277439/independent-track/squareclass_scan.cpp",
+      "bytes": 1772,
+      "sha256": "f21e9fb6eb226c995553a621c1d04b6760b7ca7611b2a4697f9fd0f6d65aabc1"
+    },
+    {
+      "path": "a277439/independent-track/verify_small.py",
+      "bytes": 2024,
+      "sha256": "de6e0d523e27a423fcd85eeb03bdfee28dd0b17c474a32c2aca035eaf9a73cba"
     },
     {
       "path": "a277439/independent_formula_check.json",
@@ -43,14 +133,24 @@
       "sha256": "b7448ac41b7491cc484c5434427d5081fb64b6f0f104dcd0d590d34a25b0ddba"
     },
     {
+      "path": "a277439/lambert_series_notes.md",
+      "bytes": 2697,
+      "sha256": "63ffa3f69647fe55e20d1935795660a614415ba485ae28e51a5dc936665f2f3a"
+    },
+    {
+      "path": "a277439/large-prime-check.log",
+      "bytes": 1804,
+      "sha256": "b91adbf5de7c92a77c081812e720cb125a45d332d27b01efe6d31f81ccc450e3"
+    },
+    {
       "path": "a277439/large_prime_formula_check.json",
       "bytes": 229,
       "sha256": "922344ebdf6736d599982f8892637f8eb4924f5654c361dc8e4b5c943c82f6d1"
     },
     {
       "path": "a277439/large_prime_lemma.md",
-      "bytes": 4940,
-      "sha256": "613c652f9210501a07402cf48e771cb90ec5716e865525c1b536c4910dcdf8cd"
+      "bytes": 5111,
+      "sha256": "334ce7e976c2c1e3de6d173461ad3bd0589b44f870f942d74900662100384ae2"
     },
     {
       "path": "a277439/probe.py",
@@ -61,6 +161,16 @@
       "path": "a277439/scan_10000000.txt",
       "bytes": 127,
       "sha256": "da73381877e15f92bd12573adb056f469a7cc001cddf56f0e488a256099b7d0b"
+    },
+    {
+      "path": "a277439/theory/positive_cone_obstruction.json",
+      "bytes": 2967,
+      "sha256": "dde5950dba05582e94039c42e310d98efa9840f1f2f9cae35ed9d81a824991e8"
+    },
+    {
+      "path": "a277439/theory/structural_probes.json",
+      "bytes": 1487,
+      "sha256": "2258b38b0ba64c4c7390f2e96c1dff65b5c4cd503b2ff07f072d50570cbae574"
     },
     {
       "path": "a277439/two_valuations.cpp",

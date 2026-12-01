@@ -1,6 +1,6 @@
 # OEIS research checkpoint — 1 December 2026
 
-This branch records an initial research attempt on A277439, A398769 and
+This branch records an ongoing research attempt on A277439, A398769 and
 A401001. **None of the three unrestricted conjectures has been solved by
 this work.** The computational results are exact-arithmetic experiments,
 with the independent checks described below; they are not Lean certificates
@@ -11,7 +11,7 @@ new relative to all prior research.
 
 | Target | Work completed | What remains |
 | --- | --- | --- |
-| [A277439](https://lefttosolve.com/p/oeis-a277439) | Exact two-valuation scan through 10,000,000; direct rational cross-check through 2,000; a reviewed mathematical argument for the large-prime-factor case | Formalize that argument in Lean; handle the remaining small-prime-factor case |
+| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Lean-verified large-prime-factor obstruction**; exact two-valuation scan through 100,000,000; nonsquare obstruction checked through 10,000,000; independent small-range cross-checks | Handle the remaining small-prime-factor case |
 | [A398769](https://lefttosolve.com/p/oeis-a398769) | No counterexample through 23 decimal digits, also excluding 24 digits by parity; the 5/7-only branch checked through 10,000,000 digits | A bound valid for arbitrary digit length |
 | [A401001](https://lefttosolve.com/p/oeis-a401001) | Exhaustive scan through 100,000,000, plus 1,005,879 selected structured candidates up to 10^18; no counterexample | A structural obstruction or a counterexample outside the tested sets |
 
@@ -26,10 +26,17 @@ For A277439, write the rational recurrence as
     c(n) = n / (D(n-1) D(n+1)),
     D(m) = product of c(d) over divisors 1 < d < m of m.
 
-A divisor-path argument gives the following special case: if a composite
+A Lean-checked theorem establishes the following special case: if a composite
 neighbor of n has a prime divisor p with p^2 >= n+1, then c(n) != n.
-The strict inequality is developed in [large_prime_lemma.md](a277439/large_prime_lemma.md);
-the boundary case and a separate review are in
+The source is [LargePrime.lean](a277439/LargePrime.lean). It uses the canonical
+recurrence and covers both equality at the square threshold and p=2. Its
+principal theorem has only the standard Lean axioms `propext`,
+`Classical.choice`, and `Quot.sound`; it does not depend on the unproved
+canonical `main` theorem or on `sorryAx`.
+
+The [proof guide](a277439/formal_proof_guide.md) explains the checked
+divisor-count induction. The original divisor-path argument is in
+[large_prime_lemma.md](a277439/large_prime_lemma.md), with a boundary review in
 [independent_review.md](a277439/independent_review.md).
 
 More explicitly, when n=ph+epsilon, h>=2, epsilon is -1 or +1, and
@@ -37,21 +44,30 @@ n+1<=p^2, write h=2^a u with u odd. The argument yields
 
     v_p(c(n)) = -((floor(a/2)+1) tau(u) - indicator(a is even)) < 0.
 
-The proof argument was reviewed by another agent and checked against two
-independently implemented finite recurrences. It is **not yet Lean-verified
-or externally peer reviewed**, and no claim of originality is made.
+This exact closed-form formula was reviewed and checked against two
+independently implemented finite recurrences. **The Lean proof establishes
+the valuation bound and non-equality directly; it does not formalize this
+closed-form formula.** No claim of originality or external peer review is
+made.
 
 The two-valuation scan suggests a stronger sufficient lemma: outside twin
 prime centers, the exponents of 2 and 3 in n/c(n) are never both zero. It
-holds over the tested range but remains an unproved universal conjecture.
+holds through 100,000,000 but remains an unproved universal conjecture.
+An independently implemented squareclass homomorphism certifies that every
+non-twin denominator product through 10,000,000 is nonsquare. Nonzero images
+are deterministic certificates of nonsquareness; the searched range is not
+a universal proof or a Lean-certified computation.
 
 ## Evidence and reproduction
 
 - **A277439:** [argument](a277439/large_prime_lemma.md),
+  [checked Lean proof](a277439/LargePrime.lean),
+  [proof guide](a277439/formal_proof_guide.md),
   [independent review](a277439/independent_review.md),
   [scalar sieve](a277439/two_valuations.cpp),
   [scan output](a277439/scan_10000000.txt), and
-  [direct rational cross-check](a277439/crosscheck.py).
+  [direct rational cross-check](a277439/crosscheck.py), and
+  [independent 100-million continuation](a277439/independent-track/README.md).
 - **A398769:** [complete methods and audit](a398769/README.md),
   [C++ search](a398769/search.cpp),
   [independent Python algorithms](a398769/audit.py), and
@@ -91,7 +107,7 @@ The environment prepared for this attempt uses:
 
 [DefinitionChecks.lean](DefinitionChecks.lean) contains only small checks
 against those canonical definitions. These checks are separate from the
-unproved large-prime argument and the much larger computational scans.
+general theorem in LargePrime.lean and the much larger computational scans.
 The final compiler and axiom output is recorded in [lean-check.log](lean-check.log).
 
 To run the checks, prepare the pinned project as described in the repository's
@@ -103,7 +119,7 @@ or on `sorryAx`.
 
 ## Next research priority
 
-Formalize the large-prime argument for A277439, then focus on composite
-neighbors whose prime factors all lie below sqrt(n+1). Preserve the distinction
+Focus on composite neighbors whose prime factors all lie below sqrt(n+1).
+The full target has not been proved. Preserve the distinction
 between a checked lemma, a numerical pattern and a complete solution.
 Recheck the upstream repository for new work before preparing a submission.

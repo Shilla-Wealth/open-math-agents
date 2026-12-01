@@ -1,0 +1,14 @@
+{
+  "independent_values_checked": 1999,
+  "mismatches": 0,
+  "composite_D_joint_zero_records": [
+    {
+      "m": "1527",
+      "v2d": "0",
+      "v3d": "0",
+      "m_minus_2_prime": "0",
+      "m_plus_2_prime": "0"
+    }
+  ],
+  "scan_summary": "N=100000000 twin_centers=440312 zero2_non_twins=1122 zero3_non_twins=5939 joint_zeros_non_twins=0 composite_D_joint_zeros=1 maxabs=381711 seconds=37.9573"
+}

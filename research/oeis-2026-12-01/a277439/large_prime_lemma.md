@@ -1,6 +1,9 @@
 # A277439: exact large-prime valuation lemma
 
-Date: 2026-12-01. Research note; mathematical argument below has not yet been checked by Lean.
+Date: 2026-12-01. The obstruction asserted here is now checked in
+`LargePrime.lean`, including the equality boundary, using a shorter
+divisor-count induction. The exact closed-form formula and path expansion
+in this note have not themselves been formalized in Lean.
 
 Write
 
