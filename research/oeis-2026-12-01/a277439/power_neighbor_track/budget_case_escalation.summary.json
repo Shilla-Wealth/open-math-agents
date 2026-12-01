@@ -1,0 +1,20 @@
+{
+  "processed": 53,
+  "seconds": 0.505971966999823,
+  "status_counts": {
+    "excluded_by_non_own_prime": 53
+  },
+  "leading_zero_runs": [
+    {
+      "m": 31381059609,
+      "base_prime": 3,
+      "power": 22,
+      "status": "excluded_by_non_own_prime",
+      "zero_candidates": [
+        42521761,
+        21523361
+      ]
+    }
+  ],
+  "limitation": "An unresolved or budget-limited input is not a counterexample."
+}

@@ -1,0 +1,7 @@
+{
+  "method": "Exact trial factorization plus independent memoized divisor recurrence; no sieve state",
+  "antiparallel_rows": 11,
+  "h2_antiparallel_rows": 0,
+  "seconds": 0.1088490059992182,
+  "limitation": "Finite falsification check only; absence is not a proof of conditional separation."
+}

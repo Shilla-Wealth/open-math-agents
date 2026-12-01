@@ -2,7 +2,16 @@
 
 Date: 2026-12-01.
 
-**Status:** the verified H1 proof in `LargePrime.lean` is unchanged. The deductions below are mathematical arguments and exact computational checks; they have not been formalized in Lean. They provide further infinite families of obstructions, but no proof of the complete remaining H2 proposition and no counterexample to the original conjecture.
+**Updated status:** the verified H1 proof in `LargePrime.lean` is unchanged.
+The universal **lower-strip identity** in Section 1 and its noncentral
+obstruction are now proved in `ValuationKernel.lean`, independently compiled,
+and audited with only the standard Lean axioms. The odd-coefficient sign
+and noncancellation results are proved separately in `KernelParity.lean`.
+The upper-strip identity, endpoint closed forms, and prime-power arguments
+below remain written mathematical arguments with exact computational checks;
+they have not themselves been formalized in Lean. None of these results
+proves the complete remaining H2 proposition or supplies a counterexample
+to the original conjecture.
 
 Write
 

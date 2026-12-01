@@ -1,0 +1,6 @@
+'ResearchCheckpoint.A277439.E_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.strip_coefficient_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.strip_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.strip_factor_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_lower_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.kernel_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+{
+  "configuration": {
+    "prime_limit": 5000,
+    "n_limit": 1000000000000000000,
+    "case_seconds": 0.3,
+    "total_seconds": 45.0,
+    "node_limit": 8000,
+    "max_cases": 160,
+    "output": "power_neighbor_results.jsonl"
+  },
+  "eligible_cases": 206,
+  "processed_cases": 160,
+  "total_seconds": 16.422605740000108,
+  "status_counts": {
+    "budget_limited": 53,
+    "excluded_after_own_prime_cancellation": 4,
+    "excluded_by_own_prime": 103
+  },
+  "own_prime_cancellation_cases": [
+    2401,
+    24137569,
+    824843587681,
+    350548070339041
+  ],
+  "unprocessed_cases": 46,
+  "limitations": "Explicit wall-time and node budgets apply. A zero at selected primes is not a counterexample. k=3 excluded from the search because the proved square valuation formula already gives v_P(D(P^3))>0."
+}

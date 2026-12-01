@@ -1,0 +1,13 @@
+{
+  "method": "Independent exact trial-divisor recursive valuations and positive odd-quotient counts",
+  "all_collinear_rows_checked": 15,
+  "antiparallel_rows_checked": 7,
+  "direct_Fraction_checks": {
+    "first": 2,
+    "last": 2000,
+    "count": 1999
+  },
+  "recursive_states": 4105,
+  "seconds": 0.0761823100001493,
+  "limitations": "Checks selected exact examples and small formulas; no universal noncancellation theorem."
+}

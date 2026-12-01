@@ -11,7 +11,7 @@ new relative to all prior research.
 
 | Target | Work completed | What remains |
 | --- | --- | --- |
-| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Lean-verified large-prime-factor obstruction and exact reduction**; consecutive scan through 100,000,000; nonsquare obstruction through 10,000,000; 97 selected large inputs excluded | Prove a global obstruction in the remaining small-prime-factor case |
+| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Lean-verified large-prime obstruction, universal valuation strip, and odd-coefficient noncancellation**; consecutive scan through 100,000,000; 97 selected large inputs excluded | Prove a global obstruction in the remaining small-prime-factor case |
 | [A398769](https://lefttosolve.com/p/oeis-a398769) | No counterexample through 23 decimal digits, also excluding 24 digits by parity; the 5/7-only branch checked through 10,000,000 digits | A bound valid for arbitrary digit length |
 | [A401001](https://lefttosolve.com/p/oeis-a401001) | Exhaustive scan through 100,000,000, plus 1,005,879 selected structured candidates up to 10^18; no counterexample | A structural obstruction or a counterexample outside the tested sets |
 
@@ -70,11 +70,39 @@ a small signed-path kernel and exhaustive trial-division primality checks.
 See [the three witnesses and review](a277439/sparse_witness_review.md) and
 [completed target summary](a277439/completed_large_target_summary.json).
 
-Further [mathematical notes](a277439/h2_formal_notes.md) develop a universal
-valuation strip and exclude the family with one prime-cube neighbor and one
-prime neighbor. These newer arguments are **not yet Lean-verified**. Their
-finite checks and limitations are stated separately from the checked H1
-theorem.
+The universal lower-strip identity is now checked in
+[ValuationKernel.lean](a277439/ValuationKernel.lean), with an
+[independent review](a277439/independent-track/kernel_review.md). It expresses
+v_p(c(a(p-1)+t)) by a small integer kernel E(a,t), under explicit bounds.
+For odd a, [KernelParity.lean](a277439/KernelParity.lean) proves that the
+kernel's contributing terms cannot cancel: one nonzero child suffices.
+Both developments use only the standard Lean axioms. They do not establish
+that every unresolved n admits such a prime witness.
+
+Further [mathematical notes](a277439/h2_formal_notes.md) give reflected
+formulas and exclude the family with one prime-cube neighbor and one prime
+neighbor. Those additional arguments remain **not Lean-verified**; their
+scope is separated from the checked modules.
+
+The subsequently derived [global coefficient formula](a277439/power_neighbor_track/README.md)
+expresses every prime valuation as a finite sum of the same universal
+coefficients over all possible bands. Its [independent review](a277439/independent-track/global_kernel_review.md)
+checks the full path correspondence, including overlapping bands and prime
+2. This is a reviewed written argument, not another Lean-checked theorem.
+
+Using that formula, a further [reviewed proof](a277439/independent-track/quadratic_family.md)
+excludes **both n=2p^2-1 and n=2p^2+1 for every prime p**. For odd p, every
+minus instance lies in the residual H2 class; only part of the plus family
+does. The independent exact checks cover both signs for 37 primes and
+2,816 auxiliary coefficient identities. The infinite conclusions rest on
+the written proofs, not those finite checks. These family proofs have not
+yet been formalized in Lean.
+
+A separate [power-neighbor search](a277439/power_neighbor_track/README.md)
+excluded 160 selected prime-power cases and left 46 eligible cases
+unprocessed. It found additional exact cancellations of the original
+neighbor primes, then certified non-equality using other primes. Its counts
+must not be added to the earlier 97 as if the datasets were disjoint.
 
 ## Evidence and reproduction
 
@@ -139,6 +167,13 @@ canonical target modules themselves contain the venue's unproved `main`
 declarations; successful auxiliary checks must not depend on those declarations
 or on `sorryAx`.
 
+For the A277439 proof modules, after preparing the pinned project and placing
+Lean 4.33.1 on PATH, run
+`bash research/oeis-2026-12-01/a277439/verify_lean.sh` from the repository.
+The script stages the canonical statement and builds LargePrime,
+ValuationKernel, and KernelParity in dependency order, printing their axiom
+audits. It does not require an OMAResearch library entry in the Lake file.
+
 ## Next research priority
 
 Focus on composite neighbors whose prime factors all lie below sqrt(n+1).
@@ -152,3 +187,10 @@ n. Exact failed-route examples and the remaining mathematical gap are
 recorded in [H2 notes](a277439/h2_formal_notes.md),
 [series and structural notes](a277439/theory/square_boundary_and_series.md),
 and [the dependency-prime bound probe](a277439/closure_bound_notes.md).
+The [odd-sector analysis](a277439/odd_sector_track/README.md) and
+[fresh independent assessment](a277439/fresh_global_notes.md) record further
+global deductions and explicit failures of proposed noncancellation rules.
+A [focused H2 falsification attempt](a277439/odd_sector_track/h2_falsification/README.md)
+found 11 antiparallel sector pairs through 100,000,000, all already in H1.
+This leaves H2-only sector separation as an unproved candidate. The concise
+[research state](a277439/RESEARCH_STATE.md) identifies the exact outstanding gap.

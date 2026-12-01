@@ -1,0 +1,12 @@
+{
+  "source_vector_bound": 50000,
+  "m_min_exclusive": 200000,
+  "P_Q_odd_distinct_primes": true,
+  "additional_restrictions": "P^2 <=50000; P*Q<=50000; Q<=P^2; at least one of m\u00b12 prime",
+  "eligible_cases": 641,
+  "largest_eligible_m": 9543841,
+  "at_least_one_own_coordinate_zero": 43,
+  "all_own_coordinates_zero_records": [],
+  "seconds": 0.7713891740004328,
+  "scope": "A parameter grid, not a contiguous range."
+}

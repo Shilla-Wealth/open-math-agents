@@ -62,6 +62,34 @@ It proves precisely the obstruction needed to eliminate the large-prime
 case. The separate note `large_prime_lemma.md` gives a sharper proposed
 closed formula; that formula is not needed by the checked theorem.
 
+## Two further checked modules
+
+`ValuationKernel.lean` extends the support argument to a universal integer
+kernel E(a,t), defined by a terminating smaller-divisor recurrence. For every
+prime p and positive a,t satisfying t<p and 2a<=p+t+1, it proves
+
+    v_p(c(a(p-1)+t)) = E(a,t).
+
+The accompanying `kernel_obstruction` theorem proves non-equality whenever
+a!=t and E(a,t)!=0. The restriction a!=t matters: at a=t the nonzero
+valuation merely matches the numerator's own prime factor.
+
+`KernelParity.lean` proves that, when a is odd, E(a,t) is nonnegative for
+odd t and nonpositive for even t. All contributing child terms then have
+the same sign in the recurrence, so a single nonzero child forces E(a,t)
+to be nonzero. This supplies a checked noncancellation criterion within
+that kernel.
+
+These results do not guarantee a suitable prime p and parameters a,t for
+every non-twin n. Even within the strip, a kernel value can be zero because
+there is no contributing path. The unresolved global assertion must still
+establish a prime witness for every remaining index, accounting for the
+possibility of cancellation across different coefficient bands.
+
+The kernel module was independently recompiled and mathematically reviewed;
+see `independent-track/kernel_review.md`. All printed dependencies of the
+three modules are the same standard axiom set reported below.
+
 ## Trust and reproduction
 
 The source imports `OMAStatements.S_oeis_a277439` and Mathlib. It uses the
@@ -90,3 +118,10 @@ module, run from that project:
 The checked general theorem is independent of the separate finite-range
 computational searches. Those searches provide additional evidence but do
 not discharge the remaining unrestricted case.
+
+`verify_lean.sh` provides a portable staging and build sequence for all three
+modules. Run it with Lean 4.33.1 on PATH after preparing the pinned project.
+It copies the canonical statement and research modules into the project and
+builds their `.olean` files in dependency order. An optional first argument
+selects another prepared project directory. The end-to-end output is kept
+in `complete-lean-audit.log`.

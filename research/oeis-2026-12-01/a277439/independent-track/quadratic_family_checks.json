@@ -1,0 +1,3653 @@
+{
+  "minus_claim": "v_p(c(2*p^2-1)) is -4 for p=3; -2 for p>3 satisfying either the Mersenne condition or 2*p-1 a power of 3; -3 otherwise, including p=2",
+  "plus_claim": "v_p(c(2*p^2+1)) is -3 plus 1 when 2*p+1=5*3^r with odd r>=1, plus (-1)^s when p+1=3*2^s with s>=1; these corrections are disjoint, and p=2 also has value -3",
+  "status": "Exact finite independent checks of separately proved mathematical infinite families; not a solution of full A277439 and not a Lean proof",
+  "arithmetic": "Exact Python integers; exhaustive trial-division primality in the stated finite range",
+  "canonical_recurrence_method": "Independent proper-divisor valuation sieve, not the universal kernel",
+  "prime_bound_inclusive": 157,
+  "prime_cases_per_family": 37,
+  "total_index_cases": 74,
+  "maximum_n": 49299,
+  "auxiliary_endpoint_checks": 1024,
+  "auxiliary_odd_coefficient_checks": 512,
+  "auxiliary_plus_odd_coefficient_checks": 512,
+  "auxiliary_second_endpoint_checks": 512,
+  "auxiliary_third_endpoint_checks": 256,
+  "case_counts": {
+    "minus": {
+      "prime_2_direct_case": 1,
+      "prime_3_exception": 1,
+      "twice_prime_minus_1_power_of_3": 2,
+      "mersenne_prime_gt_3": 3,
+      "ordinary_case": 30
+    },
+    "plus": {
+      "prime_2_direct_case": 1,
+      "ordinary_case": 30,
+      "three_times_power_of_2_odd": 2,
+      "five_times_odd_power_of_3": 2,
+      "three_times_power_of_2_even": 2
+    }
+  },
+  "H2_primes_in_finite_check": {
+    "minus": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47,
+      53,
+      59,
+      61,
+      67,
+      71,
+      73,
+      79,
+      83,
+      89,
+      97,
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149,
+      151,
+      157
+    ],
+    "plus": [
+      7,
+      13,
+      31,
+      41,
+      43,
+      47,
+      73,
+      83,
+      157
+    ]
+  },
+  "all_checks_passed": true,
+  "rows": [
+    {
+      "p": 2,
+      "offset": -1,
+      "n": 7,
+      "case": "prime_2_direct_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 3,
+          "b": 1,
+          "coefficient": -1
+        },
+        {
+          "r": 1,
+          "a": 4,
+          "b": -1,
+          "coefficient": -1
+        },
+        {
+          "r": 1,
+          "a": 5,
+          "b": -3,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 6,
+          "b": -5,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 2,
+      "offset": 1,
+      "n": 9,
+      "case": "prime_2_direct_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 4,
+          "b": 1,
+          "coefficient": -1
+        },
+        {
+          "r": 1,
+          "a": 5,
+          "b": -1,
+          "coefficient": -1
+        },
+        {
+          "r": 1,
+          "a": 6,
+          "b": -3,
+          "coefficient": 1
+        },
+        {
+          "r": 1,
+          "a": 7,
+          "b": -5,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 8,
+          "b": -7,
+          "coefficient": -1
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 3,
+      "offset": -1,
+      "n": 17,
+      "case": "prime_3_exception",
+      "canonical_recurrence_valuation": -4,
+      "kernel_alias_valuation": -4,
+      "closed_formula_valuation": -4,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 5,
+          "b": 2,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 6,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 7,
+          "b": -4,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 8,
+          "b": -7,
+          "coefficient": -1
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 3,
+      "offset": 1,
+      "n": 19,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 5,
+          "b": 4,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 6,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 7,
+          "b": -2,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 8,
+          "b": -5,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 9,
+          "b": -8,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 5,
+      "offset": -1,
+      "n": 49,
+      "case": "twice_prime_minus_1_power_of_3",
+      "canonical_recurrence_valuation": -2,
+      "kernel_alias_valuation": -2,
+      "closed_formula_valuation": -2,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 9,
+          "b": 4,
+          "coefficient": 1
+        },
+        {
+          "r": 1,
+          "a": 10,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 11,
+          "b": -6,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 12,
+          "b": -11,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 5,
+      "offset": 1,
+      "n": 51,
+      "case": "three_times_power_of_2_odd",
+      "canonical_recurrence_valuation": -4,
+      "kernel_alias_valuation": -4,
+      "closed_formula_valuation": -4,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 9,
+          "b": 6,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 10,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 11,
+          "b": -4,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 12,
+          "b": -9,
+          "coefficient": -1
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        13
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 7,
+      "offset": -1,
+      "n": 97,
+      "case": "mersenne_prime_gt_3",
+      "canonical_recurrence_valuation": -2,
+      "kernel_alias_valuation": -2,
+      "closed_formula_valuation": -2,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 13,
+          "b": 6,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 14,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 15,
+          "b": -8,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 16,
+          "b": -15,
+          "coefficient": 1
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        7
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 7,
+      "offset": 1,
+      "n": 99,
+      "case": "five_times_odd_power_of_3",
+      "canonical_recurrence_valuation": -2,
+      "kernel_alias_valuation": -2,
+      "closed_formula_valuation": -2,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 13,
+          "b": 8,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 14,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 15,
+          "b": -6,
+          "coefficient": 1
+        },
+        {
+          "r": 1,
+          "a": 16,
+          "b": -13,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        7
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 11,
+      "offset": -1,
+      "n": 241,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 21,
+          "b": 10,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 22,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 23,
+          "b": -12,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 24,
+          "b": -23,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        11
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 11,
+      "offset": 1,
+      "n": 243,
+      "case": "three_times_power_of_2_even",
+      "canonical_recurrence_valuation": -2,
+      "kernel_alias_valuation": -2,
+      "closed_formula_valuation": -2,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 21,
+          "b": 12,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 22,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 23,
+          "b": -10,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 24,
+          "b": -21,
+          "coefficient": 1
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        11,
+        61
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 13,
+      "offset": -1,
+      "n": 337,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 25,
+          "b": 12,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 26,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 27,
+          "b": -14,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 28,
+          "b": -27,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        7,
+        13
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 13,
+      "offset": 1,
+      "n": 339,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 25,
+          "b": 14,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 26,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 27,
+          "b": -12,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 28,
+          "b": -25,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        13,
+        17
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 17,
+      "offset": -1,
+      "n": 577,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 33,
+          "b": 16,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 34,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 35,
+          "b": -18,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 36,
+          "b": -35,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        17
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 17,
+      "offset": 1,
+      "n": 579,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 33,
+          "b": 18,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 34,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 35,
+          "b": -16,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 36,
+          "b": -33,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        17,
+        29
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 19,
+      "offset": -1,
+      "n": 721,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 37,
+          "b": 18,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 38,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 39,
+          "b": -20,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 40,
+          "b": -39,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        19
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 19,
+      "offset": 1,
+      "n": 723,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 37,
+          "b": 20,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 38,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 39,
+          "b": -18,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 40,
+          "b": -37,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        19,
+        181
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 23,
+      "offset": -1,
+      "n": 1057,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 45,
+          "b": 22,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 46,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 47,
+          "b": -24,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 48,
+          "b": -47,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        11,
+        23
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 23,
+      "offset": 1,
+      "n": 1059,
+      "case": "three_times_power_of_2_odd",
+      "canonical_recurrence_valuation": -4,
+      "kernel_alias_valuation": -4,
+      "closed_formula_valuation": -4,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 45,
+          "b": 24,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 46,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 47,
+          "b": -22,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 48,
+          "b": -45,
+          "coefficient": -1
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        23,
+        53
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 29,
+      "offset": -1,
+      "n": 1681,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 57,
+          "b": 28,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 58,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 59,
+          "b": -30,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 60,
+          "b": -59,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        7,
+        29
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 29,
+      "offset": 1,
+      "n": 1683,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 57,
+          "b": 30,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 58,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 59,
+          "b": -28,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 60,
+          "b": -57,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        29,
+        421
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 31,
+      "offset": -1,
+      "n": 1921,
+      "case": "mersenne_prime_gt_3",
+      "canonical_recurrence_valuation": -2,
+      "kernel_alias_valuation": -2,
+      "closed_formula_valuation": -2,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 61,
+          "b": 30,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 62,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 63,
+          "b": -32,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 64,
+          "b": -63,
+          "coefficient": 1
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        31
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 31,
+      "offset": 1,
+      "n": 1923,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 61,
+          "b": 32,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 62,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 63,
+          "b": -30,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 64,
+          "b": -61,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        13,
+        31,
+        37
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 37,
+      "offset": -1,
+      "n": 2737,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 73,
+          "b": 36,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 74,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 75,
+          "b": -38,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 76,
+          "b": -75,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        19,
+        37
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 37,
+      "offset": 1,
+      "n": 2739,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 73,
+          "b": 38,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 74,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 75,
+          "b": -36,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 76,
+          "b": -73,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        37,
+        137
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 41,
+      "offset": -1,
+      "n": 3361,
+      "case": "twice_prime_minus_1_power_of_3",
+      "canonical_recurrence_valuation": -2,
+      "kernel_alias_valuation": -2,
+      "closed_formula_valuation": -2,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 81,
+          "b": 40,
+          "coefficient": 1
+        },
+        {
+          "r": 1,
+          "a": 82,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 83,
+          "b": -42,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 84,
+          "b": -83,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        7,
+        41
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 41,
+      "offset": 1,
+      "n": 3363,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 81,
+          "b": 42,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 82,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 83,
+          "b": -40,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 84,
+          "b": -81,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        29,
+        41
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 43,
+      "offset": -1,
+      "n": 3697,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 85,
+          "b": 42,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 86,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 87,
+          "b": -44,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 88,
+          "b": -87,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        7,
+        11,
+        43
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 43,
+      "offset": 1,
+      "n": 3699,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 85,
+          "b": 44,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 86,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 87,
+          "b": -42,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 88,
+          "b": -85,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        37,
+        43
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 47,
+      "offset": -1,
+      "n": 4417,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 93,
+          "b": 46,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 94,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 95,
+          "b": -48,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 96,
+          "b": -95,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        23,
+        47
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 47,
+      "offset": 1,
+      "n": 4419,
+      "case": "three_times_power_of_2_even",
+      "canonical_recurrence_valuation": -2,
+      "kernel_alias_valuation": -2,
+      "closed_formula_valuation": -2,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 93,
+          "b": 48,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 94,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 95,
+          "b": -46,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 96,
+          "b": -93,
+          "coefficient": 1
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        13,
+        17,
+        47
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 53,
+      "offset": -1,
+      "n": 5617,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 105,
+          "b": 52,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 106,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 107,
+          "b": -54,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 108,
+          "b": -107,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        13,
+        53
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 53,
+      "offset": 1,
+      "n": 5619,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 105,
+          "b": 54,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 106,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 107,
+          "b": -52,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 108,
+          "b": -105,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        53,
+        281
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 59,
+      "offset": -1,
+      "n": 6961,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 117,
+          "b": 58,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 118,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 119,
+          "b": -60,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 120,
+          "b": -119,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        29,
+        59
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 59,
+      "offset": 1,
+      "n": 6963,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 117,
+          "b": 60,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 118,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 119,
+          "b": -58,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 120,
+          "b": -117,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        59,
+        1741
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 61,
+      "offset": -1,
+      "n": 7441,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 121,
+          "b": 60,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 122,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 123,
+          "b": -62,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 124,
+          "b": -123,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        31,
+        61
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 61,
+      "offset": 1,
+      "n": 7443,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 121,
+          "b": 62,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 122,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 123,
+          "b": -60,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 124,
+          "b": -121,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        61,
+        1861
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 67,
+      "offset": -1,
+      "n": 8977,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 133,
+          "b": 66,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 134,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 135,
+          "b": -68,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 136,
+          "b": -135,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        11,
+        17,
+        67
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 67,
+      "offset": 1,
+      "n": 8979,
+      "case": "five_times_odd_power_of_3",
+      "canonical_recurrence_valuation": -2,
+      "kernel_alias_valuation": -2,
+      "closed_formula_valuation": -2,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 133,
+          "b": 68,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 134,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 135,
+          "b": -66,
+          "coefficient": 1
+        },
+        {
+          "r": 1,
+          "a": 136,
+          "b": -133,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        67,
+        449
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 71,
+      "offset": -1,
+      "n": 10081,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 141,
+          "b": 70,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 142,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 143,
+          "b": -72,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 144,
+          "b": -143,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        7,
+        71
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 71,
+      "offset": 1,
+      "n": 10083,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 141,
+          "b": 72,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 142,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 143,
+          "b": -70,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 144,
+          "b": -141,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        71,
+        2521
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 73,
+      "offset": -1,
+      "n": 10657,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 145,
+          "b": 72,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 146,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 147,
+          "b": -74,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 148,
+          "b": -147,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        37,
+        73
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 73,
+      "offset": 1,
+      "n": 10659,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 145,
+          "b": 74,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 146,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 147,
+          "b": -72,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 148,
+          "b": -145,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        13,
+        41,
+        73
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 79,
+      "offset": -1,
+      "n": 12481,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 157,
+          "b": 78,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 158,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 159,
+          "b": -80,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 160,
+          "b": -159,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        13,
+        79
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 79,
+      "offset": 1,
+      "n": 12483,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 157,
+          "b": 80,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 158,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 159,
+          "b": -78,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 160,
+          "b": -157,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        79,
+        3121
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 83,
+      "offset": -1,
+      "n": 13777,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 165,
+          "b": 82,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 166,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 167,
+          "b": -84,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 168,
+          "b": -167,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        7,
+        41,
+        83
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 83,
+      "offset": 1,
+      "n": 13779,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 165,
+          "b": 84,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 166,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 167,
+          "b": -82,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 168,
+          "b": -165,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        13,
+        53,
+        83
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 89,
+      "offset": -1,
+      "n": 15841,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 177,
+          "b": 88,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 178,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 179,
+          "b": -90,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 180,
+          "b": -179,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        11,
+        89
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 89,
+      "offset": 1,
+      "n": 15843,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 177,
+          "b": 90,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 178,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 179,
+          "b": -88,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 180,
+          "b": -177,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        17,
+        89,
+        233
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 97,
+      "offset": -1,
+      "n": 18817,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 193,
+          "b": 96,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 194,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 195,
+          "b": -98,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 196,
+          "b": -195,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        7,
+        97
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 97,
+      "offset": 1,
+      "n": 18819,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 193,
+          "b": 98,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 194,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 195,
+          "b": -96,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 196,
+          "b": -193,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        97,
+        941
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 101,
+      "offset": -1,
+      "n": 20401,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 201,
+          "b": 100,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 202,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 203,
+          "b": -102,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 204,
+          "b": -203,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        17,
+        101
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 101,
+      "offset": 1,
+      "n": 20403,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 201,
+          "b": 102,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 202,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 203,
+          "b": -100,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 204,
+          "b": -201,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        101,
+        5101
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 103,
+      "offset": -1,
+      "n": 21217,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 205,
+          "b": 102,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 206,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 207,
+          "b": -104,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 208,
+          "b": -207,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        13,
+        17,
+        103
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 103,
+      "offset": 1,
+      "n": 21219,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 205,
+          "b": 104,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 206,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 207,
+          "b": -102,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 208,
+          "b": -205,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        103,
+        1061
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 107,
+      "offset": -1,
+      "n": 22897,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 213,
+          "b": 106,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 214,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 215,
+          "b": -108,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 216,
+          "b": -215,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        53,
+        107
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 107,
+      "offset": 1,
+      "n": 22899,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 213,
+          "b": 108,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 214,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 215,
+          "b": -106,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 216,
+          "b": -213,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        107,
+        229
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 109,
+      "offset": -1,
+      "n": 23761,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 217,
+          "b": 108,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 218,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 219,
+          "b": -110,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 220,
+          "b": -219,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        11,
+        109
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 109,
+      "offset": 1,
+      "n": 23763,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 217,
+          "b": 110,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 218,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 219,
+          "b": -108,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 220,
+          "b": -217,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        13,
+        109,
+        457
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 113,
+      "offset": -1,
+      "n": 25537,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 225,
+          "b": 112,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 226,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 227,
+          "b": -114,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 228,
+          "b": -227,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        7,
+        19,
+        113
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 113,
+      "offset": 1,
+      "n": 25539,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 225,
+          "b": 114,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 226,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 227,
+          "b": -112,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 228,
+          "b": -225,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        113,
+        1277
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 127,
+      "offset": -1,
+      "n": 32257,
+      "case": "mersenne_prime_gt_3",
+      "canonical_recurrence_valuation": -2,
+      "kernel_alias_valuation": -2,
+      "closed_formula_valuation": -2,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 253,
+          "b": 126,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 254,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 255,
+          "b": -128,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 256,
+          "b": -255,
+          "coefficient": 1
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        7,
+        127
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 127,
+      "offset": 1,
+      "n": 32259,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 253,
+          "b": 128,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 254,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 255,
+          "b": -126,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 256,
+          "b": -253,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        127,
+        1613
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 131,
+      "offset": -1,
+      "n": 34321,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 261,
+          "b": 130,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 262,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 263,
+          "b": -132,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 264,
+          "b": -263,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        11,
+        13,
+        131
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 131,
+      "offset": 1,
+      "n": 34323,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 261,
+          "b": 132,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 262,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 263,
+          "b": -130,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 264,
+          "b": -261,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        131,
+        8581
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 137,
+      "offset": -1,
+      "n": 37537,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 273,
+          "b": 136,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 274,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 275,
+          "b": -138,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 276,
+          "b": -275,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        17,
+        23,
+        137
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 137,
+      "offset": 1,
+      "n": 37539,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 273,
+          "b": 138,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 274,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 275,
+          "b": -136,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 276,
+          "b": -273,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        137,
+        1877
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 139,
+      "offset": -1,
+      "n": 38641,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 277,
+          "b": 138,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 278,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 279,
+          "b": -140,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 280,
+          "b": -279,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        7,
+        23,
+        139
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 139,
+      "offset": 1,
+      "n": 38643,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 277,
+          "b": 140,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 278,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 279,
+          "b": -138,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 280,
+          "b": -277,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        139,
+        9661
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 149,
+      "offset": -1,
+      "n": 44401,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 297,
+          "b": 148,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 298,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 299,
+          "b": -150,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 300,
+          "b": -299,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        37,
+        149
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 149,
+      "offset": 1,
+      "n": 44403,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 297,
+          "b": 150,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 298,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 299,
+          "b": -148,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 300,
+          "b": -297,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        17,
+        149,
+        653
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 151,
+      "offset": -1,
+      "n": 45601,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 301,
+          "b": 150,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 302,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 303,
+          "b": -152,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 304,
+          "b": -303,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        5,
+        19,
+        151
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 151,
+      "offset": 1,
+      "n": 45603,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 301,
+          "b": 152,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 302,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 303,
+          "b": -150,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 304,
+          "b": -301,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        13,
+        151,
+        877
+      ],
+      "in_residual_H2_family": false
+    },
+    {
+      "p": 157,
+      "offset": -1,
+      "n": 49297,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 313,
+          "b": 156,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 314,
+          "b": -1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 315,
+          "b": -158,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 316,
+          "b": -315,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": -1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        3,
+        13,
+        79,
+        157
+      ],
+      "in_residual_H2_family": true
+    },
+    {
+      "p": 157,
+      "offset": 1,
+      "n": 49299,
+      "case": "ordinary_case",
+      "canonical_recurrence_valuation": -3,
+      "kernel_alias_valuation": -3,
+      "closed_formula_valuation": -3,
+      "alias_terms": [
+        {
+          "r": 1,
+          "a": 313,
+          "b": 158,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 314,
+          "b": 1,
+          "coefficient": -2
+        },
+        {
+          "r": 1,
+          "a": 315,
+          "b": -156,
+          "coefficient": 0
+        },
+        {
+          "r": 1,
+          "a": 316,
+          "b": -313,
+          "coefficient": 0
+        },
+        {
+          "r": 2,
+          "a": 2,
+          "b": 1,
+          "coefficient": -1
+        }
+      ],
+      "neighboring_prime_factors": [
+        2,
+        5,
+        17,
+        29,
+        157
+      ],
+      "in_residual_H2_family": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+ANTIPARALLEL n=323320 U=(-520,208) V=(380,-152) ratio=-19/26
+ANTIPARALLEL n=340947 U=(2,0) V=(-494,0) ratio=-247/1
+ANTIPARALLEL n=386325 U=(2,0) V=(-630,0) ratio=-315/1
+ANTIPARALLEL n=410352 U=(-55,33) V=(30,-18) ratio=-6/11
+ANTIPARALLEL n=1439760 U=(-63,27) V=(70,-30) ratio=-10/9
+ANTIPARALLEL n=3012618 U=(-88,32) V=(99,-36) ratio=-9/8
+ANTIPARALLEL n=3389628 U=(-258,129) V=(190,-95) ratio=-95/129
+ANTIPARALLEL n=10482810 U=(-92,46) V=(242,-121) ratio=-121/46
+ANTIPARALLEL n=67873242 U=(-560,245) V=(544,-238) ratio=-34/35
+ANTIPARALLEL n=73785483 U=(2,0) V=(-23077,0) ratio=-23077/2
+ANTIPARALLEL n=96632748 U=(-688,288) V=(301,-126) ratio=-7/16
+N=100000000 collinear_nonzero=23 antiparallel=11 reinforcing=12 jointzero_non_twin=0 det_negative=12689319 det_zero=24 det_positive=86870343 max_abs_valuation=312394 max_odd_count=114940 seconds=56.0626

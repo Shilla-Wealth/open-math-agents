@@ -1,0 +1,34 @@
+{
+  "N": 200000,
+  "method": "full exact prime-exponent vectors, with divisor sums calculated once",
+  "seconds": 8.93272052500015,
+  "all_own_prime_cancellation_records": [
+    {
+      "m": 2401,
+      "factorization": {
+        "7": 4
+      },
+      "all_own_prime_coordinates_zero": true,
+      "is_P2Q": false,
+      "D_vector": {
+        "3": -12,
+        "2": -37,
+        "5": 2,
+        "13": 2,
+        "19": -3,
+        "23": 1,
+        "17": 3,
+        "43": -2
+      },
+      "nonzero_witness": {
+        "p": 43,
+        "valuation": -2
+      },
+      "prime_other_neighbors": [
+        2399
+      ]
+    }
+  ],
+  "unit_D_candidates": [],
+  "purpose": "Test the all-own-prime shortcut and find difficult original candidates; not another general equality-range certificate."
+}
