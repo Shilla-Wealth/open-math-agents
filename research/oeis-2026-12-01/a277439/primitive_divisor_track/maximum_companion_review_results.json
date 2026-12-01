@@ -1,0 +1,228 @@
+{
+  "method": "independent literal quotient-indexed canonical Fractions",
+  "declared_positive_cases": [
+    [
+      38,
+      7
+    ],
+    [
+      40,
+      7
+    ],
+    [
+      44,
+      7
+    ],
+    [
+      46,
+      7
+    ],
+    [
+      126,
+      13
+    ]
+  ],
+  "declared_excluded_endpoints": [
+    [
+      26,
+      5
+    ],
+    [
+      34,
+      5
+    ]
+  ],
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "n": 38,
+      "ell": 7,
+      "maximum_child": 13,
+      "selected_branch": 39,
+      "branch_cofactor": 3,
+      "full_actual_support": [
+        3,
+        13
+      ],
+      "S": {
+        "numerator": "13",
+        "denominator": "28",
+        "numerator_bits": 4,
+        "denominator_bits": 5
+      },
+      "c": {
+        "numerator": "1064",
+        "denominator": "13",
+        "numerator_bits": 11,
+        "denominator_bits": 4
+      },
+      "S_valuation": -1,
+      "c_valuation": 1,
+      "criterion_satisfied": true
+    },
+    {
+      "n": 40,
+      "ell": 7,
+      "maximum_child": 13,
+      "selected_branch": 39,
+      "branch_cofactor": 3,
+      "full_actual_support": [
+        3,
+        13
+      ],
+      "S": {
+        "numerator": "13",
+        "denominator": "28",
+        "numerator_bits": 4,
+        "denominator_bits": 5
+      },
+      "c": {
+        "numerator": "1120",
+        "denominator": "13",
+        "numerator_bits": 11,
+        "denominator_bits": 4
+      },
+      "S_valuation": -1,
+      "c_valuation": 1,
+      "criterion_satisfied": true
+    },
+    {
+      "n": 44,
+      "ell": 7,
+      "maximum_child": 15,
+      "selected_branch": 45,
+      "branch_cofactor": 3,
+      "full_actual_support": [
+        3,
+        5,
+        9,
+        15
+      ],
+      "S": {
+        "numerator": "3645",
+        "denominator": "7168",
+        "numerator_bits": 12,
+        "denominator_bits": 13
+      },
+      "c": {
+        "numerator": "315392",
+        "denominator": "3645",
+        "numerator_bits": 19,
+        "denominator_bits": 12
+      },
+      "S_valuation": -1,
+      "c_valuation": 1,
+      "criterion_satisfied": true
+    },
+    {
+      "n": 46,
+      "ell": 7,
+      "maximum_child": 15,
+      "selected_branch": 45,
+      "branch_cofactor": 3,
+      "full_actual_support": [
+        3,
+        5,
+        9,
+        15
+      ],
+      "S": {
+        "numerator": "3645",
+        "denominator": "7168",
+        "numerator_bits": 12,
+        "denominator_bits": 13
+      },
+      "c": {
+        "numerator": "329728",
+        "denominator": "3645",
+        "numerator_bits": 19,
+        "denominator_bits": 12
+      },
+      "S_valuation": -1,
+      "c_valuation": 1,
+      "criterion_satisfied": true
+    },
+    {
+      "n": 126,
+      "ell": 13,
+      "maximum_child": 25,
+      "selected_branch": 125,
+      "branch_cofactor": 5,
+      "full_actual_support": [
+        5,
+        25
+      ],
+      "S": {
+        "numerator": "875",
+        "denominator": "119808",
+        "numerator_bits": 10,
+        "denominator_bits": 17
+      },
+      "c": {
+        "numerator": "2156544",
+        "denominator": "125",
+        "numerator_bits": 22,
+        "denominator_bits": 7
+      },
+      "S_valuation": -1,
+      "c_valuation": 1,
+      "criterion_satisfied": true
+    },
+    {
+      "n": 26,
+      "ell": 5,
+      "maximum_child": 9,
+      "selected_branch": 27,
+      "branch_cofactor": 3,
+      "full_actual_support": [
+        3,
+        5,
+        9
+      ],
+      "S": {
+        "numerator": "27",
+        "denominator": "32",
+        "numerator_bits": 5,
+        "denominator_bits": 6
+      },
+      "c": {
+        "numerator": "832",
+        "denominator": "27",
+        "numerator_bits": 10,
+        "denominator_bits": 5
+      },
+      "S_valuation": 0,
+      "c_valuation": 0,
+      "criterion_satisfied": false
+    },
+    {
+      "n": 34,
+      "ell": 5,
+      "maximum_child": 11,
+      "selected_branch": 33,
+      "branch_cofactor": 3,
+      "full_actual_support": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "S": {
+        "numerator": "77",
+        "denominator": "2304",
+        "numerator_bits": 7,
+        "denominator_bits": 12
+      },
+      "c": {
+        "numerator": "78336",
+        "denominator": "77",
+        "numerator_bits": 17,
+        "denominator_bits": 7
+      },
+      "S_valuation": 0,
+      "c_valuation": 0,
+      "criterion_satisfied": false
+    }
+  ],
+  "scope": "Fixed boundary examples support the separate all-parameter proof; original A277439 remains open."
+}

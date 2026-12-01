@@ -1,0 +1,199 @@
+{
+  "cap": 2001,
+  "purpose": "Falsify the precise claim T(D(m))<=0 for odd m, strict for Omega(m)>=3, using the odd-prime c-basis residual.",
+  "definition": "T(2)=1, T(c(p))=0 for odd prime p; unique integer additive homomorphism.",
+  "first_positive_divisor_product": 711,
+  "first_deep_zero_divisor_product": 1455,
+  "first_zero_odd_composite_term": 51,
+  "samples": [
+    {
+      "m": 9,
+      "Omega": 2,
+      "T_c": -2,
+      "T_D": 0,
+      "D_prime_exponents": {
+        "2": -1,
+        "3": 1
+      }
+    },
+    {
+      "m": 15,
+      "Omega": 2,
+      "T_c": -4,
+      "T_D": 0,
+      "D_prime_exponents": {
+        "2": -2,
+        "5": 1
+      }
+    },
+    {
+      "m": 25,
+      "Omega": 2,
+      "T_c": -8,
+      "T_D": 0,
+      "D_prime_exponents": {
+        "2": -1,
+        "3": -1,
+        "5": 1
+      }
+    },
+    {
+      "m": 27,
+      "Omega": 3,
+      "T_c": -6,
+      "T_D": -2,
+      "D_prime_exponents": {
+        "2": -4,
+        "3": 4,
+        "5": -1
+      }
+    },
+    {
+      "m": 45,
+      "Omega": 3,
+      "T_c": -7,
+      "T_D": -6,
+      "D_prime_exponents": {
+        "2": -10,
+        "3": 6,
+        "5": 1,
+        "7": -1
+      }
+    },
+    {
+      "m": 49,
+      "Omega": 2,
+      "T_c": -7,
+      "T_D": 0,
+      "D_prime_exponents": {
+        "2": -3,
+        "3": -1,
+        "7": 1
+      }
+    },
+    {
+      "m": 51,
+      "Omega": 2,
+      "T_c": 0,
+      "T_D": 0,
+      "D_prime_exponents": {
+        "2": -6,
+        "3": -3,
+        "5": 1,
+        "17": 1
+      }
+    },
+    {
+      "m": 99,
+      "Omega": 3,
+      "T_c": 2,
+      "T_D": -6,
+      "D_prime_exponents": {
+        "2": -16,
+        "3": 9,
+        "5": -2,
+        "11": 2,
+        "17": -1
+      }
+    },
+    {
+      "m": 125,
+      "Omega": 3,
+      "T_c": -17,
+      "T_D": -8,
+      "D_prime_exponents": {
+        "2": -10,
+        "3": -2,
+        "5": 3,
+        "7": 1,
+        "13": -1
+      }
+    },
+    {
+      "m": 165,
+      "Omega": 3,
+      "T_c": -23,
+      "T_D": -17,
+      "D_prime_exponents": {
+        "2": -28,
+        "3": 2,
+        "5": 2,
+        "7": -3,
+        "11": 3,
+        "13": 1,
+        "17": -1
+      }
+    },
+    {
+      "m": 243,
+      "Omega": 5,
+      "T_c": -2,
+      "T_D": -27,
+      "D_prime_exponents": {
+        "2": -20,
+        "3": 18,
+        "5": -2,
+        "7": 1,
+        "11": -1,
+        "41": -1
+      }
+    },
+    {
+      "m": 711,
+      "Omega": 3,
+      "T_c": -79,
+      "T_D": 5,
+      "D_prime_exponents": {
+        "2": -33,
+        "3": 18,
+        "5": 2,
+        "7": -2,
+        "11": 1,
+        "13": -1,
+        "17": -2,
+        "59": -1,
+        "79": 2
+      }
+    },
+    {
+      "m": 723,
+      "Omega": 2,
+      "T_c": 24,
+      "T_D": 0,
+      "D_prime_exponents": {
+        "2": -40,
+        "3": -1,
+        "5": -3,
+        "7": 3,
+        "11": -3,
+        "13": -1,
+        "17": 1,
+        "31": -1,
+        "61": 1,
+        "241": 1
+      }
+    },
+    {
+      "m": 1455,
+      "Omega": 3,
+      "T_c": -137,
+      "T_D": 0,
+      "D_prime_exponents": {
+        "2": -38,
+        "3": 5,
+        "5": -2,
+        "7": 1,
+        "11": -5,
+        "19": 1,
+        "23": 1,
+        "29": -2,
+        "31": -1,
+        "41": -1,
+        "61": 2,
+        "73": -1,
+        "97": 3
+      }
+    }
+  ],
+  "status": "Finite falsification check only; no universal inequality is assumed."
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "H2 specialization of the same declared 2001 prefix; no expansion",
+  "cap": 2001,
+  "H2_even_nontwins": 161,
+  "zero_residual_roots": [
+    {
+      "n": 10,
+      "factors": [
+        {
+          "3": 2
+        },
+        {
+          "11": 1
+        }
+      ],
+      "T_D_lower": 0,
+      "T_D_upper": 0
+    }
+  ],
+  "status": "Finite observations only; T(S(10))=0 already prevents a universal scalar nonvanishing claim."
+}

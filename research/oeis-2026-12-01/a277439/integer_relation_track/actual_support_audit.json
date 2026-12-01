@@ -1,0 +1,619 @@
+{
+  "status": "The declared actual-support theorem cases and sharp failed endpoint extensions are exactly verified; A277439 remains open.",
+  "declared_primes": [
+    7,
+    11,
+    13
+  ],
+  "declared_offsets": [
+    -4,
+    -2,
+    2,
+    4
+  ],
+  "family_cases": [
+    {
+      "n": 38,
+      "ell": 7,
+      "selected_branch": 39,
+      "child_maximum": 13,
+      "maximum_composite": false,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": true,
+      "actual_children": [
+        3,
+        13
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          13,
+          -1
+        ]
+      ],
+      "S_n": [
+        "13",
+        "28"
+      ],
+      "c_n": [
+        "1064",
+        "13"
+      ],
+      "valuation_S": -1,
+      "valuation_c": 1
+    },
+    {
+      "n": 40,
+      "ell": 7,
+      "selected_branch": 39,
+      "child_maximum": 13,
+      "maximum_composite": false,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": true,
+      "actual_children": [
+        3,
+        13
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          13,
+          -1
+        ]
+      ],
+      "S_n": [
+        "13",
+        "28"
+      ],
+      "c_n": [
+        "1120",
+        "13"
+      ],
+      "valuation_S": -1,
+      "valuation_c": 1
+    },
+    {
+      "n": 44,
+      "ell": 7,
+      "selected_branch": 45,
+      "child_maximum": 15,
+      "maximum_composite": true,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": true,
+      "actual_children": [
+        3,
+        5,
+        9,
+        15
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          15,
+          -1
+        ]
+      ],
+      "S_n": [
+        "3645",
+        "7168"
+      ],
+      "c_n": [
+        "315392",
+        "3645"
+      ],
+      "valuation_S": -1,
+      "valuation_c": 1
+    },
+    {
+      "n": 46,
+      "ell": 7,
+      "selected_branch": 45,
+      "child_maximum": 15,
+      "maximum_composite": true,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": true,
+      "actual_children": [
+        3,
+        5,
+        9,
+        15
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          15,
+          -1
+        ]
+      ],
+      "S_n": [
+        "3645",
+        "7168"
+      ],
+      "c_n": [
+        "329728",
+        "3645"
+      ],
+      "valuation_S": -1,
+      "valuation_c": 1
+    },
+    {
+      "n": 62,
+      "ell": 11,
+      "selected_branch": 63,
+      "child_maximum": 21,
+      "maximum_composite": true,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": true,
+      "actual_children": [
+        3,
+        7,
+        9,
+        21
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          21,
+          -1
+        ]
+      ],
+      "S_n": [
+        "107163",
+        "140800"
+      ],
+      "c_n": [
+        "8729600",
+        "107163"
+      ],
+      "valuation_S": -1,
+      "valuation_c": 1
+    },
+    {
+      "n": 64,
+      "ell": 11,
+      "selected_branch": 63,
+      "child_maximum": 21,
+      "maximum_composite": true,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": true,
+      "actual_children": [
+        3,
+        5,
+        7,
+        9,
+        13,
+        21
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          21,
+          -1
+        ]
+      ],
+      "S_n": [
+        "22113",
+        "112640"
+      ],
+      "c_n": [
+        "7208960",
+        "22113"
+      ],
+      "valuation_S": -1,
+      "valuation_c": 1
+    },
+    {
+      "n": 68,
+      "ell": 11,
+      "selected_branch": 69,
+      "child_maximum": 23,
+      "maximum_composite": false,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": true,
+      "actual_children": [
+        3,
+        23
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          23,
+          -1
+        ]
+      ],
+      "S_n": [
+        "115",
+        "2816"
+      ],
+      "c_n": [
+        "191488",
+        "115"
+      ],
+      "valuation_S": -1,
+      "valuation_c": 1
+    },
+    {
+      "n": 70,
+      "ell": 11,
+      "selected_branch": 69,
+      "child_maximum": 23,
+      "maximum_composite": false,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": true,
+      "actual_children": [
+        3,
+        23
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          23,
+          -1
+        ]
+      ],
+      "S_n": [
+        "115",
+        "2816"
+      ],
+      "c_n": [
+        "39424",
+        "23"
+      ],
+      "valuation_S": -1,
+      "valuation_c": 1
+    },
+    {
+      "n": 74,
+      "ell": 13,
+      "selected_branch": 75,
+      "child_maximum": 25,
+      "maximum_composite": true,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": true,
+      "actual_children": [
+        3,
+        5,
+        15,
+        25
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          25,
+          -1
+        ]
+      ],
+      "S_n": [
+        "5625",
+        "851968"
+      ],
+      "c_n": [
+        "63045632",
+        "5625"
+      ],
+      "valuation_S": -1,
+      "valuation_c": 1
+    },
+    {
+      "n": 76,
+      "ell": 13,
+      "selected_branch": 75,
+      "child_maximum": 25,
+      "maximum_composite": true,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": true,
+      "actual_children": [
+        3,
+        5,
+        7,
+        11,
+        15,
+        25
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          25,
+          -1
+        ]
+      ],
+      "S_n": [
+        "9625",
+        "54525952"
+      ],
+      "c_n": [
+        "4143972352",
+        "9625"
+      ],
+      "valuation_S": -1,
+      "valuation_c": 1
+    },
+    {
+      "n": 80,
+      "ell": 13,
+      "selected_branch": 81,
+      "child_maximum": 27,
+      "maximum_composite": true,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": true,
+      "actual_children": [
+        3,
+        9,
+        27
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          27,
+          -1
+        ]
+      ],
+      "S_n": [
+        "19683",
+        "11648"
+      ],
+      "c_n": [
+        "931840",
+        "19683"
+      ],
+      "valuation_S": -1,
+      "valuation_c": 1
+    },
+    {
+      "n": 82,
+      "ell": 13,
+      "selected_branch": 81,
+      "child_maximum": 27,
+      "maximum_composite": true,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": true,
+      "actual_children": [
+        3,
+        9,
+        27
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          27,
+          -1
+        ]
+      ],
+      "S_n": [
+        "19683",
+        "11648"
+      ],
+      "c_n": [
+        "955136",
+        "19683"
+      ],
+      "valuation_S": -1,
+      "valuation_c": 1
+    }
+  ],
+  "cofactor_five_case": {
+    "n": 126,
+    "ell": 13,
+    "selected_branch": 125,
+    "child_maximum": 25,
+    "maximum_composite": true,
+    "branch_cofactor": 5,
+    "cofactor_plus_two_less_than_ell": true,
+    "actual_children": [
+      5,
+      25
+    ],
+    "ell_coordinate_each_child": [
+      [
+        5,
+        0
+      ],
+      [
+        25,
+        -1
+      ]
+    ],
+    "S_n": [
+      "875",
+      "119808"
+    ],
+    "c_n": [
+      "2156544",
+      "125"
+    ],
+    "valuation_S": -1,
+    "valuation_c": 1
+  },
+  "failed_ell_five_endpoint_extensions": [
+    {
+      "n": 26,
+      "ell": 5,
+      "selected_branch": 27,
+      "child_maximum": 9,
+      "maximum_composite": true,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": false,
+      "actual_children": [
+        3,
+        5,
+        9
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          9,
+          -1
+        ]
+      ],
+      "S_n": [
+        "27",
+        "32"
+      ],
+      "c_n": [
+        "832",
+        "27"
+      ],
+      "valuation_S": 0,
+      "valuation_c": 0
+    },
+    {
+      "n": 34,
+      "ell": 5,
+      "selected_branch": 33,
+      "child_maximum": 11,
+      "maximum_composite": false,
+      "branch_cofactor": 3,
+      "cofactor_plus_two_less_than_ell": false,
+      "actual_children": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "ell_coordinate_each_child": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          -1
+        ]
+      ],
+      "S_n": [
+        "77",
+        "2304"
+      ],
+      "c_n": [
+        "78336",
+        "77"
+      ],
+      "valuation_S": 0,
+      "valuation_c": 0
+    }
+  ],
+  "scope": "Fifteen specified roots only; no prefix scan and no original counterexample."
+}

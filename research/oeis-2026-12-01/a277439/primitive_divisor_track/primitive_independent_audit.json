@@ -1,0 +1,351 @@
+{
+  "method": "literal quotient-indexed canonical Fraction recurrence, independently implemented",
+  "all_declared_scalar_coordinate_rows_checked": 15,
+  "fixed_primitive_failures": [
+    {
+      "p": 3,
+      "j": 5,
+      "ell": 11,
+      "residues_through_first_signed_order": [
+        3,
+        9,
+        5,
+        4,
+        1
+      ],
+      "term_valuations": [
+        0,
+        0,
+        0,
+        -1,
+        -2
+      ],
+      "D_valuation": -3,
+      "exact_D": {
+        "numerator": "8578797170610375",
+        "denominator": "7747278995456",
+        "numerator_bits": 53,
+        "denominator_bits": 43
+      }
+    },
+    {
+      "p": 5,
+      "j": 3,
+      "ell": 7,
+      "residues_through_first_signed_order": [
+        5,
+        4,
+        6
+      ],
+      "term_valuations": [
+        0,
+        1,
+        -3
+      ],
+      "D_valuation": -2,
+      "exact_D": {
+        "numerator": "312500",
+        "denominator": "4275482211",
+        "numerator_bits": 19,
+        "denominator_bits": 32
+      }
+    },
+    {
+      "p": 11,
+      "j": 3,
+      "ell": 7,
+      "residues_through_first_signed_order": [
+        4,
+        2,
+        1
+      ],
+      "term_valuations": [
+        0,
+        0,
+        2
+      ],
+      "D_valuation": 2,
+      "exact_D": {
+        "numerator": "21095404422162949771711",
+        "denominator": "28362737085051013150806131978410193277858124785424269312000000000",
+        "numerator_bits": 75,
+        "denominator_bits": 215
+      }
+    },
+    {
+      "p": 17,
+      "j": 3,
+      "ell": 7,
+      "residues_through_first_signed_order": [
+        3,
+        2,
+        6
+      ],
+      "term_valuations": [
+        0,
+        0,
+        0
+      ],
+      "D_valuation": 0,
+      "exact_D": {
+        "numerator": "213482517634621554749033865431238469104253",
+        "denominator": "219124127242921027293814755187397991060490396950737304378850010918194328489324152272393005669531974847549377650130050273006059520000000",
+        "numerator_bits": 138,
+        "denominator_bits": 447
+      }
+    },
+    {
+      "p": 19,
+      "j": 3,
+      "ell": 7,
+      "residues_through_first_signed_order": [
+        5,
+        4,
+        6
+      ],
+      "term_valuations": [
+        0,
+        1,
+        4
+      ],
+      "D_valuation": 5,
+      "exact_D": {
+        "numerator": "12177482771205725591301432325517288511045927076360479819069655981",
+        "denominator": "249264357444357915637863751851048319857664054604755254087066982773075600040723206922422585135622680495800778223121529887527970355145412126331749007360000000000000",
+        "numerator_bits": 213,
+        "denominator_bits": 537
+      }
+    }
+  ],
+  "primitive_zero_branch_cancellation": {
+    "M": 4913,
+    "ell": 7,
+    "D_M_minus_one": {
+      "numerator": "701946742341039242886578587494830485064353860802982898833310537275634257716724678237720331215595480741405610622320640000",
+      "denominator": "8149201102389030513443871170860307581458233167439191637631956413347543",
+      "numerator_bits": 399,
+      "denominator_bits": 233
+    },
+    "D_M_plus_one": {
+      "numerator": "17468367631767529319306813635998497017457656186692286179300626087524345266818088651467718594856897040146856695661121",
+      "denominator": "42387984300475361011012082263652852897960793204547650425539662628414243849815957803368448",
+      "numerator_bits": 383,
+      "denominator_bits": 295
+    },
+    "branch_valuations": [
+      7,
+      -7
+    ]
+  },
+  "fixed_band_checks": [
+    {
+      "ell": 5,
+      "strict_upper_index": 33,
+      "odd_coordinate_checks": 15
+    },
+    {
+      "ell": 7,
+      "strict_upper_index": 49,
+      "odd_coordinate_checks": 23
+    },
+    {
+      "ell": 11,
+      "strict_upper_index": 81,
+      "odd_coordinate_checks": 39
+    },
+    {
+      "ell": 19,
+      "strict_upper_index": 145,
+      "odd_coordinate_checks": 71
+    }
+  ],
+  "sharp_boundary_fractions": {
+    "c25": {
+      "numerator": "175",
+      "denominator": "19968",
+      "numerator_bits": 8,
+      "denominator_bits": 15
+    },
+    "c81": {
+      "numerator": "12538071",
+      "denominator": "92364800",
+      "numerator_bits": 24,
+      "denominator_bits": 27
+    }
+  },
+  "support_exclusion_examples": [
+    {
+      "p": 7,
+      "j": 3,
+      "M": 343,
+      "ell": 19,
+      "proper_divisor_source_closure": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        12,
+        13,
+        16,
+        24,
+        25,
+        49
+      ],
+      "D_M_valuation": 0,
+      "c_M_valuation": -3,
+      "D_next_power_valuation": -3,
+      "prime_other_neighbor": 2399,
+      "original_root": 2400,
+      "H2": true,
+      "only_composite_neighbor_prime_square": 49,
+      "original_root_prime_valuation": 3,
+      "original_index_prime_valuation": 0,
+      "exact_c_original_root": {
+        "numerator": "88927041332193290744758272",
+        "denominator": "19096831",
+        "numerator_bits": 87,
+        "denominator_bits": 25
+      },
+      "exact_D_next_power": {
+        "numerator": "477420775",
+        "denominator": "926323347210346778591232",
+        "numerator_bits": 29,
+        "denominator_bits": 80
+      }
+    },
+    {
+      "p": 3,
+      "j": 8,
+      "M": 6561,
+      "ell": 193,
+      "proper_divisor_source_closure": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42,
+        44,
+        45,
+        46,
+        49,
+        52,
+        54,
+        55,
+        56,
+        60,
+        61,
+        68,
+        69,
+        73,
+        78,
+        81,
+        84,
+        91,
+        92,
+        104,
+        109,
+        110,
+        121,
+        122,
+        136,
+        137,
+        146,
+        156,
+        182,
+        183,
+        219,
+        243,
+        273,
+        274,
+        364,
+        365,
+        546,
+        547,
+        729,
+        1093,
+        1094,
+        2187
+      ],
+      "D_M_valuation": 0,
+      "c_M_valuation": -2,
+      "D_next_power_valuation": -2,
+      "prime_other_neighbor": 19681,
+      "original_root": 19682,
+      "H2": true,
+      "only_composite_neighbor_prime_square": 9,
+      "original_root_prime_valuation": 2,
+      "original_index_prime_valuation": 0,
+      "exact_c_original_root": {
+        "numerator": "281845966224045522561527805272090441013225609316002163390328634603796166014404034013343912783570080391901139002746338001920852713881882103337602734547825328128000000000000000000",
+        "denominator": "1743676566756765708522240192241189793714952321272434190046858506223893981515429525335083389953",
+        "numerator_bits": 587,
+        "denominator_bits": 310
+      },
+      "exact_D_next_power": {
+        "numerator": "1743676566756765708522240192241189793714952321272434190046858506223893981515429525335083389953",
+        "denominator": "14319986090033813766971232866176732090906696947261567086186801880083130068814349863496794674503103363067835535146140534596120958941260141415384754321096704000000000000000000",
+        "numerator_bits": 310,
+        "denominator_bits": 572
+      }
+    }
+  ],
+  "inheritance_criterion_uncovered_example": {
+    "base_prime": 47,
+    "j": 3,
+    "M": 103823,
+    "M_minus_one_factorization": {
+      "2": 1,
+      "23": 1,
+      "37": 1,
+      "61": 1
+    },
+    "M_plus_one_factorization": {
+      "2": 4,
+      "3": 2,
+      "7": 1,
+      "103": 1
+    },
+    "largest_neighbor_prime_square": 10609,
+    "threshold": 103824,
+    "canonical_c_value_not_evaluated": true
+  },
+  "scope": "Exact checks of declared examples and finite band boundaries. The general theorems are proved in README.md; A277439 remains open."
+}

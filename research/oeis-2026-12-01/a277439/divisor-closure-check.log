@@ -1,0 +1,24 @@
+source_sha256=f6b66a5a6ee78bd762698911ed719c71d684d4bea7c377f65589f6555a252192
+Command: bash verify_lean.sh PREPARED_PROJECT DivisorClosure --direct
+'ResearchCheckpoint.A277439.valuation_divisor_of_large_prime_neighbor_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.valuation_properDivisorProduct_of_large_prime_neighbor_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.valuation_fullDivisorProduct_of_large_prime_neighbor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.valuation_fullDivisorProduct_large_prime_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.valuation_prime_power_product_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.valuation_prime_power_product_large_prime_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.prime_power_neighbor_large_prime_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+{'exit_code': 0, 'elapsed_seconds': 293.809, 'olean_bytes': 196416}

@@ -42,6 +42,14 @@ counterexample. None of the partial results below constitutes completion.
   repeated prime in p^2*q is the larger prime; this does not cover the
   previously failed p*q^2 family. These were reviewed written results
   before this formalization, not a newly completed unrestricted proof.
+- `DivisorClosure.lean`: for a prime p>=3 and m+1<=p^2, if m is next
+  to a multiple of p, every proper-divisor term c(d) of m has zero
+  p-valuation. It proves v_p(D(m))=0, the full-divisor product identity,
+  and a negative-coordinate inheritance theorem for D(q^(j+1)) when
+  q is prime and q^j has a composite neighboring multiple of p at this
+  threshold. It excludes the corresponding original root when the
+  other neighbor is prime. The composite-multiple and other-prime
+  guards remain explicit; it does not assert universal witness existence.
 
 All printed axiom dependencies are exactly `propext`, `Classical.choice`,
 and `Quot.sound`. The imported canonical target contains an unproved main,
@@ -62,10 +70,14 @@ reports, and a nonempty compiled artifact. See
 `prime-square-valuation-check.log` and `prime_square_valuation_notes.md`.
 The selected run compares the canonical and seven prerequisite sources
 with the checkpoint and retains their individually checked artifacts.
-The updated default `verify_lean.sh` includes all eight modules. An optional
+`DivisorClosure` then passed the selected pinned script, exit 0, with
+seven standard-only axiom reports and a nonempty 196416-byte compiled
+artifact; see `divisor-closure-check.log` and `divisor_closure_notes.md`.
+Its independently reviewed source is unchanged from the successful run.
+The updated default `verify_lean.sh` includes all nine modules. An optional
 rerun of the six unchanged prerequisites was interrupted at ValuationKernel
 after canonical and LargePrime completed, with observed exit code 130;
-see `six-module-rerun-interrupted.log`. No successful whole-eight-module
+see `six-module-rerun-interrupted.log`. No successful whole-nine-module
 invocation is claimed. Each delivered module retains its individual
 successful check and standard-only axiom audit.
 No full-range finite scan is being relabeled as a Lean-certified computation.
@@ -206,7 +218,7 @@ arithmetic verifies the full product; it is still nonintegral because
 v_11(S)=-10. This refutes neither binary odd nonintegrality nor the
 weaker joint-nonvanishing candidate. See `binary_carry_track/README.md`.
 
-## Latest continuation: global transformations and local arithmetic
+## Previous continuation: global transformations and local arithmetic
 
 The new operator route gives a triangular, exact rational recursion for
 
@@ -312,6 +324,197 @@ no reduction of arbitrary neighboring divisor sets to it. See
 `binary_descent_second_track/CARRY_CONSTRUCTION.md` and the separate
 review in `paired_arithmetic_second_track/`.
 
+## Latest continuation: integral relations and divisor closure
+
+This pass began from remote checkpoint `003ba7bb6a37c2e1e301d41c744aa7bc6ddd3784`.
+It developed exact integer relations, a source-closure theorem, and a
+Möbius/six-step reduction. None resolves the unrestricted original target.
+
+### A complete signed integer parametrization
+
+The positive rationals `2,c(p)` for odd primes p form a triangular
+integral multiplicative basis. Write
+
+    c(m)=2^t(m) product_(p odd prime) c(p)^beta_p(m).
+
+An odd unit relation has arbitrary composite coefficients subject to
+`sum t(m)a_m=0`, with every prime coefficient forced to be
+`-sum beta_p(m)a_m`. Using `t(9)=-2,t(45)=-7` gives an explicit Z-basis
+of all signed odd unit relations for every cutoff at least 45. In
+particular every odd composite maximum M>45 can occur with coefficient
+one in a signed relation. Positivity and the actual divisor-set
+constraints cannot be dropped. See `integer_relation_track/README.md`
+and `primitive_divisor_track/INTEGER_RELATION_REVIEW.md`.
+
+On the **fixed 31-index support** of the saved positive relation, its
+30-row valuation matrix has a minor of determinant 8906678027 after
+column 99 is deleted. Its positive kernel vector has gcd one. Therefore
+the integer kernel on exactly that support consists of its integer
+multiples; every nonzero nonnegative unit relation there repeats 99 at
+least 8906678027 times, and every proper subset is independent. A
+separate literal-Fraction reconstruction and rational Gaussian
+determinant agree with the originating vector/Bareiss certificate.
+This does not prove a repetition bound after other columns are added.
+
+Every finite set of odd indices nevertheless embeds into an actual H2
+denominator support. For odd L>=3 divisible by those indices, set
+
+    n=L(2L-3)^2-1,
+    n+1=L(2L-3)^2,    n-1=(L-2)(2L-1)^2.
+
+Both neighbors are composite, every own-prime square is below n+1, and
+each prescribed index properly divides n+1. Hence even actual H2
+supports can contain a positive unit subrelation. The 134-digit root
+obtained from the saved support is an exact algebraic embedding only;
+its complete denominator product was not evaluated. This rules out
+support-independence shortcuts, not the complete all-coefficients-one
+product required by the original problem.
+
+### A new obstruction using the actual largest child
+
+There is a general external-prime criterion: for an even root with
+nonempty support and largest child M, if an odd prime ell divides
+M-1 or M+1 and ell^2>=n+1, then
+
+    v_ell(S(n))<0,    ell does not divide n,    v_ell(c(n))>0.
+
+The proof generalizes source closure. If 0<R<ell^2 and
+R==+/-r (mod ell), 1<=r<ell, every child with cofactor k>r has
+no ell-source in its entire dependency closure. At k=r, an odd
+child d>1 instead has a strictly negative coordinate. For the actual
+maximum, write its branch as m=qM and the opposite branch as
+R=m+2epsilon, with M==s (mod ell), s,epsilon in {-1,1}. The size
+hypothesis forces ell>=7 and q+2<ell. The opposite branch's
+cofactors are at least q+2. Thus the exact full product reduces to
+
+    v_ell(S(n)) = e_ell(M)
+      + indicator(epsilon=s and q+2 divides R) e_ell(R/(q+2)).
+
+Every term present is negative; there are at most two. Independent
+literal Fractions check the one-child H2 case 18230 at ell=1013
+(coordinate -2), and both two-child orientations 926,934 at ell=31
+(coordinate -4). The latter are H1 mechanism checks. The universal
+written proof, not those selected values, proves the criterion.
+
+The needed external prime is not universally available even in H2.
+At n=311468 the neighbors are 13^2*19*97 and 3*47^3, with global
+maximum M=47^3=103823. Both original neighbors satisfy H2, but the
+largest prime dividing M-1 or M+1 is only 103, whose square is below
+n+1. This is a rigorously checked factorization-only limitation of
+the new criterion; no c-value at that root was computed in this pass.
+
+A tighter first-band theorem does not require the root square bound.
+For an even non-twin root let M be the largest child in its full
+neighboring-divisor support. If M=2ell+/-1 for an odd prime ell and
+the cofactor q of the branch containing M satisfies q+2<ell, then
+
+    v_ell(S(n))=-1,    v_ell(n)=0,    v_ell(c(n))=1.
+
+The entire upper-band coordinate is
+`a_ell-a_(2ell-1)-a_(2ell+1)`. The actual branch residues modulo ell
+exclude the required prime child, and residues modulo the other
+companion exclude a second negative term. Thus exactly the maximal
+companion contributes. If M is composite and ell>=7, q is the least
+prime divisor of its branch and q^2<=M<(ell-2)^2, making the cofactor
+condition automatic. This does not require the other neighbor to be
+prime.
+
+In particular, for every prime ell>=7, all four original families
+
+    n=6ell-4, 6ell-2, 6ell+2, 6ell+4
+
+have ell-valuation one and cannot be fixed points. The selected branch
+is 3(2ell+/-1); its opposite branch is odd and not divisible by three,
+so all its proper children are smaller. This supplies the required
+global maximum. At ell=5 the roots 26 and 34 have zero five-coordinate,
+so the endpoint restriction is necessary for the uniform assertions.
+See `integer_relation_track/ACTUAL_SUPPORT_DESCENT.md` and the separate
+`primitive_divisor_track/MAXIMUM_COMPANION_REVIEW.md`. Literal rational
+audits check only fifteen declared inputs and seven independent review
+inputs, not an expanded scan. These are reviewed written all-parameter
+proofs, not an additional Lean module or a descent for every maximum.
+The general extension and its independent review are in the same notes;
+its additional targeted audits are `audit_root_square_criterion.py` and
+`primitive_divisor_track/review_square_maximum.py`.
+
+### A prime-basis sign rule fails inside H2
+
+Let T be the integer homomorphism with T(2)=1 and T(c(p))=0 for odd
+primes. The proposed inequalities `T(D(m))<=0` for odd m, strict when
+Omega(m)>=3, fail at m=711 (value 5) and m=1455 (value 0). More
+decisively, exact actual H2 products give T(S(26))=-2 and
+T(S(18230))=8. At 18230 the other neighbor 18229 is prime and
+18231=3*59*103. These opposite signs were independently reconstructed
+with literal rational arithmetic and all 169 required prime-basis
+constraints. Also T(S(10))=0 although S(10)=3/2. See
+`prime_basis_divisor_track/README.md` and
+`six_step_track/PRIME_BASIS_REVIEW.md`. The computation used one
+declared prefix through 2001 plus six previously saved H2 roots; it
+did not expand the original-conjecture scan.
+
+### A general closure theorem and a guarded inheritance result
+
+For prime ell and positive M with `M == +/-1 (mod ell)` and
+`M<ell^2`, no multiple of ell occurs in the canonical dependency
+closure of any proper divisor of M. Hence every such c(d) has zero
+ell-valuation, and `v_ell(D(M))=0`. The proof writes a path as
+`d=Qt+B`, `|B|<=Q-1`, and M=kd. A multiple-ell endpoint would force
+`kQ<=ell` and `|kB|<=ell-2`; its congruence would require kB=+/-1,
+contradicting k>=2.
+
+Consequently, for odd primes q,ell and j>=1,
+
+    ell divides q^j-1 or q^j+1,    q^j+1<=ell^2
+      implies v_ell(D(q^(j+1)))<0.
+
+The top negative large-prime coordinate survives because
+`D(q^(j+1))=c(q^j)D(q^j)`. No condition ell>q^(j-1) is needed.
+When the other original neighbor is prime, this excludes the
+corresponding original root. The selected neighbor of q^j must be a
+composite multiple of ell; the odd-prime formulation ensures it, while
+the arbitrary-M version retains it explicitly. The written proof and
+independent review are in `primitive_divisor_track/README.md` and
+`six_step_track/PRIMITIVE_REVIEW.md`.
+
+Primitive multiplicative order alone does not give this protection.
+Although ord_7(17)=6, the 7-coordinates of c(17),c(17^2),c(17^3)
+are all zero; the last term's two divisor products have coordinates
+7 and -7. Also 11 first divides 3^i+/-1 at i=5, but already
+v_11(c(81))=-1. Independent literal fractions check both failures.
+The new size criterion is not universal either: all prime factors
+of both 47^3-1=2*23*37*61 and 47^3+1=2^4*3^2*7*103 have square
+below 47^3+1. No original c-value at that parameter is claimed.
+
+### Exact source reduction and the limits of fixed invariants
+
+Set `R(m)=c(m)D(m)/m`, let ell(m) be p at prime powers p^a and 1
+otherwise, and put rho(m)=m/ell(m). Möbius inversion gives the exact
+triangular recursion
+
+    D(m)=rho(m) product_(1<d<m, d|m) R(d)^(-mu(m/d)).
+
+It yields an exact actual-root correction to
+`G(n)=rho(n-1)rho(n+1)`, a charge polynomial divisible by Phi_6, and
+the forced six-step transfer
+
+    D(n+6)/D(n)=R(n+1)R(n+2)/(R(n+4)R(n+5)).
+
+The full forcing remains. The actual even-root corrections
+`C(n)=S(n)/G(n)` generate all positive rationals as a multiplicative
+group: odd X(m)=D(m)/rho(m) are generated recursively by those C,
+and X(6p-3) has p-coordinate -1 and no prime above p. Thus no
+nontrivial fixed homomorphism can annihilate all actual even-root
+corrections. This is not an all-H2 generation theorem; five exact
+H2 corrections only show that subgroup contains 2,3,5,7,13.
+
+The natural norm shortcut fails in H2. S(74)=5625/851968 is an
+explicit norm from Q(sqrt(-3)); more sharply G(606)=605 is not a
+norm, while S(606)=76704199/10915931848637310566400 is an explicit
+norm. The actual correction has 5-valuation -3, erasing the source
+norm class. Independent canonical Fractions verify both examples
+and their rational norm witnesses. See `six_step_track/README.md`
+and `primitive_divisor_track/SIX_STEP_REVIEW.md`.
+
 ## Exact computational evidence
 
 - Consecutive verification through 100,000,000 using valuations at 2 and 3.
@@ -367,7 +570,9 @@ The latest failed-route analyses are in
 `independent-track/dyadic_elimination.md`, and `fresh_arithmetic_attempt.md`.
 The arithmetic note shows explicitly that cofactor-source norm obstructions
 can disappear after descendant corrections. No transfer identity from
-child obstructions to root obstructions has been established. A primary-source
+child obstructions to root obstructions has been established in the
+unrestricted setting. The new divisor-closure and maximum-child results
+give guarded transfers but do not cover every H2 root. A primary-source
 follow-up in `independent-track/literature_followup.md` found no applicable
 published theorem or complete upstream proof among the sources checked.
 
@@ -388,10 +593,21 @@ control a coordinate outside the primes of one neighbor when all of
 that neighbor's own coordinates vanish. A sign requirement on the 2-
 and 3-coordinates cannot supply that control, even in H2.
 
+The new maximum-child theorem adds a necessary restriction on a
+hypothetical **even** non-twin fixed point: no odd prime dividing
+either M-1 or M+1, for its largest actual child M, can have square
+at least n+1. It does not show that this restriction is impossible;
+the H2 factorization at 311468 explicitly satisfies it. A useful next
+step would control the remaining small-cofactor contributions when
+the residue/cofactor support lemma no longer kills them, or combine
+the complete integer-relation conditions with the actual divisor pair.
+Neither arbitrary support independence nor a fixed scalar residual
+sign can supply that step, as the new exact failures show.
+
 The next priority is an unrestricted obstruction or a descent preserving
 the actual neighboring-divisor structure. The two large formal
 certificates validate the method; further sample certification should
-not displace work on that universal gap. All eight delivered proof modules
+not displace work on that universal gap. All nine delivered proof modules
 are checked. New or unfinished files in a later workspace are not checked
 merely because they import them.
 The historical prime-square draft remains unchanged as unverified text in

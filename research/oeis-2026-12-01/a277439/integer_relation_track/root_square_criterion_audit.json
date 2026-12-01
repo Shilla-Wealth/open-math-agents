@@ -1,0 +1,188 @@
+{
+  "status": "The two prescribed general-criterion checks and the exact H2 availability limitation passed; A277439 remains open.",
+  "specified_positive_checks": [
+    {
+      "n": 18230,
+      "ell": 1013,
+      "H2": true,
+      "maximum": 6077,
+      "selected_branch": 18231,
+      "other_branch": 18229,
+      "q": 3,
+      "s": -1,
+      "epsilon": -1,
+      "contributing_children": [
+        6077
+      ],
+      "child_audits": [
+        {
+          "child": 3,
+          "valuation": 0,
+          "closure_size": 2,
+          "ell_divisible_sources": []
+        },
+        {
+          "child": 59,
+          "valuation": 0,
+          "closure_size": 15,
+          "ell_divisible_sources": []
+        },
+        {
+          "child": 103,
+          "valuation": 0,
+          "closure_size": 19,
+          "ell_divisible_sources": []
+        },
+        {
+          "child": 177,
+          "valuation": 0,
+          "closure_size": 24,
+          "ell_divisible_sources": []
+        },
+        {
+          "child": 309,
+          "valuation": 0,
+          "closure_size": 35,
+          "ell_divisible_sources": []
+        },
+        {
+          "child": 6077,
+          "valuation": -2,
+          "closure_size": 132,
+          "ell_divisible_sources": [
+            1013,
+            2026,
+            3039
+          ]
+        }
+      ],
+      "valuation_S": -2,
+      "valuation_c": 2,
+      "S_n": [
+        "3688466208606545372063963584121796449424548245051088298556005465331291688791436674140733440000",
+        "847602064170331582716998252708594187077273510362523896932322969"
+      ],
+      "c_n": [
+        "1545178562982514475293087814687767203041869609390881064107624772487",
+        "368846620860654537206396358412179644942454824505108829855600546533129168879143667414073344000"
+      ]
+    },
+    {
+      "n": 934,
+      "ell": 31,
+      "H2": false,
+      "maximum": 311,
+      "selected_branch": 933,
+      "other_branch": 935,
+      "q": 3,
+      "s": 1,
+      "epsilon": 1,
+      "contributing_children": [
+        311,
+        187
+      ],
+      "child_audits": [
+        {
+          "child": 3,
+          "valuation": 0,
+          "closure_size": 2,
+          "ell_divisible_sources": []
+        },
+        {
+          "child": 5,
+          "valuation": 0,
+          "closure_size": 3,
+          "ell_divisible_sources": []
+        },
+        {
+          "child": 11,
+          "valuation": 0,
+          "closure_size": 6,
+          "ell_divisible_sources": []
+        },
+        {
+          "child": 17,
+          "valuation": 0,
+          "closure_size": 8,
+          "ell_divisible_sources": []
+        },
+        {
+          "child": 55,
+          "valuation": 0,
+          "closure_size": 14,
+          "ell_divisible_sources": []
+        },
+        {
+          "child": 85,
+          "valuation": 0,
+          "closure_size": 17,
+          "ell_divisible_sources": []
+        },
+        {
+          "child": 187,
+          "valuation": -2,
+          "closure_size": 24,
+          "ell_divisible_sources": [
+            31,
+            62,
+            93
+          ]
+        },
+        {
+          "child": 311,
+          "valuation": -2,
+          "closure_size": 35,
+          "ell_divisible_sources": [
+            31,
+            62,
+            155
+          ]
+        }
+      ],
+      "valuation_S": -4,
+      "valuation_c": 4,
+      "S_n": [
+        "238769453001233",
+        "3215939810460441849880714075222006824960"
+      ],
+      "c_n": [
+        "3003687782970052687788586946257354374512640",
+        "238769453001233"
+      ]
+    }
+  ],
+  "factorization_only_H2_limitation": {
+    "n": 311468,
+    "maximum": 103823,
+    "H2": true,
+    "factorizations": {
+      "311467": {
+        "13": 2,
+        "19": 1,
+        "97": 1
+      },
+      "311469": {
+        "3": 1,
+        "47": 3
+      },
+      "103822": {
+        "2": 1,
+        "23": 1,
+        "37": 1,
+        "61": 1
+      },
+      "103824": {
+        "2": 4,
+        "3": 2,
+        "7": 1,
+        "103": 1
+      }
+    },
+    "largest_prime_at_maximum_neighbors": 103,
+    "largest_available_prime_square": 10609,
+    "root_square_threshold": 311469,
+    "no_prime_at_M_neighbors_meets_threshold": true,
+    "canonical_value_and_full_denominator_not_evaluated": true
+  },
+  "scope": "Two literal canonical evaluations and one factorization-only limitation; no scan."
+}

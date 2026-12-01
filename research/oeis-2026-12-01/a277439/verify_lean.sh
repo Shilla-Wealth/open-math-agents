@@ -25,7 +25,7 @@ if [[ "${3:-}" == --direct ]]; then
   export LEAN_PATH
   lean_runner=(lean)
 fi
-modules=(LargePrime ValuationKernel KernelParity GlobalValuation EfficientValuation ExtremalFamilies CofactorValuation PrimeSquareValuation)
+modules=(LargePrime ValuationKernel KernelParity GlobalValuation EfficientValuation ExtremalFamilies CofactorValuation PrimeSquareValuation DivisorClosure)
 if [[ -n "$selected_module" ]]; then
   recognized=false
   for module in "${modules[@]}"; do

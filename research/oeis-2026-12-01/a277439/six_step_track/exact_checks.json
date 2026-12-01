@@ -1,0 +1,428 @@
+{
+  "H2_correction_subgroup_explicit_primes": {
+    "fixed_roots": [
+      {
+        "C": {
+          "denominator": 2,
+          "numerator": 1
+        },
+        "H2": true,
+        "n": 10,
+        "neighbors": {
+          "11": {
+            "11": 1
+          },
+          "9": {
+            "3": 2
+          }
+        }
+      },
+      {
+        "C": {
+          "denominator": 160,
+          "numerator": 3
+        },
+        "H2": true,
+        "n": 26,
+        "neighbors": {
+          "25": {
+            "5": 2
+          },
+          "27": {
+            "3": 3
+          }
+        }
+      },
+      {
+        "C": {
+          "denominator": 80,
+          "numerator": 9
+        },
+        "H2": true,
+        "n": 28,
+        "neighbors": {
+          "27": {
+            "3": 3
+          },
+          "29": {
+            "29": 1
+          }
+        }
+      },
+      {
+        "C": {
+          "denominator": 7168,
+          "numerator": 81
+        },
+        "H2": true,
+        "n": 44,
+        "neighbors": {
+          "43": {
+            "43": 1
+          },
+          "45": {
+            "3": 2,
+            "5": 1
+          }
+        }
+      },
+      {
+        "C": {
+          "denominator": 851968,
+          "numerator": 75
+        },
+        "H2": true,
+        "n": 74,
+        "neighbors": {
+          "73": {
+            "73": 1
+          },
+          "75": {
+            "3": 1,
+            "5": 2
+          }
+        }
+      }
+    ],
+    "recovered_primes": [
+      2,
+      3,
+      5,
+      7,
+      13
+    ],
+    "scope": "contains 2,3,5,7,13; no all-primes claim"
+  },
+  "all_checks_passed": true,
+  "identity_checks": {
+    "green_product": 128,
+    "mobius_atom": 128,
+    "root_pair_and_charge": 126,
+    "six_step": 129,
+    "source_reduced_D": 128,
+    "three_step": 129
+  },
+  "method": "independent literal Fraction canonical recurrence",
+  "nonmonotone_eisenstein_energy": [
+    {
+      "d_n": 0,
+      "d_previous": 0,
+      "energy_change": 1,
+      "n": 3,
+      "r_n": -1
+    },
+    {
+      "d_n": 0,
+      "d_previous": 1,
+      "energy_change": -1,
+      "n": 5,
+      "r_n": -1
+    }
+  ],
+  "norm_failures": [
+    {
+      "G": 75,
+      "G_factors": {
+        "3": 1,
+        "5": 2
+      },
+      "H2": true,
+      "R_values": {
+        "15": {
+          "denominator": 896,
+          "numerator": 45
+        },
+        "25": {
+          "denominator": 119808,
+          "numerator": 35
+        },
+        "5": {
+          "denominator": 6,
+          "numerator": 1
+        }
+      },
+      "S": {
+        "denominator": 851968,
+        "numerator": 5625
+      },
+      "S_valuations": {
+        "2": -16,
+        "3": 2,
+        "5": 4,
+        "13": -1
+      },
+      "c": {
+        "denominator": 5625,
+        "numerator": 63045632
+      },
+      "correction": {
+        "denominator": 851968,
+        "numerator": 75
+      },
+      "correction_valuations": {
+        "2": -16,
+        "3": 1,
+        "5": 2,
+        "13": -1
+      },
+      "n": 74,
+      "neighbor_factors": {
+        "73": {
+          "73": 1
+        },
+        "75": {
+          "3": 1,
+          "5": 2
+        }
+      },
+      "norm_witness": {
+        "a": {
+          "denominator": 3328,
+          "numerator": 225
+        },
+        "b": {
+          "denominator": 3328,
+          "numerator": 75
+        },
+        "formula": "a^2+a*b+b^2"
+      },
+      "root_weights": {
+        "5": 1,
+        "15": -1,
+        "25": -1
+      }
+    },
+    {
+      "G": 605,
+      "G_factors": {
+        "5": 1,
+        "11": 2
+      },
+      "H2": true,
+      "R_values": {
+        "11": {
+          "denominator": 120,
+          "numerator": 1
+        },
+        "121": {
+          "denominator": 2486886727680000,
+          "numerator": 4433
+        },
+        "55": {
+          "denominator": 2633637888,
+          "numerator": 143
+        }
+      },
+      "S": {
+        "denominator": 10915931848637310566400,
+        "numerator": 76704199
+      },
+      "S_valuations": {
+        "2": -38,
+        "3": -12,
+        "5": -2,
+        "7": -2,
+        "11": 4,
+        "13": 2,
+        "31": 1,
+        "61": -1
+      },
+      "c": {
+        "denominator": 76704199,
+        "numerator": 6615054700274210203238400
+      },
+      "correction": {
+        "denominator": 54579659243186552832000,
+        "numerator": 633919
+      },
+      "correction_valuations": {
+        "2": -38,
+        "3": -12,
+        "5": -3,
+        "7": -2,
+        "11": 2,
+        "13": 2,
+        "31": 1,
+        "61": -1
+      },
+      "n": 606,
+      "neighbor_factors": {
+        "605": {
+          "5": 1,
+          "11": 2
+        },
+        "607": {
+          "607": 1
+        }
+      },
+      "norm_witness": {
+        "a": {
+          "denominator": 116572815360,
+          "numerator": 11011
+        },
+        "b": {
+          "denominator": 54400647168,
+          "numerator": -1573
+        },
+        "formula": "a^2+a*b+b^2"
+      },
+      "root_weights": {
+        "11": 1,
+        "55": -1,
+        "121": -1
+      }
+    }
+  ],
+  "scope": "declared operator identities and fixed failures; no interval extension",
+  "triangular_correction_generators": [
+    {
+      "X": {
+        "denominator": 2,
+        "numerator": 1
+      },
+      "m": 9,
+      "p": 2,
+      "root_parity": "even",
+      "valuations": {
+        "2": -1
+      }
+    },
+    {
+      "X": {
+        "denominator": 12,
+        "numerator": 1
+      },
+      "m": 15,
+      "p": 3,
+      "root_parity": "even",
+      "valuations": {
+        "2": -2,
+        "3": -1
+      }
+    },
+    {
+      "X": {
+        "denominator": 80,
+        "numerator": 9
+      },
+      "m": 27,
+      "p": 5,
+      "root_parity": "even",
+      "valuations": {
+        "2": -4,
+        "3": 2,
+        "5": -1
+      }
+    },
+    {
+      "X": {
+        "denominator": 84,
+        "numerator": 1
+      },
+      "m": 39,
+      "p": 7,
+      "root_parity": "even",
+      "valuations": {
+        "2": -2,
+        "3": -1,
+        "7": -1
+      }
+    },
+    {
+      "X": {
+        "denominator": 140800,
+        "numerator": 1701
+      },
+      "m": 63,
+      "p": 11,
+      "root_parity": "even",
+      "valuations": {
+        "2": -9,
+        "3": 5,
+        "5": -2,
+        "7": 1,
+        "11": -1
+      }
+    },
+    {
+      "X": {
+        "denominator": 851968,
+        "numerator": 75
+      },
+      "m": 75,
+      "p": 13,
+      "root_parity": "even",
+      "valuations": {
+        "2": -16,
+        "3": 1,
+        "5": 2,
+        "13": -1
+      }
+    },
+    {
+      "X": {
+        "denominator": 27852800,
+        "numerator": 24057
+      },
+      "m": 99,
+      "p": 17,
+      "root_parity": "even",
+      "valuations": {
+        "2": -16,
+        "3": 7,
+        "5": -2,
+        "11": 1,
+        "17": -1
+      }
+    },
+    {
+      "X": {
+        "denominator": 36936,
+        "numerator": 25
+      },
+      "m": 111,
+      "p": 19,
+      "root_parity": "even",
+      "valuations": {
+        "2": -3,
+        "3": -5,
+        "5": 2,
+        "19": -1
+      }
+    },
+    {
+      "X": {
+        "denominator": 94302208,
+        "numerator": 13286025
+      },
+      "m": 135,
+      "p": 23,
+      "root_parity": "even",
+      "valuations": {
+        "2": -12,
+        "3": 12,
+        "5": 2,
+        "7": -1,
+        "11": -1,
+        "13": -1,
+        "23": -1
+      }
+    },
+    {
+      "X": {
+        "denominator": 1490026496,
+        "numerator": 124659
+      },
+      "m": 171,
+      "p": 29,
+      "root_parity": "even",
+      "valuations": {
+        "2": -20,
+        "3": 8,
+        "7": -2,
+        "19": 1,
+        "29": -1
+      }
+    }
+  ]
+}

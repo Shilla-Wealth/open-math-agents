@@ -1,0 +1,111 @@
+{
+  "all_checks_passed": true,
+  "base17_mod7": {
+    "D17pow4": {
+      "denominator": 219124127242921027293814755187397991060490396950737304378850010918194328489324152272393005669531974847549377650130050273006059520000000,
+      "numerator": 213482517634621554749033865431238469104253
+    },
+    "D17pow4_7_valuation": 0,
+    "D4912": {
+      "denominator": 8149201102389030513443871170860307581458233167439191637631956413347543,
+      "numerator": 701946742341039242886578587494830485064353860802982898833310537275634257716724678237720331215595480741405610622320640000
+    },
+    "D4914": {
+      "denominator": 42387984300475361011012082263652852897960793204547650425539662628414243849815957803368448,
+      "numerator": 17468367631767529319306813635998497017457656186692286179300626087524345266818088651467718594856897040146856695661121
+    },
+    "c_values": {
+      "17": {
+        "denominator": 2592,
+        "numerator": 85
+      },
+      "289": {
+        "denominator": 1060400974977671852237783040000,
+        "numerator": 227619900079
+      },
+      "4913": {
+        "denominator": 88094209287157696056219174915318918554499993678992076626702128048363512626854347074872564217775390720000,
+        "numerator": 12192575114420429750202975663991
+      }
+    },
+    "first_signed_order": 3,
+    "neighbor_D_7_valuations": [
+      7,
+      -7
+    ],
+    "ordinary_order": 6,
+    "residues_exponents_1_through_6": [
+      3,
+      2,
+      6,
+      4,
+      5,
+      1
+    ],
+    "term_7_valuations": [
+      0,
+      0,
+      0
+    ]
+  },
+  "base19_mod7_positive_sign": {
+    "D19pow4": {
+      "denominator": 249264357444357915637863751851048319857664054604755254087066982773075600040723206922422585135622680495800778223121529887527970355145412126331749007360000000000000,
+      "numerator": 12177482771205725591301432325517288511045927076360479819069655981
+    },
+    "D19pow4_7_valuation": 5,
+    "Phi6_19": 343,
+    "term_7_valuations": [
+      0,
+      1,
+      4
+    ]
+  },
+  "base3_mod11": {
+    "c81": {
+      "denominator": 92364800,
+      "numerator": 12538071
+    },
+    "c81_11_valuation": -1,
+    "ordinary_and_first_signed_order": 5,
+    "residues_exponents_1_through_5": [
+      3,
+      9,
+      5,
+      4,
+      1
+    ]
+  },
+  "local_order_band_checks": {
+    "counts": {
+      "first": 72,
+      "second": 148
+    },
+    "primes": [
+      5,
+      7,
+      11,
+      19
+    ]
+  },
+  "method": "standalone forward Fraction divisor-product sieve",
+  "scope": "fixed auxiliary failures and declared support/band identities, no search",
+  "support_theorem_checks": {
+    "M_cases": 256,
+    "individual_proper_divisor_cases": 1019,
+    "primes": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29
+    ],
+    "v3_D10_outside_size_bound": -1,
+    "v5_D8_missing_composite_neighbor": 0
+  }
+}

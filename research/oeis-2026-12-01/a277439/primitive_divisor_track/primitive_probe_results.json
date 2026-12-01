@@ -1,0 +1,465 @@
+{
+  "declared_cases": [
+    [
+      3,
+      5
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      17,
+      3
+    ]
+  ],
+  "targeted_followup": {
+    "case": [
+      19,
+      3
+    ],
+    "reason": "Phi_6(19)=7^3 has exactly one primitive plus-prime"
+  },
+  "method": "exact original scalar recurrence with paired trial divisors",
+  "cases": [
+    {
+      "base_prime": 3,
+      "top_power_exponent": 5,
+      "top_index": 243,
+      "neighbors_factorizations": {
+        "242": [
+          [
+            2,
+            1
+          ],
+          [
+            11,
+            2
+          ]
+        ],
+        "244": [
+          [
+            2,
+            2
+          ],
+          [
+            61,
+            1
+          ]
+        ]
+      },
+      "candidate_checks": [
+        {
+          "ell": 11,
+          "first_signed_order": 5,
+          "sign_at_first_order": 1,
+          "ordinary_multiplicative_order": 5,
+          "term_valuations": [
+            0,
+            0,
+            0,
+            -1,
+            -2
+          ],
+          "D_valuation": -3,
+          "earlier_nonzero_exponents": [
+            4
+          ]
+        },
+        {
+          "ell": 61,
+          "first_signed_order": 5,
+          "sign_at_first_order": -1,
+          "ordinary_multiplicative_order": 10,
+          "term_valuations": [
+            0,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "D_valuation": -1,
+          "earlier_nonzero_exponents": []
+        }
+      ]
+    },
+    {
+      "base_prime": 5,
+      "top_power_exponent": 3,
+      "top_index": 125,
+      "neighbors_factorizations": {
+        "124": [
+          [
+            2,
+            2
+          ],
+          [
+            31,
+            1
+          ]
+        ],
+        "126": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      "candidate_checks": [
+        {
+          "ell": 7,
+          "first_signed_order": 3,
+          "sign_at_first_order": -1,
+          "ordinary_multiplicative_order": 6,
+          "term_valuations": [
+            0,
+            1,
+            -3
+          ],
+          "D_valuation": -2,
+          "earlier_nonzero_exponents": [
+            2
+          ]
+        },
+        {
+          "ell": 31,
+          "first_signed_order": 3,
+          "sign_at_first_order": 1,
+          "ordinary_multiplicative_order": 3,
+          "term_valuations": [
+            0,
+            0,
+            -1
+          ],
+          "D_valuation": -1,
+          "earlier_nonzero_exponents": []
+        }
+      ]
+    },
+    {
+      "base_prime": 5,
+      "top_power_exponent": 5,
+      "top_index": 3125,
+      "neighbors_factorizations": {
+        "3124": [
+          [
+            2,
+            2
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            71,
+            1
+          ]
+        ],
+        "3126": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            521,
+            1
+          ]
+        ]
+      },
+      "candidate_checks": [
+        {
+          "ell": 11,
+          "first_signed_order": 5,
+          "sign_at_first_order": 1,
+          "ordinary_multiplicative_order": 5,
+          "term_valuations": [
+            0,
+            0,
+            -1,
+            2,
+            -2
+          ],
+          "D_valuation": -1,
+          "earlier_nonzero_exponents": [
+            3,
+            4
+          ]
+        },
+        {
+          "ell": 71,
+          "first_signed_order": 5,
+          "sign_at_first_order": 1,
+          "ordinary_multiplicative_order": 5,
+          "term_valuations": [
+            0,
+            0,
+            0,
+            0,
+            -3
+          ],
+          "D_valuation": -3,
+          "earlier_nonzero_exponents": []
+        },
+        {
+          "ell": 521,
+          "first_signed_order": 5,
+          "sign_at_first_order": -1,
+          "ordinary_multiplicative_order": 10,
+          "term_valuations": [
+            0,
+            0,
+            0,
+            0,
+            -2
+          ],
+          "D_valuation": -2,
+          "earlier_nonzero_exponents": []
+        }
+      ]
+    },
+    {
+      "base_prime": 11,
+      "top_power_exponent": 3,
+      "top_index": 1331,
+      "neighbors_factorizations": {
+        "1330": [
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            19,
+            1
+          ]
+        ],
+        "1332": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            37,
+            1
+          ]
+        ]
+      },
+      "candidate_checks": [
+        {
+          "ell": 7,
+          "first_signed_order": 3,
+          "sign_at_first_order": 1,
+          "ordinary_multiplicative_order": 3,
+          "term_valuations": [
+            0,
+            0,
+            2
+          ],
+          "D_valuation": 2,
+          "earlier_nonzero_exponents": []
+        },
+        {
+          "ell": 19,
+          "first_signed_order": 3,
+          "sign_at_first_order": 1,
+          "ordinary_multiplicative_order": 3,
+          "term_valuations": [
+            0,
+            0,
+            -4
+          ],
+          "D_valuation": -4,
+          "earlier_nonzero_exponents": []
+        },
+        {
+          "ell": 37,
+          "first_signed_order": 3,
+          "sign_at_first_order": -1,
+          "ordinary_multiplicative_order": 6,
+          "term_valuations": [
+            0,
+            0,
+            -5
+          ],
+          "D_valuation": -5,
+          "earlier_nonzero_exponents": []
+        }
+      ]
+    },
+    {
+      "base_prime": 17,
+      "top_power_exponent": 3,
+      "top_index": 4913,
+      "neighbors_factorizations": {
+        "4912": [
+          [
+            2,
+            4
+          ],
+          [
+            307,
+            1
+          ]
+        ],
+        "4914": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            1
+          ]
+        ]
+      },
+      "candidate_checks": [
+        {
+          "ell": 7,
+          "first_signed_order": 3,
+          "sign_at_first_order": -1,
+          "ordinary_multiplicative_order": 6,
+          "term_valuations": [
+            0,
+            0,
+            0
+          ],
+          "D_valuation": 0,
+          "earlier_nonzero_exponents": []
+        },
+        {
+          "ell": 13,
+          "first_signed_order": 3,
+          "sign_at_first_order": -1,
+          "ordinary_multiplicative_order": 6,
+          "term_valuations": [
+            0,
+            1,
+            -5
+          ],
+          "D_valuation": -4,
+          "earlier_nonzero_exponents": [
+            2
+          ]
+        },
+        {
+          "ell": 307,
+          "first_signed_order": 3,
+          "sign_at_first_order": 1,
+          "ordinary_multiplicative_order": 3,
+          "term_valuations": [
+            0,
+            0,
+            -2
+          ],
+          "D_valuation": -2,
+          "earlier_nonzero_exponents": []
+        }
+      ]
+    },
+    {
+      "base_prime": 19,
+      "top_power_exponent": 3,
+      "top_index": 6859,
+      "neighbors_factorizations": {
+        "6858": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            127,
+            1
+          ]
+        ],
+        "6860": [
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            3
+          ]
+        ]
+      },
+      "candidate_checks": [
+        {
+          "ell": 7,
+          "first_signed_order": 3,
+          "sign_at_first_order": -1,
+          "ordinary_multiplicative_order": 6,
+          "term_valuations": [
+            0,
+            1,
+            4
+          ],
+          "D_valuation": 5,
+          "earlier_nonzero_exponents": [
+            2
+          ]
+        },
+        {
+          "ell": 127,
+          "first_signed_order": 3,
+          "sign_at_first_order": 1,
+          "ordinary_multiplicative_order": 3,
+          "term_valuations": [
+            0,
+            0,
+            -4
+          ],
+          "D_valuation": -4,
+          "earlier_nonzero_exponents": []
+        }
+      ]
+    }
+  ],
+  "scope": "Targeted tests of an auxiliary order-protection lemma; no A277439 counterexample is claimed."
+}

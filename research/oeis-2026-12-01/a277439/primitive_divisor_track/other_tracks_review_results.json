@@ -1,0 +1,100 @@
+{
+  "method": "fresh literal canonical Fractions; rational Gaussian determinant; no imported originating evaluators",
+  "integer_relation": {
+    "support_size": 31,
+    "complete_prime_rows": 30,
+    "minor_determinant": 8906678027,
+    "coefficient_gcd": 1,
+    "normal_form_indices_checked": [
+      9,
+      45,
+      99,
+      723
+    ],
+    "H2_embedding_L": "277561053892855787571473879184274938412161675",
+    "H2_embedding_n": "85533368289785227827724713307082740349459393282830674236526508644324667516677806515898020764193884113800253877671436134193865241475074",
+    "full_large_root_denominator_not_evaluated": true
+  },
+  "six_step": {
+    "S74": [
+      "5625",
+      "851968"
+    ],
+    "S606": [
+      "76704199",
+      "10915931848637310566400"
+    ],
+    "C606": [
+      "633919",
+      "54579659243186552832000"
+    ],
+    "v5_C606": -3,
+    "norm_witnesses_checked": true,
+    "generator_checks": [
+      {
+        "p": 5,
+        "m": 27,
+        "X": [
+          "9",
+          "80"
+        ],
+        "valuations": {
+          "2": -4,
+          "3": 2,
+          "5": -1
+        }
+      },
+      {
+        "p": 7,
+        "m": 39,
+        "X": [
+          "1",
+          "84"
+        ],
+        "valuations": {
+          "2": -2,
+          "3": -1,
+          "7": -1
+        }
+      },
+      {
+        "p": 11,
+        "m": 63,
+        "X": [
+          "1701",
+          "140800"
+        ],
+        "valuations": {
+          "2": -9,
+          "3": 5,
+          "5": -2,
+          "7": 1,
+          "11": -1
+        }
+      },
+      {
+        "p": 13,
+        "m": 75,
+        "X": [
+          "75",
+          "851968"
+        ],
+        "valuations": {
+          "2": -16,
+          "3": 1,
+          "5": 2,
+          "13": -1
+        }
+      }
+    ],
+    "transfer_boundary_inputs": [
+      0,
+      1,
+      2,
+      3,
+      7,
+      10
+    ]
+  },
+  "scope": "Independent audit of fixed certificates and written algebra; no original-conjecture scan or complete proof."
+}

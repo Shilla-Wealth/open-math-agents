@@ -1,0 +1,71 @@
+source_sha256=5cd62d20fb7d85a2eb049c27ac73ae7acc003abb52fa4988b645ddc2d6b8a1ad
+Command: bash verify_lean.sh PREPARED_PROJECT DivisorClosure --direct
+OMAResearch/A277439/DivisorClosure.lean:26:8: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≤ -1
+  i ≥ 0
+  g ≥ 1
+  g - i ≥ 3
+  f ≥ 0
+  f - g ≥ 1
+  e ≥ 2
+  b ≥ 3
+where
+ b := ↑p
+ e := ↑k
+ f := ↑(p ^ 2)
+ g := ↑p * ↑h
+ i := ↑p * ↑k.succ
+ j := padicValRat p (c d)
+OMAResearch/A277439/DivisorClosure.lean:22:4: error: unsolved goals
+p h m d k : ℕ
+inst✝ : Fact (Nat.Prime p)
+hp3 : 3 ≤ p
+hk2 : 2 ≤ k
+hprod : k * d = m
+hbound : m + 1 ≤ p ^ 2
+hp : Nat.Prime p
+hnear : m + 1 = p * h
+hedge : ¬p * h = p ^ 2
+hv : ¬padicValRat p (c d) = 0
+⊢ p * k.succ + 1 ≤ p ^ 2
+OMAResearch/A277439/DivisorClosure.lean:30:6: error: No goals to be solved
+OMAResearch/A277439/DivisorClosure.lean:27:2: error: unsolved goals
+p h m d k : ℕ
+inst✝ : Fact (Nat.Prime p)
+hp3 : 3 ≤ p
+hk2 : 2 ≤ k
+hprod : k * d = m
+hbound : m + 1 ≤ p ^ 2
+hp : Nat.Prime p
+hnear : m = p * h + 1
+hv : ¬padicValRat p (c d) = 0
+⊢ p * sorry + 1 ≤ p ^ 2
+'ResearchCheckpoint.A277439.valuation_divisor_of_large_prime_neighbor_zero' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.valuation_properDivisorProduct_of_large_prime_neighbor_zero' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.valuation_fullDivisorProduct_of_large_prime_neighbor' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.valuation_fullDivisorProduct_large_prime_negative' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.valuation_prime_power_product_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.valuation_prime_power_product_large_prime_negative' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ResearchCheckpoint.A277439.prime_power_neighbor_large_prime_obstruction' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+{'exit_code': 1, 'elapsed_seconds': 553.851, 'olean_bytes': None}

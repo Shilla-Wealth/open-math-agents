@@ -75,7 +75,9 @@ Mathlib 0df444a360eaa60ab8c11dca51a86af692955474, and Formal Conjectures
 
     31938018e3c8232e66ef209efae3e92aaf3e37e33d91302449be778d9e824055
 
-The default `verify_lean.sh` invocation builds all eight modules in order.
+At this module's checkpoint, the default `verify_lean.sh` invocation built
+the eight then-delivered modules in order; the current script also includes
+the subsequently checked `DivisorClosure` module.
 When the identical prerequisites have already been checked and staged,
 the selected-module invocation is
 
