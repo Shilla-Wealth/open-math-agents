@@ -1,0 +1,231 @@
+{
+  "method": "complete_3_9_words",
+  "results": [
+    {
+      "length": 1,
+      "words": 2,
+      "max_v3": 2,
+      "max_v3_example": "9",
+      "min_product_valuation_deficit": 0,
+      "min_deficit_example": "3",
+      "product_candidates": [
+        {
+          "n": "3",
+          "length": 1,
+          "counts": {
+            "3": 1,
+            "5": 0,
+            "7": 0,
+            "9": 0
+          },
+          "product": "3",
+          "sum": 3,
+          "quotient": "1",
+          "v3_n": 1,
+          "v3_product": 1,
+          "v3_sum": 1,
+          "v7_n": 0,
+          "v7_product": 0,
+          "q_mod_3": 1,
+          "q_mod_9": 1,
+          "q_mod_sum": 1,
+          "counterexample": false
+        },
+        {
+          "n": "9",
+          "length": 1,
+          "counts": {
+            "3": 0,
+            "5": 0,
+            "7": 0,
+            "9": 1
+          },
+          "product": "9",
+          "sum": 9,
+          "quotient": "1",
+          "v3_n": 2,
+          "v3_product": 2,
+          "v3_sum": 2,
+          "v7_n": 0,
+          "v7_product": 0,
+          "q_mod_3": 1,
+          "q_mod_9": 1,
+          "q_mod_sum": 1,
+          "counterexample": false
+        }
+      ]
+    },
+    {
+      "length": 2,
+      "words": 4,
+      "max_v3": 2,
+      "max_v3_example": "99",
+      "min_product_valuation_deficit": 1,
+      "min_deficit_example": "33",
+      "product_candidates": []
+    },
+    {
+      "length": 3,
+      "words": 8,
+      "max_v3": 3,
+      "max_v3_example": "999",
+      "min_product_valuation_deficit": 1,
+      "min_deficit_example": "333",
+      "product_candidates": []
+    },
+    {
+      "length": 4,
+      "words": 16,
+      "max_v3": 2,
+      "max_v3_example": "3339",
+      "min_product_valuation_deficit": 3,
+      "min_deficit_example": "3333",
+      "product_candidates": []
+    },
+    {
+      "length": 5,
+      "words": 32,
+      "max_v3": 4,
+      "max_v3_example": "33939",
+      "min_product_valuation_deficit": 3,
+      "min_deficit_example": "33939",
+      "product_candidates": []
+    },
+    {
+      "length": 6,
+      "words": 64,
+      "max_v3": 3,
+      "max_v3_example": "999999",
+      "min_product_valuation_deficit": 4,
+      "min_deficit_example": "333333",
+      "product_candidates": []
+    },
+    {
+      "length": 7,
+      "words": 128,
+      "max_v3": 4,
+      "max_v3_example": "3333393",
+      "min_product_valuation_deficit": 4,
+      "min_deficit_example": "3333393",
+      "product_candidates": []
+    },
+    {
+      "length": 8,
+      "words": 256,
+      "max_v3": 7,
+      "max_v3_example": "99939339",
+      "min_product_valuation_deficit": 6,
+      "min_deficit_example": "99939339",
+      "product_candidates": []
+    },
+    {
+      "length": 9,
+      "words": 512,
+      "max_v3": 4,
+      "max_v3_example": "999999999",
+      "min_product_valuation_deficit": 6,
+      "min_deficit_example": "333333333",
+      "product_candidates": []
+    },
+    {
+      "length": 10,
+      "words": 1024,
+      "max_v3": 8,
+      "max_v3_example": "3399339393",
+      "min_product_valuation_deficit": 6,
+      "min_deficit_example": "3399339393",
+      "product_candidates": []
+    },
+    {
+      "length": 11,
+      "words": 2048,
+      "max_v3": 7,
+      "max_v3_example": "39993399999",
+      "min_product_valuation_deficit": 10,
+      "min_deficit_example": "33333333333",
+      "product_candidates": []
+    },
+    {
+      "length": 12,
+      "words": 4096,
+      "max_v3": 9,
+      "max_v3_example": "333933333993",
+      "min_product_valuation_deficit": 6,
+      "min_deficit_example": "333933333993",
+      "product_candidates": []
+    },
+    {
+      "length": 13,
+      "words": 8192,
+      "max_v3": 11,
+      "max_v3_example": "9933999333399",
+      "min_product_valuation_deficit": 9,
+      "min_deficit_example": "9933999333399",
+      "product_candidates": []
+    },
+    {
+      "length": 14,
+      "words": 16384,
+      "max_v3": 10,
+      "max_v3_example": "99399339999999",
+      "min_product_valuation_deficit": 10,
+      "min_deficit_example": "33333333339339",
+      "product_candidates": []
+    },
+    {
+      "length": 15,
+      "words": 32768,
+      "max_v3": 10,
+      "max_v3_example": "393993933333993",
+      "min_product_valuation_deficit": 11,
+      "min_deficit_example": "393993933333993",
+      "product_candidates": []
+    },
+    {
+      "length": 16,
+      "words": 65536,
+      "max_v3": 10,
+      "max_v3_example": "9339399399999933",
+      "min_product_valuation_deficit": 9,
+      "min_deficit_example": "3333333333333933",
+      "product_candidates": []
+    },
+    {
+      "length": 17,
+      "words": 131072,
+      "max_v3": 11,
+      "max_v3_example": "99939333333393333",
+      "min_product_valuation_deficit": 11,
+      "min_deficit_example": "99939333333393333",
+      "product_candidates": []
+    },
+    {
+      "length": 18,
+      "words": 262144,
+      "max_v3": 13,
+      "max_v3_example": "939399993993393333",
+      "min_product_valuation_deficit": 14,
+      "min_deficit_example": "939399993993393333",
+      "product_candidates": []
+    },
+    {
+      "length": 19,
+      "words": 524288,
+      "max_v3": 14,
+      "max_v3_example": "3999933399939999993",
+      "min_product_valuation_deficit": 13,
+      "min_deficit_example": "3339933933933333333",
+      "product_candidates": []
+    },
+    {
+      "length": 20,
+      "words": 1048576,
+      "max_v3": 15,
+      "max_v3_example": "93393399393393393933",
+      "min_product_valuation_deficit": 13,
+      "min_deficit_example": "93393399393393393933",
+      "product_candidates": []
+    }
+  ]
+}
+

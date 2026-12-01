@@ -1,0 +1,11 @@
+**/__pycache__/
+**/*.olean
+**/*.ilean
+**/*.c
+**/*.o
+**/smooth_attack
+**/*-candidates.txt
+verification/RepetitionBase.lean
+verification/RepetitionProbe.lean
+verification/lean_env.txt
+verification/build/

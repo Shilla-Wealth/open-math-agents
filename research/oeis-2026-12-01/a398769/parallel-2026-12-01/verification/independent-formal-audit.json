@@ -1,0 +1,173 @@
+{
+  "status": "all listed auxiliary proofs compiled; original conjecture remains unproved",
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "source_records": [
+    {
+      "source": "statements/oeis-a398769.lean",
+      "sha256": "54c1921a4b2ef85893ea2779816cb83c4a0b9107ed1cb8406e1df34141be51d0",
+      "role": "canonical statement",
+      "exit_code": 0,
+      "seconds": 2.028
+    },
+    {
+      "source": "reductions/oeis-a398769.R1.lean",
+      "sha256": "b8dc37465ad98690f6447c4e24a626e4218d3c38a8e6c4144d8c72ac5a91b1e1",
+      "role": "upstream reduction",
+      "exit_code": 0,
+      "seconds": 3.166
+    },
+    {
+      "source": "research/oeis-2026-12-01/a398769/parallel-2026-12-01/upstream/oeis-a398769.R1.H2.R1.lean",
+      "sha256": "7560f5654e1016d5f6638bb8bc5469cd354bdfc630899baa97e0409ea5b0eac8",
+      "role": "upstream reduction",
+      "exit_code": 0,
+      "seconds": 1.5418
+    },
+    {
+      "source": "research/oeis-2026-12-01/a398769/parallel-2026-12-01/verification/Repetition.lean",
+      "sha256": "d8eca16fc985a170e96508c918ebab6ddaad99167f07033e116c9af4a3cad644",
+      "role": "proved auxiliary lemmas",
+      "exit_code": 0,
+      "seconds": 2.1213
+    },
+    {
+      "source": "research/oeis-2026-12-01/a398769/parallel-2026-12-01/theory/Growth.lean",
+      "sha256": "64acb41bdcdb405b73efe6d16ff999bd36f8c5a4ffbebce7bbd7d6102037e6cd",
+      "role": "proved growth bound",
+      "exit_code": 0,
+      "seconds": 1.0166
+    },
+    {
+      "source": "research/oeis-2026-12-01/a398769/parallel-2026-12-01/theory/SparseFilters.lean",
+      "sha256": "836014dcdf6b7beaa60956edbde405fbb5cb2f24a04fafeac2ab8d86e0a13d81",
+      "role": "proved sparse-branch congruence filter",
+      "exit_code": 0,
+      "seconds": 1.3772
+    },
+    {
+      "source": "research/oeis-2026-12-01/a398769/parallel-2026-12-01/verification/RotationBounds.lean",
+      "sha256": "e1fad0d84110da5e0aeff4c4f5aa6c40c31002101de96df7b9f5d5dfb3564b4b",
+      "role": "proved necklace H1",
+      "exit_code": 0,
+      "seconds": 2.69
+    },
+    {
+      "source": "research/oeis-2026-12-01/a398769/parallel-2026-12-01/verification/UpstreamBridge.lean",
+      "sha256": "fe7c816636b15b8958ec14e2ce60d8eb64777397bcb0756b0207ed4ef18981e2",
+      "role": "exact upstream type check and conditional reduction",
+      "exit_code": 0,
+      "seconds": 1.8334
+    }
+  ],
+  "theorem_axioms": {
+    "A398769.Independent.repeatDigits_three_valuation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.repetition_necessary_three_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.repetition_impossible_of_three_deficit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.decimal_geom_not_dvd_seven": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.repeatDigits_seven_valuation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.repetition_necessary_seven_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.repeated_product_divides_block_times_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.no_proper_odd_repetition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.candidate_is_primitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.rotation_growth_step": [
+      "propext"
+    ],
+    "A398769.Independent.rotation_growth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.sparse_not_dvd_thirty_seven": [
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.sparse_sum_not_dvd_thirty_seven": [
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.rotation_gap_lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.digit_product_gcd_dvd_nine_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.rotationModulus_lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.good_offsets_at_most_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.good_offset_implies_rotationally_primitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.necklace_filter_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.upstream_necklace_H1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.Independent.remaining_targets_suffice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "original_target_proved": false,
+  "counterexample_found": false,
+  "upstream_necklace_H1_proved": true,
+  "canonical_statement_changed": false,
+  "pinned_canonical_sha256_verified": "54c1921a4b2ef85893ea2779816cb83c4a0b9107ed1cb8406e1df34141be51d0",
+  "pinned_base_reduction_sha256_verified": "b8dc37465ad98690f6447c4e24a626e4218d3c38a8e6c4144d8c72ac5a91b1e1",
+  "note": "The canonical source retains its upstream placeholder. No audited auxiliary theorem depends on sorryAx or the canonical main proof."
+}

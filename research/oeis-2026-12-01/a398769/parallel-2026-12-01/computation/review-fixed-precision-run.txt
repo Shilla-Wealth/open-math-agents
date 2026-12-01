@@ -1,0 +1,74 @@
+[
+  {
+    "precision_3": 2,
+    "precision_7": 1,
+    "length": 4501,
+    "prime": 3,
+    "valuation": 2,
+    "residue_mod_next_power": 18,
+    "method": "modular repunit division and hockey-stick binomial sum"
+  },
+  {
+    "precision_3": 2,
+    "precision_7": 1,
+    "length": 4501,
+    "prime": 7,
+    "valuation": 1,
+    "residue_mod_next_power": 28,
+    "method": "modular repunit division and hockey-stick binomial sum"
+  },
+  {
+    "precision_3": 3,
+    "precision_7": 2,
+    "length": 1999621,
+    "prime": 3,
+    "valuation": 3,
+    "residue_mod_next_power": 54,
+    "method": "modular repunit division and hockey-stick binomial sum"
+  },
+  {
+    "precision_3": 3,
+    "precision_7": 2,
+    "length": 1999621,
+    "prime": 7,
+    "valuation": 2,
+    "residue_mod_next_power": 245,
+    "method": "modular repunit division and hockey-stick binomial sum"
+  },
+  {
+    "precision_3": 6,
+    "precision_7": 4,
+    "length": 3501315123517,
+    "prime": 3,
+    "valuation": 6,
+    "residue_mod_next_power": 729,
+    "method": "modular repunit division and hockey-stick binomial sum"
+  },
+  {
+    "precision_3": 6,
+    "precision_7": 4,
+    "length": 3501315123517,
+    "prime": 7,
+    "valuation": 4,
+    "residue_mod_next_power": 9604,
+    "method": "modular repunit division and hockey-stick binomial sum"
+  },
+  {
+    "precision_3": 10,
+    "precision_7": 10,
+    "length": 317963919367935095653379773,
+    "prime": 3,
+    "valuation": 10,
+    "residue_mod_next_power": 59049,
+    "method": "modular repunit division and hockey-stick binomial sum"
+  },
+  {
+    "precision_3": 10,
+    "precision_7": 10,
+    "length": 317963919367935095653379773,
+    "prime": 7,
+    "valuation": 10,
+    "residue_mod_next_power": 564950498,
+    "method": "modular repunit division and hockey-stick binomial sum"
+  }
+]

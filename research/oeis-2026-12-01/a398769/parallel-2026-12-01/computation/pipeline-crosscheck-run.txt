@@ -1,0 +1,18 @@
+{
+  "brute_mitm_agree_through_length": 11,
+  "brute_words": 5592404,
+  "suffix_sieve_matches_independent_bigint_filter": true,
+  "suffix_sieve_audit_exponent_max": 40,
+  "suffix_sieve_audit_h_max": 47,
+  "suffix_sieve_audit_integers": 181548,
+  "suffix_sieve_audit_rows": 37924,
+  "suffix_sieve_audit_full_alphabet_hits": 71,
+  "suffix_sieve_audit_product_hits": [
+    3,
+    5,
+    7,
+    9,
+    735,
+    739935
+  ]
+}

@@ -1,0 +1,2 @@
+'A398769.Independent.rotation_growth_step' depends on axioms: [propext]
+'A398769.Independent.rotation_growth' depends on axioms: [propext, Classical.choice, Quot.sound]

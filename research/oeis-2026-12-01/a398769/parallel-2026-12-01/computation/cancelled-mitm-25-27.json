@@ -1,0 +1,8 @@
+{
+  "attempt": "attack.py mitm 25 27 --sum-mod 9",
+  "status": "interrupted to prioritize unrestricted Lean proof work",
+  "process_exit_code": 130,
+  "completed_saved_lengths": [],
+  "unverified_lengths": [25,27],
+  "conclusion": "No search result is claimed for either length. The process and its in-memory tables were terminated."
+}

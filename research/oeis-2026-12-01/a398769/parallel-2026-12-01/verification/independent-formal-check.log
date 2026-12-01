@@ -1,0 +1,65 @@
+MODULE OMAStatements/S_oeis_a398769.lean
+ROLE canonical statement
+/tmp/a398769-formal-y3vw_hio/OMAStatements/S_oeis_a398769.lean:14:8: warning: declaration uses `sorry`
+
+EXIT 0
+
+MODULE OMAReductions/R_oeis_a398769_R1.lean
+ROLE upstream reduction
+
+EXIT 0
+
+MODULE OMAReductions/R_oeis_a398769_R1_H2_R1.lean
+ROLE upstream reduction
+
+EXIT 0
+
+MODULE Repetition.lean
+ROLE proved auxiliary lemmas
+'A398769.Independent.repeatDigits_three_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.repetition_necessary_three_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.repetition_impossible_of_three_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.decimal_geom_not_dvd_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.repeatDigits_seven_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.repetition_necessary_seven_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.repeated_product_divides_block_times_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A398769.Independent.no_proper_odd_repetition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.candidate_is_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EXIT 0
+
+MODULE Growth.lean
+ROLE proved growth bound
+'A398769.Independent.rotation_growth_step' depends on axioms: [propext]
+'A398769.Independent.rotation_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EXIT 0
+
+MODULE SparseFilters.lean
+ROLE proved sparse-branch congruence filter
+'A398769.Independent.sparse_not_dvd_thirty_seven' depends on axioms: [propext, Quot.sound]
+'A398769.Independent.sparse_sum_not_dvd_thirty_seven' depends on axioms: [propext, Quot.sound]
+
+EXIT 0
+
+MODULE RotationBounds.lean
+ROLE proved necklace H1
+'A398769.Independent.rotation_gap_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.digit_product_gcd_dvd_nine_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.rotationModulus_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.good_offsets_at_most_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.good_offset_implies_rotationally_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A398769.Independent.necklace_filter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EXIT 0
+
+MODULE UpstreamBridge.lean
+ROLE exact upstream type check and conditional reduction
+'A398769.Independent.upstream_necklace_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.remaining_targets_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EXIT 0

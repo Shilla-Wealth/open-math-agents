@@ -1,0 +1,87 @@
+{
+  "one_prime_obstructions": [
+    {
+      "n": "33777",
+      "product": "3087",
+      "sum": 27,
+      "digit3_exponent": 2,
+      "digit5_exponent": 0,
+      "digit7_exponent": 3,
+      "satisfied_prime": 3,
+      "satisfied_divisor": "243",
+      "exact_quotient": "139",
+      "v3_n": 5,
+      "v3_required": 5,
+      "v7_n": 0,
+      "v7_required": 3,
+      "full_remainder": "33777",
+      "original_counterexample": false
+    },
+    {
+      "n": "97335",
+      "product": "2835",
+      "sum": 27,
+      "digit3_exponent": 4,
+      "digit5_exponent": 1,
+      "digit7_exponent": 1,
+      "satisfied_prime": 7,
+      "satisfied_divisor": "945",
+      "exact_quotient": "103",
+      "v3_n": 3,
+      "v3_required": 7,
+      "v7_n": 1,
+      "v7_required": 1,
+      "full_remainder": "20790",
+      "original_counterexample": false
+    },
+    {
+      "n": "39755559375",
+      "product": "111628125",
+      "sum": 63,
+      "digit3_exponent": 6,
+      "digit5_exponent": 5,
+      "digit7_exponent": 2,
+      "satisfied_prime": 3,
+      "satisfied_divisor": "143521875",
+      "exact_quotient": "277",
+      "v3_n": 8,
+      "v3_required": 8,
+      "v7_n": 1,
+      "v7_required": 3,
+      "full_remainder": "4592700000",
+      "original_counterexample": false
+    },
+    {
+      "n": "77737755375",
+      "product": "132355125",
+      "sum": 63,
+      "digit3_exponent": 2,
+      "digit5_exponent": 3,
+      "digit7_exponent": 6,
+      "satisfied_prime": 3,
+      "satisfied_divisor": "70875",
+      "exact_quotient": "1096829",
+      "v3_n": 4,
+      "v3_required": 4,
+      "v7_n": 1,
+      "v7_required": 7,
+      "full_remainder": "2692399500",
+      "original_counterexample": false
+    }
+  ],
+  "smooth_mod20": {
+    "subgroup": [
+      1,
+      3,
+      7,
+      9
+    ],
+    "multidigit_3_7_9_word_residues": [
+      13,
+      17,
+      19
+    ],
+    "disjoint": true
+  },
+  "scope": "Exact small certificates and a finite residue-group verification. The original conjecture remains open."
+}

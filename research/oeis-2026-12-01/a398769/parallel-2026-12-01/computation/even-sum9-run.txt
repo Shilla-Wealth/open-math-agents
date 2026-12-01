@@ -1,0 +1,66 @@
+[
+  {
+    "method": "count_group_mitm",
+    "length": 12,
+    "sum_mod_filter": 9,
+    "product_candidates": [],
+    "group_pairs": 319,
+    "hash_probes": 4996,
+    "seconds": 0.007043288999739161
+  },
+  {
+    "method": "count_group_mitm",
+    "length": 14,
+    "sum_mod_filter": 9,
+    "product_candidates": [],
+    "group_pairs": 616,
+    "hash_probes": 21859,
+    "seconds": 0.01867833599953883
+  },
+  {
+    "method": "count_group_mitm",
+    "length": 16,
+    "sum_mod_filter": 9,
+    "product_candidates": [],
+    "group_pairs": 1115,
+    "hash_probes": 92301,
+    "seconds": 0.05515668799944251
+  },
+  {
+    "method": "count_group_mitm",
+    "length": 18,
+    "sum_mod_filter": 9,
+    "product_candidates": [],
+    "group_pairs": 1918,
+    "hash_probes": 386326,
+    "seconds": 0.2519982750000054
+  },
+  {
+    "method": "count_group_mitm",
+    "length": 20,
+    "sum_mod_filter": 9,
+    "product_candidates": [],
+    "group_pairs": 3135,
+    "hash_probes": 1592375,
+    "seconds": 0.9396000380002079
+  },
+  {
+    "method": "count_group_mitm",
+    "length": 22,
+    "sum_mod_filter": 9,
+    "product_candidates": [],
+    "group_pairs": 4925,
+    "hash_probes": 6483207,
+    "seconds": 4.4814000469996245
+  },
+  {
+    "method": "count_group_mitm",
+    "length": 24,
+    "sum_mod_filter": 9,
+    "product_candidates": [],
+    "group_pairs": 7452,
+    "hash_probes": 26060193,
+    "seconds": 28.20435642099983
+  }
+]
+

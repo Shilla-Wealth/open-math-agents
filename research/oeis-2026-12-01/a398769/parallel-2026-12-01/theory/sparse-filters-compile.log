@@ -1,0 +1,2 @@
+'A398769.Independent.sparse_not_dvd_thirty_seven' depends on axioms: [propext, Quot.sound]
+'A398769.Independent.sparse_sum_not_dvd_thirty_seven' depends on axioms: [propext, Quot.sound]

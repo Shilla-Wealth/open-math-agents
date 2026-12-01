@@ -1,0 +1,1 @@
+enumerated=134542485 suffix_survivors=534225 h_count=165 a_max=300 c_max=300 h_max=997 modulus=1000000000000

@@ -1,0 +1,202 @@
+{
+  "status": "verified witnesses to failure of fixed precision, not original counterexamples",
+  "fixed_precision_examples": [
+    {
+      "precision_3": 2,
+      "precision_7": 1,
+      "modulus": "63",
+      "spacing": 36,
+      "length": 4501,
+      "count_3": 4423,
+      "count_7": 78,
+      "digit_sum": 13815,
+      "actual_valuations": {
+        "3": 2,
+        "7": 1
+      },
+      "required_valuations": {
+        "3": 4425,
+        "7": 78
+      },
+      "direct_check": "verified using independently assembled Python integer",
+      "primitive_certificate": {
+        "ordinary_seven_gap": 36,
+        "unique_long_seven_gap": 1729
+      },
+      "is_counterexample": false
+    },
+    {
+      "precision_3": 3,
+      "precision_7": 2,
+      "modulus": "1323",
+      "spacing": 756,
+      "length": 1999621,
+      "count_3": 1997968,
+      "count_7": 1653,
+      "digit_sum": 6005475,
+      "actual_valuations": {
+        "3": 3,
+        "7": 2
+      },
+      "required_valuations": {
+        "3": 1997971,
+        "7": 1654
+      },
+      "direct_check": null,
+      "primitive_certificate": {
+        "ordinary_seven_gap": 756,
+        "unique_long_seven_gap": 750709
+      },
+      "is_counterexample": false
+    },
+    {
+      "precision_3": 6,
+      "precision_7": 4,
+      "modulus": "1750329",
+      "spacing": 1000188,
+      "length": 3501315123517,
+      "count_3": 3501312060442,
+      "count_7": 3063075,
+      "digit_sum": 10503957622851,
+      "actual_valuations": {
+        "3": 6,
+        "7": 4
+      },
+      "required_valuations": {
+        "3": 3501312060448,
+        "7": 3063078
+      },
+      "direct_check": null,
+      "primitive_certificate": {
+        "ordinary_seven_gap": 1000188,
+        "unique_long_seven_gap": 437665265605
+      },
+      "is_counterexample": false
+    },
+    {
+      "precision_3": 10,
+      "precision_7": 10,
+      "modulus": "16679880978201",
+      "spacing": 9531360558972,
+      "length": 317963919367935095653379773,
+      "count_3": 317963919367905905861667922,
+      "count_7": 29189791711851,
+      "digit_sum": 953891758103922046126986723,
+      "actual_valuations": {
+        "3": 10,
+        "7": 10
+      },
+      "required_valuations": {
+        "3": 317963919367905905861667932,
+        "7": 29189791711860
+      },
+      "direct_check": null,
+      "primitive_certificate": {
+        "ordinary_seven_gap": 9531360558972,
+        "unique_long_seven_gap": 39745489921000226897161573
+      },
+      "is_counterexample": false
+    }
+  ],
+  "moment_carries": [
+    {
+      "n": "33777",
+      "digit_product": "3087",
+      "digit_sum": 27,
+      "valuation_3": 5,
+      "required_valuation_3": 5,
+      "carries": [
+        {
+          "index": 0,
+          "moment": 27,
+          "incoming_carry": 0,
+          "residue_mod_9": 0
+        },
+        {
+          "index": 1,
+          "moment": 42,
+          "incoming_carry": 3,
+          "residue_mod_9": 0
+        },
+        {
+          "index": 2,
+          "moment": 34,
+          "incoming_carry": 5,
+          "residue_mod_9": 3
+        }
+      ]
+    },
+    {
+      "n": "97335",
+      "digit_product": "2835",
+      "digit_sum": 27,
+      "valuation_3": 3,
+      "required_valuation_3": 7,
+      "carries": [
+        {
+          "index": 0,
+          "moment": 27,
+          "incoming_carry": 0,
+          "residue_mod_9": 0
+        },
+        {
+          "index": 1,
+          "moment": 66,
+          "incoming_carry": 3,
+          "residue_mod_9": 6
+        }
+      ]
+    },
+    {
+      "n": "357937935933375",
+      "digit_product": "22785532875",
+      "digit_sum": 81,
+      "valuation_3": 12,
+      "required_valuation_3": 16,
+      "carries": [
+        {
+          "index": 0,
+          "moment": 81,
+          "incoming_carry": 0,
+          "residue_mod_9": 0
+        },
+        {
+          "index": 1,
+          "moment": 585,
+          "incoming_carry": 9,
+          "residue_mod_9": 0
+        },
+        {
+          "index": 2,
+          "moment": 2517,
+          "incoming_carry": 66,
+          "residue_mod_9": 0
+        },
+        {
+          "index": 3,
+          "moment": 7309,
+          "incoming_carry": 287,
+          "residue_mod_9": 0
+        },
+        {
+          "index": 4,
+          "moment": 15383,
+          "incoming_carry": 844,
+          "residue_mod_9": 0
+        },
+        {
+          "index": 5,
+          "moment": 24387,
+          "incoming_carry": 1803,
+          "residue_mod_9": 0
+        },
+        {
+          "index": 6,
+          "moment": 29711,
+          "incoming_carry": 2910,
+          "residue_mod_9": 5
+        }
+      ]
+    }
+  ]
+}

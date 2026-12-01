@@ -1,0 +1,1 @@
+enumerated=9018009 suffix_survivors=4128 h_count=1 a_max=1000 c_max=1000 h_max=0 fixed_cofactor=15709 modulus=1000000000000

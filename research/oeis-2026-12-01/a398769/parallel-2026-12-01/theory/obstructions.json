@@ -1,0 +1,77 @@
+{
+  "single_prime_obstructions": [
+    {
+      "n": 33777,
+      "digit_counts": {
+        "3": 2,
+        "7": 3
+      },
+      "product": 3087,
+      "sum": 27,
+      "remainder_mod_product_times_sum": 33777,
+      "valuations_n": {
+        "3": 5,
+        "5": 0,
+        "7": 0
+      },
+      "valuations_required": {
+        "3": 5,
+        "5": 0,
+        "7": 3
+      }
+    },
+    {
+      "n": 97335,
+      "digit_counts": {
+        "3": 2,
+        "5": 1,
+        "7": 1,
+        "9": 1
+      },
+      "product": 2835,
+      "sum": 27,
+      "remainder_mod_product_times_sum": 20790,
+      "valuations_n": {
+        "3": 3,
+        "5": 1,
+        "7": 1
+      },
+      "valuations_required": {
+        "3": 7,
+        "5": 1,
+        "7": 1
+      }
+    },
+    {
+      "n": 9933999333399,
+      "digit_counts": {
+        "3": 6,
+        "9": 7
+      },
+      "product": 3486784401,
+      "sum": 81,
+      "remainder_mod_product_times_sum": 48965556564,
+      "valuations_n": {
+        "3": 11,
+        "5": 0,
+        "7": 0
+      },
+      "valuations_required": {
+        "3": 24,
+        "5": 0,
+        "7": 0
+      }
+    }
+  ],
+  "three_seven_mod20_subgroup": [
+    1,
+    3,
+    7,
+    9
+  ],
+  "no_five_two_digit_tail_residues": [
+    13,
+    17,
+    19
+  ]
+}

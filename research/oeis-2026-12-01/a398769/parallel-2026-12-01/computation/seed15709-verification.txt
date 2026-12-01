@@ -1,0 +1,34 @@
+{
+  "checked_suffix_rows": 4128,
+  "alphabet_hit_count": 1,
+  "product_hits": [
+    {
+      "n": "357937935933375",
+      "length": 15,
+      "counts": {
+        "3": 6,
+        "5": 3,
+        "7": 3,
+        "9": 3
+      },
+      "product": "22785532875",
+      "sum": 81,
+      "quotient": "15709",
+      "v3_n": 12,
+      "v3_product": 12,
+      "v3_sum": 4,
+      "v7_n": 3,
+      "v7_product": 3,
+      "q_mod_3": 1,
+      "q_mod_9": 4,
+      "q_mod_sum": 76,
+      "counterexample": false,
+      "h": 15709,
+      "exponent3": 12,
+      "exponent5": 3,
+      "exponent7": 3
+    }
+  ],
+  "counterexamples": [],
+  "duplicate_hits": 0
+}

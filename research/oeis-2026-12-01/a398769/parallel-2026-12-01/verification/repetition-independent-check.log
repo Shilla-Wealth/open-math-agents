@@ -1,0 +1,11 @@
+'A398769.Independent.repeatDigits_three_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.repetition_necessary_three_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.repetition_impossible_of_three_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.decimal_geom_not_dvd_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.repeatDigits_seven_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.repetition_necessary_seven_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.repeated_product_divides_block_times_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A398769.Independent.no_proper_odd_repetition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.Independent.candidate_is_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]

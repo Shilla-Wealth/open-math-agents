@@ -1,0 +1,89 @@
+{
+  "method": "direct_word_construction_and_integer_arithmetic",
+  "results": [
+    {
+      "r": 2,
+      "spacing_h": 1,
+      "length": 7,
+      "count_3": 3,
+      "count_9": 4,
+      "digit_sum": 45,
+      "v3_n": 2,
+      "v3_sum": 2,
+      "v3_product": 11,
+      "unique_cyclic_gap": 5,
+      "word_primitive_by_unique_gap": true,
+      "counterexample": false
+    },
+    {
+      "r": 3,
+      "spacing_h": 3,
+      "length": 39,
+      "count_3": 9,
+      "count_9": 30,
+      "digit_sum": 297,
+      "v3_n": 3,
+      "v3_sum": 3,
+      "v3_product": 69,
+      "unique_cyclic_gap": 15,
+      "word_primitive_by_unique_gap": true,
+      "counterexample": false
+    },
+    {
+      "r": 4,
+      "spacing_h": 9,
+      "length": 279,
+      "count_3": 27,
+      "count_9": 252,
+      "digit_sum": 2349,
+      "v3_n": 4,
+      "v3_sum": 4,
+      "v3_product": 531,
+      "unique_cyclic_gap": 45,
+      "word_primitive_by_unique_gap": true,
+      "counterexample": false
+    },
+    {
+      "r": 5,
+      "spacing_h": 27,
+      "length": 2295,
+      "count_3": 81,
+      "count_9": 2214,
+      "digit_sum": 20169,
+      "v3_n": 5,
+      "v3_sum": 5,
+      "v3_product": 4509,
+      "unique_cyclic_gap": 135,
+      "word_primitive_by_unique_gap": true,
+      "counterexample": false
+    },
+    {
+      "r": 6,
+      "spacing_h": 81,
+      "length": 20007,
+      "count_3": 243,
+      "count_9": 19764,
+      "digit_sum": 178605,
+      "v3_n": 6,
+      "v3_sum": 6,
+      "v3_product": 39771,
+      "unique_cyclic_gap": 405,
+      "word_primitive_by_unique_gap": true,
+      "counterexample": false
+    },
+    {
+      "r": 7,
+      "spacing_h": 243,
+      "length": 178119,
+      "count_3": 729,
+      "count_9": 177390,
+      "digit_sum": 1598697,
+      "v3_n": 7,
+      "v3_sum": 7,
+      "v3_product": 355509,
+      "unique_cyclic_gap": 1215,
+      "word_primitive_by_unique_gap": true,
+      "counterexample": false
+    }
+  ]
+}
