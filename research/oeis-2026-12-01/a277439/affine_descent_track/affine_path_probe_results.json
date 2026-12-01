@@ -1,0 +1,140 @@
+{
+  "examples": [
+    {
+      "n": 10,
+      "constant": "2",
+      "linear_factors_A_exponent": [
+        [
+          9,
+          1
+        ],
+        [
+          12,
+          -1
+        ]
+      ],
+      "value_at_zero": "3/2",
+      "value_at_one": "20/13",
+      "value_at_three": "8/5",
+      "value_at_four": "13/8",
+      "degree_at_infinity": 0,
+      "unit_equation_denominator_minus_numerator": "-t - 6"
+    },
+    {
+      "n": 14,
+      "constant": "18",
+      "linear_factors_A_exponent": [
+        [
+          12,
+          -1
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          18,
+          -2
+        ],
+        [
+          20,
+          -1
+        ],
+        [
+          24,
+          1
+        ]
+      ],
+      "value_at_zero": "5/4",
+      "value_at_one": "38400/32851",
+      "value_at_three": "5832/5635",
+      "value_at_four": "7581/7744",
+      "degree_at_infinity": -1,
+      "unit_equation_denominator_minus_numerator": "t**4 + 50*t**3 + 744*t**2 + 1998*t - 19440"
+    },
+    {
+      "n": 26,
+      "constant": "600",
+      "linear_factors_A_exponent": [
+        [
+          20,
+          -1
+        ],
+        [
+          24,
+          -1
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          27,
+          2
+        ],
+        [
+          30,
+          -4
+        ],
+        [
+          36,
+          1
+        ],
+        [
+          40,
+          1
+        ],
+        [
+          48,
+          -1
+        ]
+      ],
+      "value_at_zero": "27/32",
+      "value_at_one": "5048576/6464647",
+      "value_at_three": "313040000/463695111",
+      "value_at_four": "38319875/60803288",
+      "degree_at_infinity": -2,
+      "unit_equation_denominator_minus_numerator": "t**7 + 212*t**6 + 18432*t**5 + 845880*t**4 + 21793800*t**3 + 304878600*t**2 + 1960524000*t + 2916000000"
+    },
+    {
+      "n": 28,
+      "constant": "40",
+      "linear_factors_A_exponent": [
+        [
+          24,
+          -1
+        ],
+        [
+          27,
+          2
+        ],
+        [
+          30,
+          -2
+        ],
+        [
+          36,
+          1
+        ],
+        [
+          48,
+          -1
+        ]
+      ],
+      "value_at_zero": "81/80",
+      "value_at_one": "4736/4805",
+      "value_at_three": "52000/55539",
+      "value_at_four": "24025/26299",
+      "degree_at_infinity": -1,
+      "unit_equation_denominator_minus_numerator": "t**4 + 92*t**3 + 2772*t**2 + 27000*t - 12960"
+    }
+  ],
+  "prototype_bound": 100,
+  "degree_cap": 60,
+  "nontrivial_prototypes_factored": 90,
+  "first_offset_multiplicity_checks": 198,
+  "direct_affine_evaluation_checks": 16,
+  "skipped_degree": [],
+  "positive_rational_unit_shifts": [],
+  "canonical_scan_extension": false
+}

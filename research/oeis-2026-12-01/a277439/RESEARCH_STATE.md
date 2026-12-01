@@ -13,18 +13,27 @@ counterexample. None of the partial results below constitutes completion.
   lower-strip valuation identity, and its noncentral obstruction.
 - `KernelParity.lean`: for odd a the kernel has a prescribed sign, and a
   nonzero contributing child cannot cancel with its siblings.
+- `GlobalValuation.lean`: the unrestricted prime-valuation identity as a
+  finite sum over every prime-power source and every strict kernel band.
+  Overlapping bands are retained. Its only main hypotheses are prime p
+  and n>0. The source-modulus recurrence and the finite reindexing are also
+  proved without a large-prime assumption.
 
 All printed axiom dependencies are exactly `propext`, `Classical.choice`,
 and `Quot.sound`. The imported canonical target contains an unproved main,
 but none of these results depends on it or on `sorryAx`. The portable
-`verify_lean.sh` build passed end to end; see `complete-lean-audit.log`.
+`verify_lean.sh` build of the first three modules passed end to end; see
+`complete-lean-audit.log`. The fourth module subsequently passed both the
+persistent checker and a standalone Lean 4.33.1 compile, exit 0, with all
+six axiom audits standard-only. See `global-valuation-check.log` and
+`global_valuation_build_notes.md`. The build script now includes all four
+modules; the revised whole script has not been rerun as one invocation.
 
 ## Reviewed mathematical arguments outside Lean
 
-- The exact global prime-valuation formula is a finite sum of the universal
-  centered kernel C(a,b) over all prime-power bands. It includes overlapping
-  bands, so it has no large-prime restriction. Its path bijection has a
-  separate independent review.
+- The written path-bijection proof of the exact global prime-valuation
+  formula has a separate independent review. The formula itself is now
+  checked in Lean, as described above.
 - The prime-square valuation formula excludes an index with a prime-cube
   neighbor and a prime other neighbor.
 - Both quadratic families n=2p^2-1 and n=2p^2+1 are excluded for every prime
@@ -37,6 +46,36 @@ but none of these results depends on it or on `sorryAx`. The portable
   Its two remaining direct child sets are disjoint after explicit small
   cancellations, but their rational prime supports still overlap. No
   descent preserving the original target was obtained.
+- A weighted divisor-incidence theorem proves a global sign and strict
+  magnitude bound for the full Laurent kernel polynomial P_a(z) at every
+  positive real z. Its Liouville-oriented value has nonnegative integer
+  coefficients in independent increments w_d-2. An independent review
+  gives an explicit chain-coefficient formula and a shorter resolvent
+  proof. These are written, reviewed theorems, not Lean results; they do
+  not control the individual coefficients selected at a fixed n.
+- A graph-preserving affine lift has an explicit protected multiplicity
+  at each neighboring root, proving that its denominator is formally
+  nonconstant whenever a neighbor is composite. Specialization remains
+  essential: even the H2 graph at n=28 crosses the unit value at a real
+  shift between 0 and 1. This does not yield the original noncancellation
+  theorem.
+
+## Current sufficient route under investigation
+
+Binary odd nonintegrality would settle both parities: every nonempty
+product of distinct odd-index terms c(d), d>=3, would be nonintegral.
+For odd n apply the assertion to {n}; for even non-twin n its denominator
+children form a nonempty set of distinct odd indices. This is a valid
+reduction, but the stronger assertion is **unproved**.
+
+For a proposed integral product with odd indices at most N and an odd
+prime p with N<3p, exact valuation gives the capacity constraint
+x_p >= x_(2p-1)+x_(2p+1). No global descent from these constraints is known.
+Finite numerical MILP runs through 2,001 report infeasibility; larger and
+coefficient-two capped runs timed out. These are solver observations,
+not certified finite proofs or a universal theorem. The old positive odd
+unit relation uses repeated terms and therefore does not refute the
+binary assertion. See `integrality_track/README.md`.
 
 ## Exact computational evidence
 
@@ -96,3 +135,11 @@ can disappear after descendant corrections. No transfer identity from
 child obstructions to root obstructions has been established. A primary-source
 follow-up in `independent-track/literature_followup.md` found no applicable
 published theorem or complete upstream proof among the sources checked.
+
+The later reviewed developments are documented in
+`kernel_polynomial_track/WEIGHTED_KERNEL.md`, its `INDEPENDENT_REVIEW.md`,
+and `affine_descent_track/README.md`. Their independent finite checks
+support the written deductions but do not replace the general proofs.
+Further coefficient-bridge, odd-binary, and efficient Lean-certificate
+work may be in progress outside the frozen checkpoint. Do not treat
+unfinished source or partial logs as checked results.

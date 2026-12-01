@@ -1,0 +1,15 @@
+{
+  "limit": 5001,
+  "kind": "nontrivial integral product",
+  "divisor_closed": false,
+  "initial_odd_variables": 2500,
+  "objective": "zero",
+  "remaining_variables": 2500,
+  "prime_rows": 669,
+  "forced_zero_rounds": [],
+  "closure_rows": 0,
+  "status": 1,
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "seconds": 45.18568219900044,
+  "warning": "Finite solver result only; every candidate witness is checked by exact integer prime exponents."
+}

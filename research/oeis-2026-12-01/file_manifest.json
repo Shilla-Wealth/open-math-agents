@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "status": "A277439 remains unsolved; three Lean-checked modules, reviewed global reductions, exact failed-route certificates and independent arithmetic audit",
+  "status": "A277439 remains unsolved; four Lean-checked modules including the unrestricted global valuation identity, independently reviewed weighted-kernel and affine theorems, and an explicitly unproved binary-odd route",
   "files": [
     {
       "path": ".gitignore",
@@ -14,8 +14,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 12024,
-      "sha256": "7e0a33b748e1752cfd950d6960d0c22db94770ecbb75bdb3344d9c4a5645b809"
+      "bytes": 13670,
+      "sha256": "8f804f64614464fd2276284e97134c03410f6b57c89157088eb2f8e4d5a0868c"
+    },
+    {
+      "path": "a277439/GlobalValuation.lean",
+      "bytes": 18867,
+      "sha256": "02d7b912faddbae1696fc72584ff69aa6ab0b8addfc543f7abe8d7f77a3a8ed5"
     },
     {
       "path": "a277439/KernelParity.lean",
@@ -29,13 +34,28 @@
     },
     {
       "path": "a277439/RESEARCH_STATE.md",
-      "bytes": 5490,
-      "sha256": "e36974decd4fb8ec793f016decb61e9618de958bdf766795fc0f615f749f8b27"
+      "bytes": 8375,
+      "sha256": "679dbe3ee05c995a2028e4bf0e31b65a047a03f94c28ede5d1b7c194fe8930dc"
     },
     {
       "path": "a277439/ValuationKernel.lean",
       "bytes": 12104,
       "sha256": "c506567e88c7f0cd1449a16d7c0b4b9615063d51d00c5ebbd0b99bd5d78f7003"
+    },
+    {
+      "path": "a277439/affine_descent_track/README.md",
+      "bytes": 7576,
+      "sha256": "f10e8c02e8a747ece5270f109f935dcf61858019d7a134c25383dd2b54067fe8"
+    },
+    {
+      "path": "a277439/affine_descent_track/affine_path_probe.py",
+      "bytes": 5698,
+      "sha256": "438e552a2ac8b2d8666264ce50928145509a94b08c30ebcfa61a86307e8bc77a"
+    },
+    {
+      "path": "a277439/affine_descent_track/affine_path_probe_results.json",
+      "bytes": 2740,
+      "sha256": "097ca86ed59b3cdc9c583ac4318f340d6a3391c231be9e5d6ae5ddb667cc8dee"
     },
     {
       "path": "a277439/closure_bound_10000000.txt",
@@ -121,6 +141,16 @@
       "path": "a277439/fresh_global_notes.md",
       "bytes": 5941,
       "sha256": "c6cd21ae674bcce75c90b233ab11ada47a82abd1217f76413dd0257fe31b21a7"
+    },
+    {
+      "path": "a277439/global-valuation-check.log",
+      "bytes": 2285,
+      "sha256": "b00d68b377090dc3f9c6c7995e7465dbe9d64bf7f010253891da80e3ec2f5735"
+    },
+    {
+      "path": "a277439/global_valuation_build_notes.md",
+      "bytes": 5876,
+      "sha256": "30ca216922f0f80054e0e1a57d8da7f3e6440c87576d938f2905ea5473070d54"
     },
     {
       "path": "a277439/h2_formal_notes.md",
@@ -373,9 +403,89 @@
       "sha256": "b7448ac41b7491cc484c5434427d5081fb64b6f0f104dcd0d590d34a25b0ddba"
     },
     {
+      "path": "a277439/integrality_track/README.md",
+      "bytes": 9108,
+      "sha256": "f662c32d2801b27429498110cabbb6bb6b12a948edaa4d2805ae0010301966e7"
+    },
+    {
+      "path": "a277439/integrality_track/odd_binary_2001.json",
+      "bytes": 487,
+      "sha256": "0039dd1a820d5a023447b326ec71ffaf32ef4c8f3eac5031dcface2bdbe9047f"
+    },
+    {
+      "path": "a277439/integrality_track/odd_binary_5001.json",
+      "bytes": 491,
+      "sha256": "65eca0d0b06038c159a2ed21dfacf0c48515d6f46cee8cac4156fdda17ad6f5d"
+    },
+    {
+      "path": "a277439/integrality_track/odd_binary_5001_dense.json",
+      "bytes": 513,
+      "sha256": "5dd7d89427143b72631f1c33bd199c10ae0175a0c5cb708b35c921c9750fd69d"
+    },
+    {
+      "path": "a277439/integrality_track/odd_bounded2_2001.json",
+      "bytes": 538,
+      "sha256": "5f68d3a79b501612e4479b00bb21efaf5d6899e7215f00cf66724b62a455d737"
+    },
+    {
+      "path": "a277439/integrality_track/odd_integral_2001.json",
+      "bytes": 492,
+      "sha256": "2fabb59477dde89bc122caee893d5de18bd44f2b344fa53044c4eedc4f628b59"
+    },
+    {
+      "path": "a277439/integrality_track/odd_integral_2001_solver.log",
+      "bytes": 2602,
+      "sha256": "b5c01bd1074ce58451cc600c7e01b5c722c41b53d5334d01234307d5ff19470f"
+    },
+    {
+      "path": "a277439/integrality_track/odd_integral_5001.json",
+      "bytes": 517,
+      "sha256": "7c8b29197a8da239ec69ae61013b5f7b180dc0755a89b7be30aac1047ec39e99"
+    },
+    {
+      "path": "a277439/integrality_track/odd_unit_milp.py",
+      "bytes": 6633,
+      "sha256": "3471eb25b479fab44c6c536f3e028a3f7b0045f8ea9ca62d17bfbf072dfbdbe6"
+    },
+    {
       "path": "a277439/kernel-parity-check.log",
       "bytes": 460,
       "sha256": "cd576bea0c04aac6a96c802686c065fe3d00443acf7ed8e04219ffa0c92e4880"
+    },
+    {
+      "path": "a277439/kernel_polynomial_track/INDEPENDENT_REVIEW.md",
+      "bytes": 10363,
+      "sha256": "2bca39f830d180aea3e690ccbf0f3618a66a47b1f7b421a754b2a158c4c9accb"
+    },
+    {
+      "path": "a277439/kernel_polynomial_track/WEIGHTED_KERNEL.md",
+      "bytes": 6566,
+      "sha256": "7de0ea3ebc0ff36971affe7ef1533b9b5fca9c1e18ffd4e3fffecd710d2ab1e1"
+    },
+    {
+      "path": "a277439/kernel_polynomial_track/independent_review.py",
+      "bytes": 7083,
+      "sha256": "7b345f261554a840685a2299f0c64887dff831af85418b4cd45cce4cb9610b51"
+    },
+    {
+      "path": "a277439/kernel_polynomial_track/independent_review_check.log",
+      "bytes": 411,
+      "sha256": "3796571a69da1cceb91cfe917eb5e33e022a13f9d70b4cb6e9c5c54563b655d2"
+    },
+    {
+      "path": "a277439/kernel_polynomial_track/independent_review_checks.json",
+      "bytes": 411,
+      "sha256": "3796571a69da1cceb91cfe917eb5e33e022a13f9d70b4cb6e9c5c54563b655d2"
+    },
+    {
+      "path": "a277439/kernel_polynomial_track/kernel_polynomial.py",
+      "bytes": 5090,
+      "sha256": "ccea7ea905646364c5113754f0b31a2fe72893b5dc28b821d0fbc8132d23f092"
+    },
+    {
+      "path": "a277439/kernel_polynomial_track/kernel_polynomial_checks.json",
+      "bytes": 454,
+      "sha256": "4da3a583ca7d852c7041528e3e15d5fa58d59fb33e97df39f75378e393f26933"
     },
     {
       "path": "a277439/lambert_series_notes.md",
@@ -639,8 +749,8 @@
     },
     {
       "path": "a277439/verify_lean.sh",
-      "bytes": 1192,
-      "sha256": "8c1f859e7f931ad4b156e9eaa8a8e9aff28f55e0b6c1acded903ff171f0783fd"
+      "bytes": 1208,
+      "sha256": "62775c53a298b59b83a33041b6582c651dbfb97c87ff9ab1bc147466fbce4eca"
     },
     {
       "path": "a277439/verify_sparse_witness.py",

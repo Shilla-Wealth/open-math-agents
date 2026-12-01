@@ -1,0 +1,10 @@
+{
+  "status": "Independent exact checks passed; written weighted-kernel theorem accepted; original A277439 remains open.",
+  "independent_ordered_factorization_counts": 300,
+  "explicit_shifted_weight_chain_coefficients": 24742,
+  "generic_exact_matrix_inverse_entries": 15249,
+  "direct_resolvent_identities": 106,
+  "positive_rational_evaluations": 500,
+  "strict_even_moment_checks": 400,
+  "failures": []
+}

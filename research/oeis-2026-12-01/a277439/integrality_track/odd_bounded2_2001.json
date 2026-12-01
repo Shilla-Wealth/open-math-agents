@@ -1,0 +1,18 @@
+{
+  "limit": 2001,
+  "kind": "unit product",
+  "divisor_closed": false,
+  "initial_odd_variables": 1000,
+  "objective": "zero",
+  "coefficient_bound": 2,
+  "remaining_variables": 865,
+  "prime_rows": 168,
+  "forced_zero_rounds": [
+    135
+  ],
+  "closure_rows": 0,
+  "status": 1,
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "seconds": 45.04366663899964,
+  "warning": "Finite solver result only; every candidate witness is checked by exact integer prime exponents."
+}

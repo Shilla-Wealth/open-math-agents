@@ -1,0 +1,15 @@
+{
+  "status": "Finite exact checks of a written kernel theorem; original conjecture unsolved",
+  "total_coefficient_sum_and_support_bound": 1000,
+  "centered_coefficient_comparisons": 10200,
+  "positive_rational_polynomial_evaluations": 600,
+  "weighted_divisor_systems": 1200,
+  "inverse_entry_sign_checks": 58436,
+  "exact_single_weight_updates": 7068,
+  "negative_argument_example": {
+    "a": 96,
+    "z": -1,
+    "value": -1
+  },
+  "failures": []
+}

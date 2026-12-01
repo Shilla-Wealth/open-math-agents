@@ -1,0 +1,16 @@
+Standalone Lean compile of GlobalValuation.lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Source SHA256: 02d7b912faddbae1696fc72584ff69aa6ab0b8addfc543f7abe8d7f77a3a8ed5
+Working directory: /workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures
+LEAN_PATH: /workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/d850dbad56ba/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean
+Command: /workspace/scratch/d850dbad56ba/lean-runtime/lean-4.33.1-linux/bin/lean -j1 -o .lake/build/lib/lean/OMAResearch/A277439/GlobalValuation.olean OMAResearch/A277439/GlobalValuation.lean
+
+'ResearchCheckpoint.A277439.shiftedKernel_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.shifted_sum_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.prime_power_source_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.aliasValue_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_eq_primeAlias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.A277439.valuation_global_alias' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Exit code: 0
+Elapsed seconds: 381.619

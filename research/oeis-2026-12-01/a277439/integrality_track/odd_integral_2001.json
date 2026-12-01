@@ -1,0 +1,14 @@
+{
+  "limit": 2001,
+  "kind": "nontrivial integral product",
+  "divisor_closed": false,
+  "initial_odd_variables": 1000,
+  "remaining_variables": 1000,
+  "prime_rows": 303,
+  "forced_zero_rounds": [],
+  "closure_rows": 0,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "seconds": 7.260483066998859,
+  "warning": "Finite solver result only; every candidate witness is checked by exact integer prime exponents."
+}

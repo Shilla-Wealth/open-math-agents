@@ -11,7 +11,7 @@ new relative to all prior research.
 
 | Target | Work completed | What remains |
 | --- | --- | --- |
-| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Lean-verified large-prime obstruction, universal valuation strip, and odd-coefficient noncancellation**; consecutive scan through 100,000,000; 97 selected large inputs excluded | Prove a global obstruction in the remaining small-prime-factor case |
+| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Four Lean-verified modules, including the unrestricted global valuation identity**; reviewed weighted-kernel theorem; consecutive scan through 100,000,000; 97 selected large inputs excluded | Prove a global obstruction in the remaining small-prime-factor case |
 | [A398769](https://lefttosolve.com/p/oeis-a398769) | No counterexample through 23 decimal digits, also excluding 24 digits by parity; the 5/7-only branch checked through 10,000,000 digits | A bound valid for arbitrary digit length |
 | [A401001](https://lefttosolve.com/p/oeis-a401001) | Exhaustive scan through 100,000,000, plus 1,005,879 selected structured candidates up to 10^18; no counterexample | A structural obstruction or a counterexample outside the tested sets |
 
@@ -86,9 +86,26 @@ scope is separated from the checked modules.
 
 The subsequently derived [global coefficient formula](a277439/power_neighbor_track/README.md)
 expresses every prime valuation as a finite sum of the same universal
-coefficients over all possible bands. Its [independent review](a277439/independent-track/global_kernel_review.md)
+coefficients over all prime-power sources and all possible bands. Its
+[independent review](a277439/independent-track/global_kernel_review.md)
 checks the full path correspondence, including overlapping bands and prime
-2. This is a reviewed written argument, not another Lean-checked theorem.
+2. The unrestricted identity is now also proved in
+[GlobalValuation.lean](a277439/GlobalValuation.lean). The standalone compiler
+exited 0, and all six printed axiom dependencies are exactly the standard
+three axioms; see the [build notes](a277439/global_valuation_build_notes.md)
+and [compiler log](a277439/global-valuation-check.log). This identity does
+not by itself prove that one prime coordinate must survive cancellation.
+
+A new [weighted-kernel theorem](a277439/kernel_polynomial_track/WEIGHTED_KERNEL.md)
+proves a sign and magnitude bound for each entire Laurent coefficient
+polynomial at every positive real argument. Its
+[independent review](a277439/kernel_polynomial_track/INDEPENDENT_REVIEW.md)
+gives an explicit expansion with nonnegative integer coefficients in the
+independent weight increments. This is a reviewed written result, not a
+Lean proof or a fixed-index noncancellation theorem. A separate
+[affine-lift argument](a277439/affine_descent_track/README.md) identifies
+protected root multiplicities and precisely exhibits why its real-variable
+specialization argument fails.
 
 Using that formula, a further [reviewed proof](a277439/independent-track/quadratic_family.md)
 excludes **both n=2p^2-1 and n=2p^2+1 for every prime p**. For odd p, every
@@ -171,8 +188,11 @@ For the A277439 proof modules, after preparing the pinned project and placing
 Lean 4.33.1 on PATH, run
 `bash research/oeis-2026-12-01/a277439/verify_lean.sh` from the repository.
 The script stages the canonical statement and builds LargePrime,
-ValuationKernel, and KernelParity in dependency order, printing their axiom
-audits. It does not require an OMAResearch library entry in the Lake file.
+ValuationKernel, KernelParity, and GlobalValuation in dependency order,
+printing their axiom audits. It does not require an OMAResearch library
+entry in the Lake file. The first three modules passed the original full
+script; GlobalValuation subsequently passed an independent standalone
+compile. The revised four-module script has not been rerun as one job.
 
 ## Next research priority
 
@@ -214,3 +234,9 @@ full Hilbert pairs; it found no defects and did not extend the interval.
 The accompanying
 [primary-source follow-up](a277439/independent-track/literature_followup.md)
 found no applicable resolving theorem in the sources checked.
+
+The [distinct-odd-product route](a277439/integrality_track/README.md) gives
+a sufficient reduction covering both parities, plus exact upper-prime-band
+capacity constraints. Its stronger nonintegrality assertion is unproved.
+The finite mixed-integer solver reports and timed-out cases in that note
+must not be promoted to a general theorem or exact infeasibility certificate.

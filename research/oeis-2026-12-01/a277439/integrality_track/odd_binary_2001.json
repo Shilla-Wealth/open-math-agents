@@ -1,0 +1,16 @@
+{
+  "limit": 2001,
+  "kind": "unit product",
+  "divisor_closed": false,
+  "initial_odd_variables": 1000,
+  "remaining_variables": 865,
+  "prime_rows": 168,
+  "forced_zero_rounds": [
+    135
+  ],
+  "closure_rows": 0,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "seconds": 3.428026741001304,
+  "warning": "Finite solver result only; every candidate witness is checked by exact integer prime exponents."
+}
