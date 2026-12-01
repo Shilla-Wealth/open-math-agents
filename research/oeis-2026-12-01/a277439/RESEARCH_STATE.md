@@ -4,6 +4,36 @@ Updated 1 December 2026. **The original conjecture remains unsolved.**
 The objective is its exact canonical Lean statement, or a checked
 counterexample. None of the partial results below constitutes completion.
 
+## 2 December continuation: all multipliers on a dyadic extremal ray
+
+A new written all-parameter theorem in
+[dyadic_ray_multiplier_track/README.md](dyadic_ray_multiplier_track/README.md)
+classifies the complete prime coordinate at n=L*(2^s*p+sigma*(2^s-1))+epsilon
+for arbitrary L>1, either parity, and a sufficiently large prime p.
+It proves C(2^s*d,(2^s-1)*d)=(-1)^(s+j) for d=3^j, and zero
+for every other positive integer d. The two actual root branches then
+give a closed formula for -C(L*2^s,L*sigma*(2^s-1)+epsilon) in terms
+of v_2(L), v_3(odd part of L), and a single central-source boundary.
+This controls the complete valuation under explicit alias isolation.
+The half-slope case s=1 needs only p>2L, and sign-compatible cases for
+all s retain adjacent aliases under p>L*2^s.
+
+In particular, odd multipliers 9 and 27 respectively erase and preserve
+the primitive witness, uniformly under isolation. Exact genuine H2
+cancellations include n=568,p=31 and n=5849,p=97 (the latter an odd root);
+both products are nonunit. The new theorem permits composite
+multipliers and no prime-opposite-neighbor hypothesis. Its targeted
+audit checks 400 ray coefficients, 2000 closed-form parameter cases,
+and 226 root checks (some overlap) using separate exact scalar and
+literal Fraction implementations. The original finite verification
+interval is not extended. No independent mathematical reviewer or
+prepared Lean installation was available, so this is a written proof
+with algorithmically independent checks, not a new Lean-certified module.
+
+The global H2 cancellation gap remains unresolved. The formula can be
+zero, and arbitrary roots need not have the required ray representation.
+The nine existing checked modules remain unchanged.
+
 ## Current continuation: prime-basis families and exact seven-band cancellation
 
 This continuation starts from remote checkpoint
