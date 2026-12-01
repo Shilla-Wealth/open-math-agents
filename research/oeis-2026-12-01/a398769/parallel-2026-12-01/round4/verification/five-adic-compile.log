@@ -1,0 +1,7 @@
+'A398769.RoundFour.word_not_dvd_five_pow_nine' depends on axioms: [propext, Quot.sound]
+'A398769.RoundFour.digits_not_dvd_five_pow_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundFour.digits_five_valuation_le_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundFour.five_pow_count_dvd_prod' depends on axioms: [propext, Quot.sound]
+'A398769.RoundFour.digit_sum_five_power_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundFour.digit_sum_five_valuation_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A398769.RoundFour.candidate_five_valuation_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+{"exponent": 1, "multiplier_decimal_length": 1, "result": {"status": "digit_safe_multiple_found", "reachable_states": 1, "edges": 1, "accepting_states": 1, "minimum_output_digit_sum": 3, "A": "1", "B": "3", "input_digit_sum": 1, "v3_A": 0, "v3_B": 1, "weighted_inequality_counterexample": false, "output_defect": 0, "seconds": 2.4528999347239733e-05}}
+{"completed_through_exponent": 32, "largest_graph": 8}
+{"completed_through_exponent": 64, "largest_graph": 8}
+{"completed_through_exponent": 96, "largest_graph": 8}
+{"completed_through_exponent": 128, "largest_graph": 22}
+{"completed_through_exponent": 160, "largest_graph": 22}
+{"completed_through_exponent": 192, "largest_graph": 22}
+{"completed_through_exponent": 224, "largest_graph": 22}
+{"completed_through_exponent": 256, "largest_graph": 22}
+{"completed_through_exponent": 288, "largest_graph": 22}
+{"completed_through_exponent": 320, "largest_graph": 22}
+{"completed_through_exponent": 352, "largest_graph": 22}
+{"completed_through_exponent": 384, "largest_graph": 22}
+{"completed_through_exponent": 416, "largest_graph": 22}
+{"completed_through_exponent": 448, "largest_graph": 22}
+{"completed_through_exponent": 480, "largest_graph": 22}
+{"completed_through_exponent": 512, "largest_graph": 30}

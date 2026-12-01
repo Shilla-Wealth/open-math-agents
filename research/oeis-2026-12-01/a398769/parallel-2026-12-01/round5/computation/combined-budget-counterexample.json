@@ -1,0 +1,26 @@
+{
+  "word": "933993337373333333397",
+  "length": 21,
+  "counts": {
+    "9": 4,
+    "3": 14,
+    "7": 3
+  },
+  "N": "933993337373333333397",
+  "P": "10763703445887",
+  "S": 99,
+  "v3": 13,
+  "v5": 0,
+  "v7": 3,
+  "required_v3": 24,
+  "required_v5": 0,
+  "required_v7": 3,
+  "product_divides": false,
+  "canonical_counterexample": false,
+  "product_quotient": null,
+  "primitive": true,
+  "budget_lhs": 105,
+  "budget_rhs": 102,
+  "full_five_seven_primary_conditions": true,
+  "digit_sum_condition": true
+}

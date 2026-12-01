@@ -1,0 +1,640 @@
+{
+  "period_bound": 5,
+  "prefix_bound": 5,
+  "integer_ratios_tested": 308946,
+  "distinct_reachable_cycle_multipliers": 37,
+  "records": [
+    {
+      "template": {
+        "multiplier": 21,
+        "period_length": 1,
+        "prefix_length": 1,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "1",
+        "prefix_output": "1",
+        "cycle_carry": "2"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 2,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 183,
+        "period_length": 1,
+        "prefix_length": 2,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11",
+        "prefix_output": "13",
+        "cycle_carry": "20"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 2,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 201,
+        "period_length": 1,
+        "prefix_length": 2,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11",
+        "prefix_output": "11",
+        "cycle_carry": "22"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 6,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 1803,
+        "period_length": 1,
+        "prefix_length": 3,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "111",
+        "prefix_output": "133",
+        "cycle_carry": "200"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 3,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 1821,
+        "period_length": 1,
+        "prefix_length": 3,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "111",
+        "prefix_output": "131",
+        "cycle_carry": "202"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 5,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 1983,
+        "period_length": 1,
+        "prefix_length": 3,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "111",
+        "prefix_output": "113",
+        "cycle_carry": "220"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 3,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 2001,
+        "period_length": 1,
+        "prefix_length": 3,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "111",
+        "prefix_output": "111",
+        "cycle_carry": "222"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 14,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 10323,
+        "period_length": 3,
+        "prefix_length": 5,
+        "period_input": "331",
+        "period_output": "333",
+        "prefix_input": "33131",
+        "prefix_output": "11313",
+        "cycle_carry": "3420"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 7,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 18003,
+        "period_length": 1,
+        "prefix_length": 4,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "1111",
+        "prefix_output": "1333",
+        "cycle_carry": "2000"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 18021,
+        "period_length": 1,
+        "prefix_length": 4,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "1111",
+        "prefix_output": "1331",
+        "cycle_carry": "2002"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 6,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 18183,
+        "period_length": 1,
+        "prefix_length": 4,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "1111",
+        "prefix_output": "1313",
+        "cycle_carry": "2020"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 18201,
+        "period_length": 1,
+        "prefix_length": 4,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "1111",
+        "prefix_output": "1311",
+        "cycle_carry": "2022"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 11,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 19647,
+        "period_length": 3,
+        "prefix_length": 4,
+        "period_input": "311",
+        "period_output": "333",
+        "prefix_input": "3113",
+        "prefix_output": "1111",
+        "cycle_carry": "6116"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 6,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 19803,
+        "period_length": 1,
+        "prefix_length": 4,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "1111",
+        "prefix_output": "1133",
+        "cycle_carry": "2200"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 19821,
+        "period_length": 1,
+        "prefix_length": 4,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "1111",
+        "prefix_output": "1131",
+        "cycle_carry": "2202"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 7,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 19983,
+        "period_length": 1,
+        "prefix_length": 4,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "1111",
+        "prefix_output": "1113",
+        "cycle_carry": "2220"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 20001,
+        "period_length": 1,
+        "prefix_length": 4,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "1111",
+        "prefix_output": "1111",
+        "cycle_carry": "2222"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 30,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 64581,
+        "period_length": 2,
+        "prefix_length": 5,
+        "period_input": "13",
+        "period_output": "33",
+        "prefix_input": "13131",
+        "prefix_output": "13111",
+        "cycle_carry": "8480"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 11,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 70323,
+        "period_length": 2,
+        "prefix_length": 5,
+        "period_input": "13",
+        "period_output": "33",
+        "prefix_input": "13131",
+        "prefix_output": "11313",
+        "cycle_carry": "9234"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 6,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 167541,
+        "period_length": 2,
+        "prefix_length": 5,
+        "period_input": "31",
+        "period_output": "33",
+        "prefix_input": "31313",
+        "prefix_output": "11333",
+        "cycle_carry": "52462"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 11,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 178467,
+        "period_length": 4,
+        "prefix_length": 5,
+        "period_input": "3113",
+        "period_output": "3333",
+        "prefix_input": "31133",
+        "prefix_output": "13111",
+        "cycle_carry": "55562"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 8,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 180003,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "13333",
+        "cycle_carry": "20000"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 5,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 180021,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "13331",
+        "cycle_carry": "20002"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 7,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 180183,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "13313",
+        "cycle_carry": "20020"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 5,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 180201,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "13311",
+        "cycle_carry": "20022"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 12,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 181803,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "13133",
+        "cycle_carry": "20200"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 5,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 181821,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "13131",
+        "cycle_carry": "20202"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 8,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 181983,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "13113",
+        "cycle_carry": "20220"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 5,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 182001,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "13111",
+        "cycle_carry": "20222"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 23,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 198003,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "11333",
+        "cycle_carry": "22000"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 5,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 198021,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "11331",
+        "cycle_carry": "22002"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 8,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 198183,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "11313",
+        "cycle_carry": "22020"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 5,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 198201,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "11311",
+        "cycle_carry": "22022"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 14,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 199803,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "11133",
+        "cycle_carry": "22200"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 5,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 199821,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "11131",
+        "cycle_carry": "22202"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 9,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 199983,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "11113",
+        "cycle_carry": "22220"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 5,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    },
+    {
+      "template": {
+        "multiplier": 200001,
+        "period_length": 1,
+        "prefix_length": 5,
+        "period_input": "1",
+        "period_output": "3",
+        "prefix_input": "11111",
+        "prefix_output": "11111",
+        "cycle_carry": "22222"
+      },
+      "status": "exact_reachable_graph_completed",
+      "reachable_states": 62,
+      "coaccessible_states": 0,
+      "coaccessible_cyclic_remainder": 0,
+      "synthesized_cycle_can_exit": false
+    }
+  ],
+  "pumpable_multipliers": [],
+  "original_target_proved": false,
+  "weighted_inequality_proved": false
+}

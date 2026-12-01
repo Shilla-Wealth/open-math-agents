@@ -1,0 +1,350 @@
+{
+  "purpose": "Challenge valuation lemmas; not extend the established length bound.",
+  "maximum_odd_length_tested": 11,
+  "variants": {
+    "unconditional_actual_valuations": {
+      "formula": "6*v3(N)+9*v7(N)<=S+6*b+3",
+      "tested": 4473924,
+      "maximum_excess": 21,
+      "witness": {
+        "N": "79333335333",
+        "length": 11,
+        "counts": {
+          "3": 8,
+          "5": 1,
+          "7": 1,
+          "9": 1
+        },
+        "S": 45,
+        "P": "2066715",
+        "v3_N": 11,
+        "v5_N": 0,
+        "v7_N": 1,
+        "v3_S": 2,
+        "v5_S": 1,
+        "v7_S": 0,
+        "product_divides": false,
+        "canonical_counterexample": false
+      },
+      "status": "rigorously_refuted_by_displayed_integer"
+    },
+    "required_sevens_and_count_budget": {
+      "formula": "6*v3(N)+9*c<=S+6*b+3",
+      "tested": 37135,
+      "maximum_excess": 21,
+      "witness": {
+        "N": "79333335333",
+        "length": 11,
+        "counts": {
+          "3": 8,
+          "5": 1,
+          "7": 1,
+          "9": 1
+        },
+        "S": 45,
+        "P": "2066715",
+        "v3_N": 11,
+        "v5_N": 0,
+        "v7_N": 1,
+        "v3_S": 2,
+        "v5_S": 1,
+        "v7_S": 0,
+        "product_divides": false,
+        "canonical_counterexample": false
+      },
+      "status": "rigorously_refuted_by_displayed_integer"
+    },
+    "full_product_five_and_seven_parts": {
+      "formula": "6*v3(N)+9*c<=S+6*b+3",
+      "tested": 1359,
+      "maximum_excess": 0,
+      "witness": {
+        "N": "9",
+        "length": 1,
+        "counts": {
+          "3": 0,
+          "5": 0,
+          "7": 0,
+          "9": 1
+        },
+        "S": 9,
+        "P": "9",
+        "v3_N": 2,
+        "v5_N": 0,
+        "v7_N": 0,
+        "v3_S": 2,
+        "v5_S": 0,
+        "v7_S": 0,
+        "product_divides": true,
+        "canonical_counterexample": false
+      },
+      "status": "finite_diagnostic_only_unproved"
+    },
+    "full_PS_five_and_seven_parts": {
+      "formula": "6*v3(N)+9*c<=S+6*b+3",
+      "tested": 406,
+      "maximum_excess": 0,
+      "witness": {
+        "N": "9",
+        "length": 1,
+        "counts": {
+          "3": 0,
+          "5": 0,
+          "7": 0,
+          "9": 1
+        },
+        "S": 9,
+        "P": "9",
+        "v3_N": 2,
+        "v5_N": 0,
+        "v7_N": 0,
+        "v3_S": 2,
+        "v5_S": 0,
+        "v7_S": 0,
+        "product_divides": true,
+        "canonical_counterexample": false
+      },
+      "status": "finite_diagnostic_only_unproved"
+    }
+  },
+  "progress": [
+    {
+      "length": 1,
+      "maximum_excesses": {
+        "unconditional_actual_valuations": 0,
+        "required_sevens_and_count_budget": 0,
+        "full_product_five_and_seven_parts": 0,
+        "full_PS_five_and_seven_parts": 0
+      }
+    },
+    {
+      "length": 3,
+      "maximum_excesses": {
+        "unconditional_actual_valuations": 0,
+        "required_sevens_and_count_budget": 0,
+        "full_product_five_and_seven_parts": 0,
+        "full_PS_five_and_seven_parts": 0
+      }
+    },
+    {
+      "length": 5,
+      "maximum_excesses": {
+        "unconditional_actual_valuations": 6,
+        "required_sevens_and_count_budget": 0,
+        "full_product_five_and_seven_parts": 0,
+        "full_PS_five_and_seven_parts": 0
+      }
+    },
+    {
+      "length": 7,
+      "maximum_excesses": {
+        "unconditional_actual_valuations": 6,
+        "required_sevens_and_count_budget": 0,
+        "full_product_five_and_seven_parts": 0,
+        "full_PS_five_and_seven_parts": 0
+      }
+    },
+    {
+      "length": 9,
+      "maximum_excesses": {
+        "unconditional_actual_valuations": 6,
+        "required_sevens_and_count_budget": 0,
+        "full_product_five_and_seven_parts": 0,
+        "full_PS_five_and_seven_parts": 0
+      }
+    },
+    {
+      "length": 11,
+      "maximum_excesses": {
+        "unconditional_actual_valuations": 21,
+        "required_sevens_and_count_budget": 21,
+        "full_product_five_and_seven_parts": 0,
+        "full_PS_five_and_seven_parts": 0
+      }
+    }
+  ],
+  "controls": [
+    {
+      "N": "3",
+      "length": 1,
+      "counts": {
+        "3": 1,
+        "5": 0,
+        "7": 0,
+        "9": 0
+      },
+      "S": 3,
+      "P": "3",
+      "v3_N": 1,
+      "v5_N": 0,
+      "v7_N": 0,
+      "v3_S": 1,
+      "v5_S": 0,
+      "v7_S": 0,
+      "product_divides": true,
+      "canonical_counterexample": false
+    },
+    {
+      "N": "7",
+      "length": 1,
+      "counts": {
+        "3": 0,
+        "5": 0,
+        "7": 1,
+        "9": 0
+      },
+      "S": 7,
+      "P": "7",
+      "v3_N": 0,
+      "v5_N": 0,
+      "v7_N": 1,
+      "v3_S": 0,
+      "v5_S": 0,
+      "v7_S": 1,
+      "product_divides": true,
+      "canonical_counterexample": false
+    },
+    {
+      "N": "9",
+      "length": 1,
+      "counts": {
+        "3": 0,
+        "5": 0,
+        "7": 0,
+        "9": 1
+      },
+      "S": 9,
+      "P": "9",
+      "v3_N": 2,
+      "v5_N": 0,
+      "v7_N": 0,
+      "v3_S": 2,
+      "v5_S": 0,
+      "v7_S": 0,
+      "product_divides": true,
+      "canonical_counterexample": false
+    },
+    {
+      "N": "735",
+      "length": 3,
+      "counts": {
+        "3": 1,
+        "5": 1,
+        "7": 1,
+        "9": 0
+      },
+      "S": 15,
+      "P": "105",
+      "v3_N": 1,
+      "v5_N": 1,
+      "v7_N": 2,
+      "v3_S": 1,
+      "v5_S": 1,
+      "v7_S": 0,
+      "product_divides": true,
+      "canonical_counterexample": false
+    },
+    {
+      "N": "739935",
+      "length": 6,
+      "counts": {
+        "3": 2,
+        "5": 1,
+        "7": 1,
+        "9": 2
+      },
+      "S": 36,
+      "P": "25515",
+      "v3_N": 6,
+      "v5_N": 1,
+      "v7_N": 1,
+      "v3_S": 2,
+      "v5_S": 0,
+      "v7_S": 0,
+      "product_divides": true,
+      "canonical_counterexample": false
+    },
+    {
+      "N": "33777",
+      "length": 5,
+      "counts": {
+        "3": 2,
+        "5": 0,
+        "7": 3,
+        "9": 0
+      },
+      "S": 27,
+      "P": "3087",
+      "v3_N": 5,
+      "v5_N": 0,
+      "v7_N": 0,
+      "v3_S": 3,
+      "v5_S": 0,
+      "v7_S": 0,
+      "product_divides": false,
+      "canonical_counterexample": false
+    },
+    {
+      "N": "93933",
+      "length": 5,
+      "counts": {
+        "3": 3,
+        "5": 0,
+        "7": 0,
+        "9": 2
+      },
+      "S": 27,
+      "P": "2187",
+      "v3_N": 3,
+      "v5_N": 0,
+      "v7_N": 2,
+      "v3_S": 3,
+      "v5_S": 0,
+      "v7_S": 0,
+      "product_divides": false,
+      "canonical_counterexample": false
+    },
+    {
+      "N": "79333335333",
+      "length": 11,
+      "counts": {
+        "3": 8,
+        "5": 1,
+        "7": 1,
+        "9": 1
+      },
+      "S": 45,
+      "P": "2066715",
+      "v3_N": 11,
+      "v5_N": 0,
+      "v7_N": 1,
+      "v3_S": 2,
+      "v5_S": 1,
+      "v7_S": 0,
+      "product_divides": false,
+      "canonical_counterexample": false
+    },
+    {
+      "N": "357937935933375",
+      "length": 15,
+      "counts": {
+        "3": 6,
+        "5": 3,
+        "7": 3,
+        "9": 3
+      },
+      "S": 81,
+      "P": "22785532875",
+      "v3_N": 12,
+      "v5_N": 3,
+      "v7_N": 3,
+      "v3_S": 4,
+      "v5_S": 0,
+      "v7_S": 0,
+      "product_divides": true,
+      "canonical_counterexample": false
+    }
+  ],
+  "script_sha256": "27187c314b161f959e1c632c29277c81adb1a695efd1d400f9bd5a43c1fe04bf",
+  "original_target_proved": false
+}

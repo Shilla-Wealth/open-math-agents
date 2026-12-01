@@ -1,0 +1,114 @@
+{
+  "status": "all_independent_exact_checks_passed",
+  "canonical_sha256_verified": "54c1921a4b2ef85893ea2779816cb83c4a0b9107ed1cb8406e1df34141be51d0",
+  "source_sha256": {
+    "computation/combined-budget-counterexample.json": "673f59a3b05fd0a2ce7b093e8f32b579c574480c0365bc4a4b28b861a8ecbb8c",
+    "computation/concatenation_lifts.py": "3678423791e1522d178f5732819c9e9d1463e521ff96f2c747eb0956d84aa208",
+    "computation/concatenation_lifts.md": "9524c24a8d447934fd60d3c6a7ec23c7804d8a8b00a6b7470a46260ea7903f9f",
+    "computation/concatenation-lift-results.json": "832d2977d54ec74a22f6ae642d210b198a6daf4b3079e11227aabb48364ea4ce",
+    "computation/dual_concatenation_lifts.py": "edaeff451338a03e04c914c33f85a4686154933f65b1539583b116d294f127cd",
+    "computation/dual_concatenation_lifts.md": "295bd8caaff08d7de6d7aafcf53b7d8cc559a42a7de294235d452b3772976c2b",
+    "computation/dual-concatenation-lift-results.json": "a3dea9e16d7927221df1326a037d1e9def6387b4fd10e4d5e070ed57123b3e77",
+    "theory/verify_quotient_language.py": "31d95c04015dff067df0510ba4aa64b9705dacd8cea0913f36d2c33064d3dcce",
+    "theory/quotient_language.md": "853c28b0831426f95b8aedcc4c1d78694e2f6d344a5b6787dd48928489c46fdd",
+    "theory/quotient-language-verification.json": "37aa245f88f61fd11f1fcb96074aa36b916300ed541b1c29d3e92fe68b8d4854"
+  },
+  "checker_sha256": "5b503e25f9c7fa5a883ff8e587c08fa3251a00c1bba34c6777886391df2a1e97",
+  "auxiliary_budget_refutation": {
+    "word": "933993337373333333397",
+    "counts_a_b_c_d": [
+      14,
+      0,
+      3,
+      4
+    ],
+    "digit_sum": 99,
+    "digit_product": "10763703445887",
+    "factorization": "3^13 * 7^3 * 1707942898273",
+    "full_primary_hypotheses_verified": true,
+    "budget_lhs": 105,
+    "budget_rhs": 102,
+    "N_mod_P": "9279544976541",
+    "N_mod_PS": "838084710309840",
+    "original_counterexample": false,
+    "auxiliary_budget_counterexample": true
+  },
+  "concatenation_construction": {
+    "exact_valuation_instances": 77,
+    "r_range": [
+      4,
+      80
+    ],
+    "lift_steps": 79,
+    "all_exponents_divisible_by_70": true,
+    "all_words_fail_product_divisibility": true,
+    "materialized_first_word_length": 3503,
+    "arbitrary_r_claim_status": "human induction reviewed separately"
+  },
+  "dual_concatenation_construction": {
+    "exact_valuation_instances": 75,
+    "r_range": [
+      6,
+      80
+    ],
+    "lift_steps": 81,
+    "all_exponents_divisible_by_70": true,
+    "all_words_fail_product_divisibility": true,
+    "constant_identity_10_pow_9_minus_2998_checked": true,
+    "arbitrary_r_claim_status": "human induction reviewed separately"
+  },
+  "terminal_quotient_language": {
+    "orders_checked_at_decimal_precisions": [
+      4,
+      24
+    ],
+    "complete_suffix_orbits_at_precisions": [
+      4,
+      5,
+      6
+    ],
+    "symbolic_exact_terminal_suffix_witnesses": 9,
+    "distinct_canonical_blocks_at_widths_1_2_3": [
+      10,
+      100,
+      1000
+    ],
+    "compression_diagnostic": {
+      "source_word": "313111111111111131111",
+      "source_deficit": 15,
+      "compressions_checked": 13,
+      "minimum_new_deficit": 19,
+      "does_not_refute_a_descent_conditioned_on_nonpositive_deficit": true
+    },
+    "arbitrary_length_claims_status": "human proof independently reviewed; not Lean formalized"
+  },
+  "discarded_conditional_count_reduction": {
+    "status": "discarded_conditional_bookkeeping_only",
+    "premise_auxiliary_inequality_is_false": true,
+    "scope": "mixed 3/9 branch only; no actual length bound is established",
+    "max_lengths_by_number_of_fives_0_through_8": [
+      null,
+      null,
+      7,
+      11,
+      19,
+      25,
+      31,
+      35,
+      43
+    ],
+    "conditional_count_profiles": 313,
+    "conditional_profiles_above_24": 197,
+    "conditional_max_length_example_a_b_c_d_S_beta": [
+      7,
+      8,
+      26,
+      2,
+      261,
+      8
+    ]
+  },
+  "original_target_proved": false,
+  "original_target_disproved": false,
+  "negative_numerical_optimizer_statuses_used_as_proofs": false
+}

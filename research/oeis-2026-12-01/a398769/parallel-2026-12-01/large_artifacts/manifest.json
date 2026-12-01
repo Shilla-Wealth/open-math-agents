@@ -74,6 +74,110 @@
           "sha256": "8818aa9d2138d4be83912fcaa81a71097d360c99fe947e348cfa076bdf751315"
         }
       ]
+    },
+    {
+      "path": "round4/computation/power-three-closed-sets.json",
+      "bytes": 163141,
+      "sha256": "a8c36cbf9d5a2bc2e066fd997229eb9416d0e9d9a6febdcbaafcf9329fccfe42",
+      "encoding": "concatenated xz parts",
+      "parts": [
+        {
+          "path": "large_artifacts/a8c36cbf9d5a2bc2.00.xzpart",
+          "bytes": 46660,
+          "sha256": "89d6bbe833ab4d21da8ecc2aaf02e743747f508d77fa71df58a8a78b1dd1dfb4"
+        }
+      ]
+    },
+    {
+      "path": "round4/computation/power-three-transducers.json",
+      "bytes": 139563,
+      "sha256": "3caef6a9744e6e51ac09132e0947cfe32e766074810bdac6ec0ef6943029ec39",
+      "encoding": "concatenated xz parts",
+      "parts": [
+        {
+          "path": "large_artifacts/3caef6a9744e6e51.00.xzpart",
+          "bytes": 7616,
+          "sha256": "b8de8ea824a22c5005ee0ba4453f7cd510010feff2b5f580cb9d6e60877f3b21"
+        }
+      ]
+    },
+    {
+      "path": "round4/theory/context_potential_memory2.json",
+      "bytes": 208551,
+      "sha256": "2eb657b1eea7987c03e90f19b3909913bfda0f6758fea0e4263aec14153a60e9",
+      "encoding": "concatenated xz parts",
+      "parts": [
+        {
+          "path": "large_artifacts/2eb657b1eea7987c.00.xzpart",
+          "bytes": 18736,
+          "sha256": "01eb901609edc4b873da3a0837db16de557f2c35e60e04651b04847693aeab7b"
+        }
+      ]
+    },
+    {
+      "path": "round4/theory/context_potential_memory2_coprime10.json",
+      "bytes": 210832,
+      "sha256": "174c23a72a85ac6b509e4622ee9270e39eb01a5d52bdc36aa2f8ba240b2913fc",
+      "encoding": "concatenated xz parts",
+      "parts": [
+        {
+          "path": "large_artifacts/174c23a72a85ac6b.00.xzpart",
+          "bytes": 18488,
+          "sha256": "11d2601bfefec68b4e9cad5f9901fff21dd43f20f95d6de9dd8b195a69c91c6f"
+        }
+      ]
+    },
+    {
+      "path": "round5/computation/concatenation-lift-results.json",
+      "bytes": 88971,
+      "sha256": "832d2977d54ec74a22f6ae642d210b198a6daf4b3079e11227aabb48364ea4ce",
+      "encoding": "concatenated xz parts",
+      "parts": [
+        {
+          "path": "large_artifacts/832d2977d54ec74a.00.xzpart",
+          "bytes": 8876,
+          "sha256": "1736e55fb17786125151c97f8130c2974486850ae7acc3fe65d423a78584430d"
+        }
+      ]
+    },
+    {
+      "path": "round5/computation/concatenation-lifts-run.json",
+      "bytes": 88971,
+      "sha256": "832d2977d54ec74a22f6ae642d210b198a6daf4b3079e11227aabb48364ea4ce",
+      "encoding": "concatenated xz parts",
+      "parts": [
+        {
+          "path": "large_artifacts/832d2977d54ec74a.00.xzpart",
+          "bytes": 8876,
+          "sha256": "1736e55fb17786125151c97f8130c2974486850ae7acc3fe65d423a78584430d"
+        }
+      ]
+    },
+    {
+      "path": "round5/computation/dual-concatenation-lift-results.json",
+      "bytes": 95715,
+      "sha256": "a3dea9e16d7927221df1326a037d1e9def6387b4fd10e4d5e070ed57123b3e77",
+      "encoding": "concatenated xz parts",
+      "parts": [
+        {
+          "path": "large_artifacts/a3dea9e16d792722.00.xzpart",
+          "bytes": 7788,
+          "sha256": "2c76561bc58714513cda1978aa5b1f0ad78d8db5b90534b533c44f811d309e31"
+        }
+      ]
+    },
+    {
+      "path": "round5/computation/dual-concatenation-lifts-run.json",
+      "bytes": 95715,
+      "sha256": "a3dea9e16d7927221df1326a037d1e9def6387b4fd10e4d5e070ed57123b3e77",
+      "encoding": "concatenated xz parts",
+      "parts": [
+        {
+          "path": "large_artifacts/a3dea9e16d792722.00.xzpart",
+          "bytes": 7788,
+          "sha256": "2c76561bc58714513cda1978aa5b1f0ad78d8db5b90534b533c44f811d309e31"
+        }
+      ]
     }
   ]
 }

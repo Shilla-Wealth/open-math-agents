@@ -1,0 +1,149 @@
+{
+  "status": "all exact checks passed",
+  "scope": "LP optima are exact rational certificates. Graph and repunit samples audit the implementation of the separate unrestricted human proof; the samples do not themselves prove that theorem or A398769.",
+  "certificates": [
+    {
+      "file": "pair_potential_coprime10.json",
+      "sha256": "c4e38b20c374353c7b2e8f09ce5567273ee1ff27d64f3607dc88a27481ddf4e4",
+      "variables": 169,
+      "inequalities": 546,
+      "exact_primal_passed": true,
+      "exact_dual_passed": true,
+      "exact_optimum": "2/5",
+      "nonzero_dual_rows": 110,
+      "sample_integer_multiplications_checked": 4000,
+      "sample_target_words_checked": 2046
+    },
+    {
+      "file": "pair_potential_negative_mod20.json",
+      "sha256": "865fd7ac1fea853194aecfe796bfe4a26cd1bb7dcd443f268c797777df36d3b4",
+      "variables": 169,
+      "inequalities": 496,
+      "exact_primal_passed": true,
+      "exact_dual_passed": true,
+      "exact_optimum": "2/5",
+      "nonzero_dual_rows": 117,
+      "sample_integer_multiplications_checked": 2000,
+      "sample_target_words_checked": 2044
+    },
+    {
+      "file": "context_potential_memory2_coprime10.json",
+      "sha256": "174c23a72a85ac6b509e4622ee9270e39eb01a5d52bdc36aa2f8ba240b2913fc",
+      "variables": 1556,
+      "inequalities": 4476,
+      "exact_primal_passed": true,
+      "exact_dual_passed": true,
+      "exact_optimum": "8/17",
+      "nonzero_dual_rows": 934,
+      "sample_integer_multiplications_checked": 4000,
+      "sample_target_words_checked": 2046
+    },
+    {
+      "file": "context_potential_memory2.json",
+      "sha256": "2eb657b1eea7987c03e90f19b3909913bfda0f6758fea0e4263aec14153a60e9",
+      "variables": 1532,
+      "inequalities": 4426,
+      "exact_primal_passed": true,
+      "exact_dual_passed": true,
+      "exact_optimum": "8/17",
+      "nonzero_dual_rows": 939,
+      "sample_integer_multiplications_checked": 2000,
+      "sample_target_words_checked": 2044
+    }
+  ],
+  "carry_graph_checks": [
+    {
+      "memory": 1,
+      "vertices": 30,
+      "edges": 300,
+      "uniform_stationary_flow_checked": true,
+      "uniform_input_output_windows_checked": true,
+      "reachability_checked": true,
+      "constant_cycles_checked": true
+    },
+    {
+      "memory": 2,
+      "vertices": 300,
+      "edges": 3000,
+      "uniform_stationary_flow_checked": true,
+      "uniform_input_output_windows_checked": true,
+      "reachability_checked": true,
+      "constant_cycles_checked": true
+    },
+    {
+      "memory": 3,
+      "vertices": 3000,
+      "edges": 30000,
+      "uniform_stationary_flow_checked": true,
+      "uniform_input_output_windows_checked": true,
+      "reachability_checked": true,
+      "constant_cycles_checked": true
+    }
+  ],
+  "repunit_checks": [
+    {
+      "t": 1,
+      "padded_length": 3,
+      "actual_length": 3,
+      "removed_leading_zeros": 0,
+      "exact_digit_length_bounds_passed": true
+    },
+    {
+      "t": 2,
+      "padded_length": 9,
+      "actual_length": 9,
+      "removed_leading_zeros": 0,
+      "exact_digit_length_bounds_passed": true
+    },
+    {
+      "t": 3,
+      "padded_length": 27,
+      "actual_length": 26,
+      "removed_leading_zeros": 1,
+      "exact_digit_length_bounds_passed": true
+    },
+    {
+      "t": 4,
+      "padded_length": 81,
+      "actual_length": 80,
+      "removed_leading_zeros": 1,
+      "exact_digit_length_bounds_passed": true
+    },
+    {
+      "t": 5,
+      "padded_length": 243,
+      "actual_length": 241,
+      "removed_leading_zeros": 2,
+      "exact_digit_length_bounds_passed": true
+    },
+    {
+      "t": 6,
+      "padded_length": 729,
+      "actual_length": 727,
+      "removed_leading_zeros": 2,
+      "exact_digit_length_bounds_passed": true
+    },
+    {
+      "t": 7,
+      "padded_length": 2187,
+      "actual_length": 2184,
+      "removed_leading_zeros": 3,
+      "exact_digit_length_bounds_passed": true
+    }
+  ],
+  "explicit_pair_witness": {
+    "leading_digit_corrections_in_fifths": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      4
+    ],
+    "exact_minimum_gain": "2/5",
+    "all_leading_digit_transition_bounds_passed": true
+  }
+}

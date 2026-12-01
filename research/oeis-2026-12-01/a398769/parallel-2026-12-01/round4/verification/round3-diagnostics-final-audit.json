@@ -1,0 +1,91 @@
+{
+  "status": "all_recorded_witnesses_and_diagnostic_pairs_verified",
+  "coprime_examples_checked": 38,
+  "coprime_lifts_sha256": "ca3d4d1a020567b8e41a26f6f8d4762c22f0ec6e2cf0c1c5e01e717903d93742",
+  "solver_files": [
+    {
+      "file": "carry-milp-full-five-results.json",
+      "sha256": "17809b81b5ca713e022e7fe0b6fc0e1e21a553fe74da882dfa41d9f10e54841b",
+      "statuses": {
+        "solver_finished": 2,
+        "incomplete_solution_limit_without_incumbent": 1,
+        "solver_reported_infeasible_unverified": 3
+      }
+    },
+    {
+      "file": "carry-milp-larger-results.json",
+      "sha256": "882895fc982ead8765f24f06992f62afba3d6ed5f95d04a48a9ac2765b3a823d",
+      "statuses": {
+        "solver_finished": 2,
+        "solver_error": 1,
+        "incomplete_solver_limit": 2
+      }
+    },
+    {
+      "file": "carry-milp-results.json",
+      "sha256": "60426e93663095f54f82474cb5a77739fbe1efc0b57f31df6550484aceec7fcf",
+      "statuses": {
+        "solver_finished": 2,
+        "solver_reported_infeasible_unverified": 4
+      }
+    },
+    {
+      "file": "lattice-results.json",
+      "sha256": "77e61efc19f469e047dec3181d57d93e801b3b6912ddc08188bebab6466b9e07",
+      "statuses": {
+        "lll_heuristic_finished": 28,
+        "exact_gcd_obstruction": 1
+      }
+    }
+  ],
+  "solver_witnesses": [
+    {
+      "file": "carry-milp-full-five-results.json",
+      "profile": "known-word-fixed-calibration",
+      "word": "357937935933375",
+      "counterexample": false
+    },
+    {
+      "file": "carry-milp-full-five-results.json",
+      "profile": "known-word-free-placement-calibration",
+      "word": "357937935933375",
+      "counterexample": false
+    },
+    {
+      "file": "carry-milp-larger-results.json",
+      "profile": "known-word-fixed-calibration",
+      "word": "357937935933375",
+      "counterexample": false
+    },
+    {
+      "file": "carry-milp-larger-results.json",
+      "profile": "known-word-free-placement-calibration",
+      "word": "357937935933375",
+      "counterexample": false
+    },
+    {
+      "file": "carry-milp-results.json",
+      "profile": "known-word-fixed-calibration",
+      "word": "357937935933375",
+      "counterexample": false
+    },
+    {
+      "file": "carry-milp-results.json",
+      "profile": "known-word-free-placement-calibration",
+      "word": "357937935933375",
+      "counterexample": false
+    },
+    {
+      "file": "lattice-results.json",
+      "profile": "known-15-digit-P-calibration",
+      "word": "357937935933375",
+      "counterexample": false
+    }
+  ],
+  "distinct_canonical_counterexamples": [],
+  "negative_solver_statuses_prove_exclusions": false,
+  "auditor_sha256": "470d527ab4ee72a3edfb010b37834dabed9e4f8fe49e30f7e6514c6e3fc2713f",
+  "refresh_reason": "The final carry-milp-full-five-results.json added raw status and full suffix fields; this audit rechecks the final bytes without changing the frozen earlier audit.",
+  "earlier_audit_sha256": "042743d84dad8e42575a85719b67ef9e6bcba0e209fcdc7d1c7252d1045d2bac",
+  "refresh_script_sha256": "18fb38b1019d11e1dedcbadd47a3d4438de8512a55d798a30767a356f1470ea2"
+}

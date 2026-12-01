@@ -1,0 +1,46 @@
+{
+  "status": "unrestricted_five_adic_budget_kernel_checked",
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "source_sha256": "6563ab04b7b3d56e28d5d917fe74f3714eef946dec1ab1d318e6988171f1fdf5",
+  "checker_sha256": "4e7f16c77c3a4850714acb23097d7ed87c0dcdabb148335a31328ca3ed0a378e",
+  "canonical_sha256_verified": "54c1921a4b2ef85893ea2779816cb83c4a0b9107ed1cb8406e1df34141be51d0",
+  "theorem_axioms": {
+    "A398769.RoundFour.word_not_dvd_five_pow_nine": [
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundFour.digits_not_dvd_five_pow_nine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundFour.digits_five_valuation_le_eight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundFour.five_pow_count_dvd_prod": [
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundFour.digit_sum_five_power_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundFour.digit_sum_five_valuation_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A398769.RoundFour.candidate_five_valuation_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "original_target_proved": false,
+  "length_bound_assumed": false,
+  "canonical_counterexample_bridge_formalized": true
+}

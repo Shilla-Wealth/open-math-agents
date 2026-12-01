@@ -18,6 +18,16 @@ new round directories on `research/a398769-parallel-2026-12-01`.
   degree-dependent analytic bound, coprime high-valuation constructions,
   exact attacks on the weighted `{3,9}` inequality through cost 81, and
   independently certified fixed-profile lattice exclusions.
+- [Round four](round4/README.md): the fully formalized unrestricted
+  five-adic obstruction and canonical-candidate budget
+  `count_5+v_5(S)<=8`, a theorem excluding the proposed fixed-window
+  monotone-potential proof method, and exact multiplication carry
+  certificates.
+- [Round five](round5/README.md): actual terminal quotients with arbitrary
+  finite digit patterns and endpoints, lifted concatenations with
+  unbounded valuation gain, and an exact 21-digit counterexample to a
+  proposed combined 3/7 valuation inequality. That auxiliary counterexample
+  fails the original divisibility condition; the canonical target is open.
 
 The full-alphabet exhaustive bound remains 24 digits. Restricted-family
 results and searches at larger lengths are not described as a universal

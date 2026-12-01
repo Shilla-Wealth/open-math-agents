@@ -1,0 +1,19 @@
+{
+  "status": "round5_verification_frozen",
+  "original_target_proved": false,
+  "original_target_disproved": false,
+  "files_sha256": {
+    "CombinedBudgetCounterexample.lean": "3db878615e3d87882f07cd4ebf4711f3b501894f26cb373eaf2361e8b967ceaa",
+    "README.md": "2d263b3b9c16757bd2dbad7bbfd580bbb3c734e22467627584734d8f9b3ae180",
+    "audit_round5.py": "5b503e25f9c7fa5a883ff8e587c08fa3251a00c1bba34c6777886391df2a1e97",
+    "check_round5_formal.py": "b3e2f1bea4cc419a605dd46d266a2a9f40e6df0343d87297c69814a09b909fa6",
+    "combined-budget-compile.log": "42bad3da2058cdcd941ef21dd777fe1064c594e0769751b5fe71be69a8fc54c9",
+    "independent-combined-budget-compile.log": "42bad3da2058cdcd941ef21dd777fe1064c594e0769751b5fe71be69a8fc54c9",
+    "independent-round5-formal-audit.json": "c9a1f044657a4148c02488166ba8539f2143918840b42a81e808a37d4626db17",
+    "independent_review.md": "f2d3291e2c4d6b156af2f4278686c02457e5d2af9556a788b5714315423836fa",
+    "round5-formal-audit.json": "c9a1f044657a4148c02488166ba8539f2143918840b42a81e808a37d4626db17",
+    "round5-independent-audit.json": "52b982db7c06c5188ed5ab580403124aae34988b2c5ce82cb6944dbd4d167869",
+    "valuation-challenges.json": "976524ae47ea697113444acb1aa0c87d97a095405df79307d3423b5bd51f3f86",
+    "valuation_challenges.py": "27187c314b161f959e1c632c29277c81adb1a695efd1d400f9bd5a43c1fe04bf"
+  }
+}

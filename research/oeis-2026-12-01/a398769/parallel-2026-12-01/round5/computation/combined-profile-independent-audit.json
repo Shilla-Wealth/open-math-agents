@@ -1,0 +1,148 @@
+{
+  "status": "all_exact_checks_passed",
+  "profiles": 59,
+  "attack_profiles": 58,
+  "total_visited": 46165743,
+  "attack_visited": 45999423,
+  "witnesses": [
+    {
+      "label": "known-P-positive-calibration",
+      "N": "357937935933375",
+      "P": "22785532875",
+      "S": 81,
+      "v3": 12,
+      "v5": 3,
+      "v7": 3,
+      "lhs": 99,
+      "rhs": 102,
+      "revised_budget_counterexample": false,
+      "canonical_counterexample": false,
+      "required_original_v3": 16,
+      "quotient_by_model_modulus": "15709"
+    },
+    {
+      "label": "budget-L21-a14-b0-c3-d4",
+      "N": "933993337373333333397",
+      "P": "10763703445887",
+      "S": 99,
+      "v3": 13,
+      "v5": 0,
+      "v7": 3,
+      "lhs": 105,
+      "rhs": 102,
+      "revised_budget_counterexample": true,
+      "canonical_counterexample": false,
+      "required_original_v3": 24,
+      "quotient_by_model_modulus": "1707942898273"
+    }
+  ],
+  "independent_enumeration": [
+    {
+      "label": "known-P-positive-calibration",
+      "visited": 166320,
+      "hits": 1
+    },
+    {
+      "label": "budget-L13-a5-b0-c3-d5",
+      "visited": 72072,
+      "hits": 0
+    },
+    {
+      "label": "budget-L13-a8-b0-c3-d2",
+      "visited": 12870,
+      "hits": 0
+    },
+    {
+      "label": "budget-L13-a4-b0-c6-d3",
+      "visited": 60060,
+      "hits": 0
+    },
+    {
+      "label": "budget-L13-a4-b1-c4-d4",
+      "visited": 34650,
+      "hits": 0
+    },
+    {
+      "label": "budget-L13-a8-b1-c1-d3",
+      "visited": 1980,
+      "hits": 0
+    },
+    {
+      "label": "budget-L13-a5-b1-c1-d6",
+      "visited": 5544,
+      "hits": 0
+    },
+    {
+      "label": "budget-L13-a3-b2-c5-d3",
+      "visited": 46200,
+      "hits": 0
+    },
+    {
+      "label": "budget-L15-a11-b0-c3-d1",
+      "visited": 5460,
+      "hits": 0
+    },
+    {
+      "label": "budget-L15-a8-b1-c1-d5",
+      "visited": 18018,
+      "hits": 0
+    },
+    {
+      "label": "budget-L15-a11-b1-c1-d2",
+      "visited": 1092,
+      "hits": 0
+    },
+    {
+      "label": "budget-L15-a6-b1-c7-d1",
+      "visited": 24024,
+      "hits": 0
+    },
+    {
+      "label": "budget-L15-a7-b2-c2-d4",
+      "visited": 51480,
+      "hits": 0
+    },
+    {
+      "label": "budget-L17-a14-b0-c3-d0",
+      "visited": 680,
+      "hits": 0
+    },
+    {
+      "label": "budget-L17-a11-b1-c1-d4",
+      "visited": 21840,
+      "hits": 0
+    },
+    {
+      "label": "budget-L17-a10-b2-c2-d3",
+      "visited": 60060,
+      "hits": 0
+    },
+    {
+      "label": "budget-L19-a13-b0-c6-d0",
+      "visited": 27132,
+      "hits": 0
+    },
+    {
+      "label": "budget-L19-a14-b1-c1-d3",
+      "visited": 12240,
+      "hits": 0
+    },
+    {
+      "label": "budget-L19-a13-b1-c4-d1",
+      "visited": 42840,
+      "hits": 0
+    },
+    {
+      "label": "budget-L19-a13-b2-c2-d2",
+      "visited": 28560,
+      "hits": 0
+    },
+    {
+      "label": "budget-L21-a17-b0-c3-d1",
+      "visited": 23940,
+      "hits": 0
+    }
+  ],
+  "large_negative_results_independently_rerun": false,
+  "original_conjecture_solved": false
+}
