@@ -1,0 +1,3 @@
+{"length": 15, "group_pairs": 835, "hash_probes": 39647, "product_candidates": [{"n": 357937935933375, "product": 22785532875, "sum": 81, "quotient": 15709, "quotient_mod_sum": 76, "is_counterexample": false}], "seconds": 0.03161748399998032}
+{"length": 17, "group_pairs": 1469, "hash_probes": 168401, "product_candidates": [], "seconds": 0.1387912039999719}
+{"length": 19, "group_pairs": 2462, "hash_probes": 707672, "product_candidates": [], "seconds": 0.7217624609997983}

@@ -1,0 +1,1 @@
+N=10000000 twins=58980 zeros2_non_twin=455 zeros3_non_twin=1915 jointlyzero_non_twin=0 max_abs_valuation=68585 seconds=2.08029

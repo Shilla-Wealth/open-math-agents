@@ -1,0 +1,7 @@
+**/search
+**/two_valuations
+**/state.pickle
+**/structured_candidates.txt
+**/__pycache__/
+**/*.olean
+**/*.ilean

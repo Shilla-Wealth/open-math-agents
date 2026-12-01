@@ -1,0 +1,36 @@
+{
+  "published_terms_reproduced": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    16,
+    64,
+    114,
+    190,
+    204,
+    294,
+    366,
+    378,
+    390,
+    554,
+    1470,
+    1650
+  ],
+  "record_first_witnesses_rechecked": 41,
+  "structured_sample_rechecked": 10000,
+  "sample_seed": 401001,
+  "independent_primality_checker": "sympy.isprime",
+  "ordinary_scan_record": {
+    "n": 79734900,
+    "first_base": 272,
+    "digit_sum": 467
+  },
+  "structured_record": {
+    "n": 81472283982078990,
+    "first_base": 458,
+    "digit_sum": 1493
+  },
+  "warning": "The complete 1..100000000 scan was not independently rerun in Python or formalized in Lean."
+}

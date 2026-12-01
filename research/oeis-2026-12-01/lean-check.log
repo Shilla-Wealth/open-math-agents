@@ -1,0 +1,5 @@
+'ResearchCheckpoint.recurrence_at_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.recurrence_at_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.recurrence_at_thirty_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.digit_product_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResearchCheckpoint.last_known_digit_sum_example' depends on axioms: [propext, Classical.choice, Quot.sound]

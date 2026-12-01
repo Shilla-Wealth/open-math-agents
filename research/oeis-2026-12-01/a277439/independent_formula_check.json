@@ -1,0 +1,22 @@
+{
+  "prime_range": [
+    2,
+    101
+  ],
+  "prime_count": 26,
+  "maximum_n": 10200,
+  "scope": "Every n <= p^2-1 for each tested prime p, both epsilon signs with h >= 2",
+  "cases_checked": 2244,
+  "square_boundary_cases": 26,
+  "minimum_positive_bracket": 1,
+  "h_equals_1_mismatches": [
+    {
+      "p": 2,
+      "n": 3,
+      "eps": 1,
+      "actual": -1,
+      "predicted": 0
+    }
+  ],
+  "status": "All asserted h>=2 cases passed; computation alone is not a proof."
+}

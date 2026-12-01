@@ -1,0 +1,46 @@
+{
+  "problem": "oeis-a401001",
+  "date": "2026-12-01",
+  "outcome": "No counterexample found; conjecture not proved",
+  "exhaustive_scan": {
+    "minimum": 1,
+    "maximum": 100000000,
+    "count": 100000000,
+    "exceptions": [1, 2, 3, 4, 8, 16, 64, 114, 190, 204, 294, 366, 378, 390, 554, 1470, 1650],
+    "new_exceptions_above_1650": 0,
+    "seconds_reported_by_program": 15.6066,
+    "record_first_witness": {"k": 79734900, "base": 272, "digit_sum": 467}
+  },
+  "structured_scan": {
+    "minimum": 1652,
+    "maximum": 1000000000000000000,
+    "distinct_candidate_count": 1005879,
+    "exhaustive_in_range": false,
+    "counterexamples": [],
+    "seconds_reported_by_program": 1.03058,
+    "record_first_witness": {"k": 81472283982078990, "base": 458, "digit_sum": 1493}
+  },
+  "verification": {
+    "independent_language": "Python",
+    "independent_primality_checker": "SymPy 1.14.0 isprime",
+    "all_terms_through_1650_reproduced": true,
+    "record_examples_rechecked": 41,
+    "structured_sample_rechecked": 10000,
+    "sample_seed": 401001,
+    "complete_scan_independently_repeated": false,
+    "lean_formalization": false
+  },
+  "environment": {
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "compile_flags": "-O3 -march=native -std=c++17",
+    "python": "3.12.14",
+    "sympy": "1.14.0",
+    "architecture": "Linux x86_64"
+  },
+  "limitations": [
+    "A finite search does not establish the conjecture for all positive integers.",
+    "Structured candidates are not exhaustive through 10^18 and overlap the ordinary scan.",
+    "No novelty claim is made for the finite extension.",
+    "No external repository writes were performed by this research agent."
+  ]
+}

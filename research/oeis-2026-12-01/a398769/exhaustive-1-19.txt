@@ -1,0 +1,10 @@
+EXHAUSTIVE_DONE length=1 tail_compatible_words=4 sum9_or_unmixed=3 digit_product_divides=3 witnesses=0 seconds=2.61e-07
+EXHAUSTIVE_DONE length=3 tail_compatible_words=37 sum9_or_unmixed=5 digit_product_divides=0 witnesses=0 seconds=7.27e-07
+EXHAUSTIVE_DONE length=5 tail_compatible_words=352 sum9_or_unmixed=44 digit_product_divides=0 witnesses=0 seconds=3.013e-06
+EXHAUSTIVE_DONE length=7 tail_compatible_words=3376 sum9_or_unmixed=423 digit_product_divides=0 witnesses=0 seconds=1.7154e-05
+EXHAUSTIVE_DONE length=9 tail_compatible_words=32664 sum9_or_unmixed=3514 digit_product_divides=0 witnesses=0 seconds=0.00019668
+EXHAUSTIVE_DONE length=11 tail_compatible_words=319047 sum9_or_unmixed=35158 digit_product_divides=0 witnesses=0 seconds=0.00134525
+EXHAUSTIVE_DONE length=13 tail_compatible_words=3146355 sum9_or_unmixed=353692 digit_product_divides=0 witnesses=0 seconds=0.0138564
+EXHAUSTIVE_DONE length=15 tail_compatible_words=31314999 sum9_or_unmixed=3463674 digit_product_divides=1 witnesses=0 seconds=0.14936
+EXHAUSTIVE_DONE length=17 tail_compatible_words=314296038 sum9_or_unmixed=34867843 digit_product_divides=0 witnesses=0 seconds=1.47481
+EXHAUSTIVE_DONE length=19 tail_compatible_words=3177637371 sum9_or_unmixed=353798860 digit_product_divides=0 witnesses=0 seconds=15.7637

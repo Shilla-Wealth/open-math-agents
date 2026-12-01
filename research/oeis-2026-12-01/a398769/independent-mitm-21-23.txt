@@ -1,0 +1,2 @@
+{"length": 21, "group_pairs": 3950, "hash_probes": 2926421, "product_candidates": [], "seconds": 2.374830866999673}
+{"length": 23, "group_pairs": 6088, "hash_probes": 11931912, "product_candidates": [], "seconds": 17.416024060999916}

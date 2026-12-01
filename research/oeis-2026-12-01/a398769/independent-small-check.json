@@ -1,0 +1,50 @@
+[
+  {
+    "length": 1,
+    "raw_words": 4,
+    "tail_compatible_words": 4,
+    "sum9_or_unmixed": 3,
+    "digit_product_divides": 3,
+    "witnesses": 0
+  },
+  {
+    "length": 3,
+    "raw_words": 64,
+    "tail_compatible_words": 37,
+    "sum9_or_unmixed": 5,
+    "digit_product_divides": 0,
+    "witnesses": 0
+  },
+  {
+    "length": 5,
+    "raw_words": 1024,
+    "tail_compatible_words": 352,
+    "sum9_or_unmixed": 44,
+    "digit_product_divides": 0,
+    "witnesses": 0
+  },
+  {
+    "length": 7,
+    "raw_words": 16384,
+    "tail_compatible_words": 3376,
+    "sum9_or_unmixed": 423,
+    "digit_product_divides": 0,
+    "witnesses": 0
+  },
+  {
+    "length": 9,
+    "raw_words": 262144,
+    "tail_compatible_words": 32664,
+    "sum9_or_unmixed": 3514,
+    "digit_product_divides": 0,
+    "witnesses": 0
+  },
+  {
+    "length": 11,
+    "raw_words": 4194304,
+    "tail_compatible_words": 319047,
+    "sum9_or_unmixed": 35158,
+    "digit_product_divides": 0,
+    "witnesses": 0
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "upper_limit": 1000000000000000000,
+  "candidate_count": 1005879,
+  "stage_new_counts_before_small_filter": {
+    "primorial_multiples": 547436,
+    "factorial_multiples": 98105,
+    "lcm_multiples": 75907,
+    "seven_smooth": 64038,
+    "scaled_primorial_multiples": 126758,
+    "random_smooth_seed401001": 94505
+  },
+  "minimum": 1652,
+  "maximum": 1000000000000000000,
+  "seed": 401001
+}

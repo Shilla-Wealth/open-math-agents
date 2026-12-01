@@ -1,0 +1,86 @@
+{
+  "modulus": 33232930569601,
+  "max_length": 10000000,
+  "surviving_pairs": [
+    {
+      "length": 7804535,
+      "other_five_position": 7035855,
+      "valuation_7": 16,
+      "required_valuation_7": 7804533
+    },
+    {
+      "length": 9505571,
+      "other_five_position": 5916429,
+      "valuation_7": 16,
+      "required_valuation_7": 9505569
+    },
+    {
+      "length": 9967021,
+      "other_five_position": 3125595,
+      "valuation_7": 17,
+      "required_valuation_7": 9967019
+    }
+  ],
+  "small_lengths": [
+    {
+      "length": 5,
+      "j": 3,
+      "remainder": 75775
+    },
+    {
+      "length": 7,
+      "j": 3,
+      "remainder": 7775775
+    },
+    {
+      "length": 9,
+      "j": 3,
+      "remainder": 777775775
+    },
+    {
+      "length": 11,
+      "j": 3,
+      "remainder": 4132443000
+    },
+    {
+      "length": 11,
+      "j": 9,
+      "remainder": 2132445000
+    },
+    {
+      "length": 13,
+      "j": 3,
+      "remainder": 3477092109750
+    },
+    {
+      "length": 13,
+      "j": 9,
+      "remainder": 3475092111750
+    },
+    {
+      "length": 15,
+      "j": 3,
+      "remainder": 43843523942750
+    },
+    {
+      "length": 15,
+      "j": 9,
+      "remainder": 43841523944750
+    },
+    {
+      "length": 17,
+      "j": 3,
+      "remainder": 9531581072345150
+    },
+    {
+      "length": 17,
+      "j": 9,
+      "remainder": 9531579072347150
+    },
+    {
+      "length": 17,
+      "j": 15,
+      "remainder": 7531581072347150
+    }
+  ]
+}

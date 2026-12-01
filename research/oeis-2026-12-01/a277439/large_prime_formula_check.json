@@ -1,0 +1,7 @@
+{
+  "N": 50000,
+  "applicable_triples": 63091,
+  "mismatches": [],
+  "formula": "v_p(c(kp+epsilon)) = -((floor(v2(k)/2)+1)*tau(odd_part(k)) - indicator(v2(k) even))",
+  "scope": "p odd prime; 2 <= k <= p-1; epsilon in {-1,+1}"
+}

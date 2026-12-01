@@ -1,0 +1,16 @@
+{
+  "length": 15,
+  "group_pairs": 835,
+  "hash_probes": 39647,
+  "product_candidates": [
+    {
+      "n": 357937935933375,
+      "product": 22785532875,
+      "sum": 81,
+      "quotient": 15709,
+      "quotient_mod_sum": 76,
+      "is_counterexample": false
+    }
+  ],
+  "seconds": 0.03161748399998032
+}
