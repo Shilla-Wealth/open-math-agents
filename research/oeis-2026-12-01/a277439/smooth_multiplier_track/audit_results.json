@@ -1,0 +1,224 @@
+{
+  "scope": "Fixed exact diagnostics; no original-conjecture interval extension.",
+  "independent_polynomial_comparisons": 26240,
+  "unsigned_rough_path_checks": 936,
+  "ray_formula_checks": 2741,
+  "height_pairing_checks": 441,
+  "odd_multiplier_kernel_checks": 1000,
+  "symbolic_system": {
+    "states": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        -3
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "initial_rational_function": "(x**2 + x*y - y - z - 1)/((x + 1)*(x + y + 1))",
+    "determinant": "-(x + 1)**2*(x - y - 1)*(x + y + 1)"
+  },
+  "canonical_coordinate_checks": [
+    {
+      "u": 11,
+      "t": 0,
+      "p": 47,
+      "sigma": -1,
+      "epsilon": -1,
+      "n": 2056,
+      "denominator_coordinate": -1
+    },
+    {
+      "u": 11,
+      "t": 0,
+      "p": 47,
+      "sigma": -1,
+      "epsilon": 1,
+      "n": 2058,
+      "denominator_coordinate": -1
+    },
+    {
+      "u": 11,
+      "t": 0,
+      "p": 47,
+      "sigma": 1,
+      "epsilon": -1,
+      "n": 2078,
+      "denominator_coordinate": -1
+    },
+    {
+      "u": 11,
+      "t": 0,
+      "p": 47,
+      "sigma": 1,
+      "epsilon": 1,
+      "n": 2080,
+      "denominator_coordinate": -1
+    },
+    {
+      "u": 11,
+      "t": 1,
+      "p": 89,
+      "sigma": -1,
+      "epsilon": -1,
+      "n": 7809,
+      "denominator_coordinate": 0
+    },
+    {
+      "u": 11,
+      "t": 1,
+      "p": 89,
+      "sigma": -1,
+      "epsilon": 1,
+      "n": 7811,
+      "denominator_coordinate": 0
+    },
+    {
+      "u": 11,
+      "t": 1,
+      "p": 89,
+      "sigma": 1,
+      "epsilon": -1,
+      "n": 7853,
+      "denominator_coordinate": 0
+    },
+    {
+      "u": 11,
+      "t": 1,
+      "p": 89,
+      "sigma": 1,
+      "epsilon": 1,
+      "n": 7855,
+      "denominator_coordinate": 0
+    },
+    {
+      "u": 11,
+      "t": 2,
+      "p": 179,
+      "sigma": -1,
+      "epsilon": -1,
+      "n": 31459,
+      "denominator_coordinate": -1
+    },
+    {
+      "u": 11,
+      "t": 2,
+      "p": 179,
+      "sigma": -1,
+      "epsilon": 1,
+      "n": 31461,
+      "denominator_coordinate": -1
+    },
+    {
+      "u": 11,
+      "t": 2,
+      "p": 179,
+      "sigma": 1,
+      "epsilon": -1,
+      "n": 31547,
+      "denominator_coordinate": -1
+    },
+    {
+      "u": 11,
+      "t": 2,
+      "p": 179,
+      "sigma": 1,
+      "epsilon": 1,
+      "n": 31549,
+      "denominator_coordinate": -1
+    },
+    {
+      "u": 33,
+      "t": 0,
+      "p": 137,
+      "sigma": -1,
+      "epsilon": -1,
+      "n": 18050,
+      "denominator_coordinate": 1
+    },
+    {
+      "u": 33,
+      "t": 0,
+      "p": 137,
+      "sigma": -1,
+      "epsilon": 1,
+      "n": 18052,
+      "denominator_coordinate": 1
+    },
+    {
+      "u": 33,
+      "t": 0,
+      "p": 137,
+      "sigma": 1,
+      "epsilon": -1,
+      "n": 18116,
+      "denominator_coordinate": 1
+    },
+    {
+      "u": 33,
+      "t": 0,
+      "p": 137,
+      "sigma": 1,
+      "epsilon": 1,
+      "n": 18118,
+      "denominator_coordinate": 1
+    },
+    {
+      "u": 1155,
+      "t": 0,
+      "p": 4621,
+      "sigma": -1,
+      "epsilon": -1,
+      "n": 21347864,
+      "denominator_coordinate": 0
+    },
+    {
+      "u": 1155,
+      "t": 0,
+      "p": 4621,
+      "sigma": -1,
+      "epsilon": 1,
+      "n": 21347866,
+      "denominator_coordinate": 0
+    },
+    {
+      "u": 1155,
+      "t": 0,
+      "p": 4621,
+      "sigma": 1,
+      "epsilon": -1,
+      "n": 21350174,
+      "denominator_coordinate": 0
+    },
+    {
+      "u": 1155,
+      "t": 0,
+      "p": 4621,
+      "sigma": 1,
+      "epsilon": 1,
+      "n": 21350176,
+      "denominator_coordinate": 0
+    }
+  ]
+}

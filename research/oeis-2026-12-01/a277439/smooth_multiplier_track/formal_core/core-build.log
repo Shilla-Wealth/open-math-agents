@@ -1,0 +1,1 @@
+'ResearchCheckpoint.A277439.RoughMultiplier.no_source_path' depends on axioms: [propext, Classical.choice, Quot.sound]

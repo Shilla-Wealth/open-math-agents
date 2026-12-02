@@ -11,7 +11,7 @@ new relative to all prior research.
 
 | Target | Work completed | What remains |
 | --- | --- | --- |
-| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Nine individually Lean-verified modules**, plus reviewed prime-basis neighbor families and an exact seven-band cancellation classification; consecutive scan through 100,000,000 | Prove a global obstruction in the remaining small-prime-factor case |
+| [A277439](https://lefttosolve.com/p/oeis-a277439) | **Nine existing individually Lean-verified modules**, an additional standalone Lean-checked source-path theorem, reviewed finite-state ray formulas, complete multiplier classifications, and a fourth-power persistence theorem; earlier consecutive scan through 100,000,000 unchanged | Prove a global obstruction in the remaining small-prime-factor case |
 | [A398769](https://lefttosolve.com/p/oeis-a398769) | No counterexample through 23 decimal digits, also excluding 24 digits by parity; the 5/7-only branch checked through 10,000,000 digits | A bound valid for arbitrary digit length |
 | [A401001](https://lefttosolve.com/p/oeis-a401001) | Exhaustive scan through 100,000,000, plus 1,005,879 selected structured candidates up to 10^18; no counterexample | A structural obstruction or a counterexample outside the tested sets |
 
@@ -19,10 +19,52 @@ The structured A401001 search is not exhaustive through 10^18 and overlaps
 the ordinary scan. The 5/7-only A398769 bound does not apply to the mixed
 3/9 branch.
 
-## Latest A277439 continuation: sharper minimal support and failed proof bridges
+## Latest A277439 continuation
 
-This pass starts from `4d682d3015c7e42fa24f31bddf5eb239ef30a5ec` and
-preserves that complete checkpoint. **A277439 remains unsolved.** The
+The 2 December continuation begins at `4d682d3015` and preserves that
+checkpoint. Before saving, the concurrent checkpoint `600d8df008` was
+imported and preserved in full. The [current research state](a277439/RESEARCH_STATE.md)
+records the new results and precise remaining gap. The unrestricted theorem is
+still open; the original verification interval has not been extended.
+
+The [finite-state theorem](a277439/smooth_multiplier_track/README.md)
+expresses every fixed primitive kernel ray `C(ad,bd)` as a rational
+formal series with exactly `2a-1` states and prime variables below `2a`.
+It works for all positive multipliers and arbitrary reduced `0<b<a`.
+The non-extremal ray `C(4d,d)` now has a complete signed binomial formula,
+and its divisor sums have an exact all-parameter zero classification.
+This classifies the complete prime coordinate of
+`n=u*(4p+/-1)+/-1` for every odd `u>1`, `p>4u`.
+
+The [arbitrary-offset multiplier theorem](a277439/dyadic_multiplier_continuation/GENERAL_DYADIC_MULTIPLIERS.md)
+extends the earlier dyadic extremal-ray result and excludes
+`n=5*2^t*(8p+/-3)+/-1`, `p>40*2^t`, for every `t>=0`.
+The [fourth-power theorem](a277439/fourth_power_continuation/README.md)
+proves `v_ell(D(p^4))=-tau(h/2)<0` when
+`p^2+1=h*ell` and `p>=h(h+1)` with both p and ell prime.
+It supplies a general replacement witness for a new actual H2 example
+at which the previously proposed own-basis detector cancels.
+
+Two exact [failure certificates](a277439/prime_basis_h2_continuation/README.md)
+clarify the remaining work: fourth-power own-basis nonvanishing fails
+at `p=367`, and all own basis coordinates can vanish simultaneously
+at a certified prime-opposite H2 root. Both roots are excluded by
+independently verified ordinary prime coordinates. Neither is an
+original-conjecture counterexample. The written proofs have independent
+mathematical reviews and exact reproducible audits.
+
+The arithmetic [source-path exclusion](a277439/smooth_multiplier_track/formal_core/README.md)
+also compiled independently twice in Lean 4.33.1, with only the standard
+three axioms. This new standalone theorem is distinct from the unchanged
+nine canonical modules: its connection to the original imported kernel
+remains a written proof, because the full-import build did not complete.
+
+## Concurrent continuation retained: sharper minimal support and failed bridges
+
+The following developments arrived in `600d8df008` during this pass.
+
+That parallel pass started from `4d682d3015c7e42fa24f31bddf5eb239ef30a5ec`
+and preserved that complete checkpoint. **A277439 remains unsolved.** The
 nine checked Lean modules and the original consecutive verification
 interval are unchanged. The other two projects retain their earlier
 records; this continuation works only on A277439.
@@ -61,7 +103,8 @@ fails at n=1405 with height -10 and at n=243587 with height -912,
 the latter even having ordinary two-adic denominator coordinate zero.
 The [unrestricted fourth-power scalar](a277439/minimal_support_continuation/README.md)
 vanishes at p=269, including an actual semiprime opposite neighbor;
-that example is H1 and leaves the prime-opposite/H2 scalar question open.
+that example is H1. The p=367 certificate in the current continuation
+above additionally refutes the prime-opposite/H2 scalar detector.
 
 Finally, the [squareclass continuation](a277439/squareclass_descent_continuation/README.md)
 proves that the proper-divisor and neighbor operators still fail to

@@ -1,0 +1,138 @@
+{
+  "polynomial_coefficient_checks": 6560,
+  "general_multiplier_checks": 5580,
+  "complete_canonical_valuation_checks": 24,
+  "literal_fraction_checks": 8,
+  "rough_branch_checks": 7,
+  "family_examples": [
+    {
+      "n": 2344,
+      "t": 0,
+      "p": 59,
+      "sigma": -1,
+      "epsilon": -1,
+      "denominator_vp": 2
+    },
+    {
+      "n": 2346,
+      "t": 0,
+      "p": 59,
+      "sigma": -1,
+      "epsilon": 1,
+      "denominator_vp": 2
+    },
+    {
+      "n": 2374,
+      "t": 0,
+      "p": 59,
+      "sigma": 1,
+      "epsilon": -1,
+      "denominator_vp": 2
+    },
+    {
+      "n": 2376,
+      "t": 0,
+      "p": 59,
+      "sigma": 1,
+      "epsilon": 1,
+      "denominator_vp": 2
+    },
+    {
+      "n": 6609,
+      "t": 1,
+      "p": 83,
+      "sigma": -1,
+      "epsilon": -1,
+      "denominator_vp": 2
+    },
+    {
+      "n": 6611,
+      "t": 1,
+      "p": 83,
+      "sigma": -1,
+      "epsilon": 1,
+      "denominator_vp": -1
+    },
+    {
+      "n": 6669,
+      "t": 1,
+      "p": 83,
+      "sigma": 1,
+      "epsilon": -1,
+      "denominator_vp": -1
+    },
+    {
+      "n": 6671,
+      "t": 1,
+      "p": 83,
+      "sigma": 1,
+      "epsilon": 1,
+      "denominator_vp": 2
+    },
+    {
+      "n": 26019,
+      "t": 2,
+      "p": 163,
+      "sigma": -1,
+      "epsilon": -1,
+      "denominator_vp": 1
+    },
+    {
+      "n": 26021,
+      "t": 2,
+      "p": 163,
+      "sigma": -1,
+      "epsilon": 1,
+      "denominator_vp": 4
+    },
+    {
+      "n": 26139,
+      "t": 2,
+      "p": 163,
+      "sigma": 1,
+      "epsilon": -1,
+      "denominator_vp": 4
+    },
+    {
+      "n": 26141,
+      "t": 2,
+      "p": 163,
+      "sigma": 1,
+      "epsilon": 1,
+      "denominator_vp": 1
+    },
+    {
+      "n": 105799,
+      "t": 3,
+      "p": 331,
+      "sigma": -1,
+      "epsilon": -1,
+      "denominator_vp": 2
+    },
+    {
+      "n": 105801,
+      "t": 3,
+      "p": 331,
+      "sigma": -1,
+      "epsilon": 1,
+      "denominator_vp": -1
+    },
+    {
+      "n": 106039,
+      "t": 3,
+      "p": 331,
+      "sigma": 1,
+      "epsilon": -1,
+      "denominator_vp": -1
+    },
+    {
+      "n": 106041,
+      "t": 3,
+      "p": 331,
+      "sigma": 1,
+      "epsilon": 1,
+      "denominator_vp": 2
+    }
+  ],
+  "scope": "Fixed diagnostics; not a new consecutive interval or full proof"
+}

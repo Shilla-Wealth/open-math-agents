@@ -1,0 +1,27 @@
+{
+  "scope": "Independent exact scalar recomputation of p=367 only; no search",
+  "p": 367,
+  "powers": [
+    367,
+    134689,
+    49430863
+  ],
+  "basis_p": [
+    1,
+    2,
+    -3
+  ],
+  "ordinary_p": [
+    1,
+    2,
+    -4
+  ],
+  "ordinary_13469": [
+    0,
+    -2,
+    0
+  ],
+  "opposite_prime": 18141126719,
+  "opposite_primality": "Complete trial division through sqrt(N)",
+  "basis_states": 5500
+}

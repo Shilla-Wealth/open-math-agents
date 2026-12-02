@@ -1,0 +1,168 @@
+{
+  "scope": "Four fixed theorem cases and one failed-threshold case; exact Fraction/vector/scalar agreement.",
+  "theorem_cases": [
+    {
+      "p": 11,
+      "h": 2,
+      "ell": 61,
+      "theorem_hypotheses": true,
+      "term_valuations": [
+        0,
+        -1,
+        0
+      ],
+      "D_p4_valuation": -1,
+      "p4_minus_two_factorization": [
+        [
+          14639,
+          1
+        ]
+      ],
+      "p4_minus_two_is_prime": true,
+      "scalar_states": 73
+    },
+    {
+      "p": 113,
+      "h": 10,
+      "ell": 1277,
+      "theorem_hypotheses": true,
+      "term_valuations": [
+        0,
+        -2,
+        0
+      ],
+      "D_p4_valuation": -2,
+      "p4_minus_two_factorization": [
+        [
+          7129,
+          1
+        ],
+        [
+          22871,
+          1
+        ]
+      ],
+      "p4_minus_two_is_prime": false,
+      "scalar_states": 1268
+    },
+    {
+      "p": 367,
+      "h": 10,
+      "ell": 13469,
+      "theorem_hypotheses": true,
+      "term_valuations": [
+        0,
+        -2,
+        0
+      ],
+      "D_p4_valuation": -2,
+      "p4_minus_two_factorization": [
+        [
+          18141126719,
+          1
+        ]
+      ],
+      "p4_minus_two_is_prime": true,
+      "scalar_states": 4015
+    },
+    {
+      "p": 941,
+      "h": 26,
+      "ell": 34057,
+      "theorem_hypotheses": true,
+      "term_valuations": [
+        0,
+        -2,
+        0
+      ],
+      "D_p4_valuation": -2,
+      "p4_minus_two_factorization": [
+        [
+          4937,
+          1
+        ],
+        [
+          158816407,
+          1
+        ]
+      ],
+      "p4_minus_two_is_prime": false,
+      "scalar_states": 11520
+    }
+  ],
+  "boundary_failure": {
+    "p": 23,
+    "h": 10,
+    "ell": 53,
+    "theorem_hypotheses": false,
+    "term_valuations": [
+      0,
+      -2,
+      2
+    ],
+    "D_p4_valuation": 0,
+    "p4_minus_two_factorization": [
+      [
+        7,
+        2
+      ],
+      [
+        5711,
+        1
+      ]
+    ],
+    "p4_minus_two_is_prime": false,
+    "scalar_states": 189
+  },
+  "boundary_aliases": [
+    {
+      "source_power": 53,
+      "a": 226,
+      "b": 189,
+      "kernel": 0
+    },
+    {
+      "source_power": 53,
+      "a": 227,
+      "b": 136,
+      "kernel": 0
+    },
+    {
+      "source_power": 53,
+      "a": 228,
+      "b": 83,
+      "kernel": 1
+    },
+    {
+      "source_power": 53,
+      "a": 229,
+      "b": 30,
+      "kernel": 0
+    },
+    {
+      "source_power": 53,
+      "a": 230,
+      "b": -23,
+      "kernel": 0
+    },
+    {
+      "source_power": 53,
+      "a": 231,
+      "b": -76,
+      "kernel": 1
+    },
+    {
+      "source_power": 53,
+      "a": 232,
+      "b": -129,
+      "kernel": 0
+    },
+    {
+      "source_power": 53,
+      "a": 233,
+      "b": -182,
+      "kernel": 0
+    }
+  ],
+  "universal_proof": "README.md, square-source persistence theorem"
+}

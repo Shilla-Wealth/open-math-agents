@@ -1,0 +1,472 @@
+{
+  "scope": "All reduced b for a=3,5,6; all declared states and multipliers 1..128; exact coefficient identities and two-way quotient bijection, no global theorem inferred from testing",
+  "rows": [
+    {
+      "a": 3,
+      "b": 1,
+      "multiplier_max": 128,
+      "states": 5,
+      "coefficient_identities": 640,
+      "original_quotient_pairs": 211,
+      "ineligible_inputs_checked": 340,
+      "initial_ray_nonzero": [
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          8,
+          -2
+        ],
+        [
+          10,
+          -1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          64,
+          -2
+        ],
+        [
+          80,
+          -4
+        ],
+        [
+          100,
+          -1
+        ],
+        [
+          128,
+          1
+        ]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "multiplier_max": 128,
+      "states": 5,
+      "coefficient_identities": 640,
+      "original_quotient_pairs": 211,
+      "ineligible_inputs_checked": 340,
+      "initial_ray_nonzero": [
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          32,
+          -1
+        ],
+        [
+          40,
+          -2
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          128,
+          1
+        ]
+      ]
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "multiplier_max": 128,
+      "states": 9,
+      "coefficient_identities": 1152,
+      "original_quotient_pairs": 261,
+      "ineligible_inputs_checked": 818,
+      "initial_ray_nonzero": [
+        [
+          1,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          14,
+          -1
+        ],
+        [
+          16,
+          -3
+        ],
+        [
+          21,
+          -1
+        ],
+        [
+          36,
+          3
+        ],
+        [
+          54,
+          2
+        ],
+        [
+          56,
+          2
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          81,
+          -1
+        ],
+        [
+          84,
+          3
+        ],
+        [
+          96,
+          -1
+        ]
+      ]
+    },
+    {
+      "a": 5,
+      "b": 2,
+      "multiplier_max": 128,
+      "states": 9,
+      "coefficient_identities": 1152,
+      "original_quotient_pairs": 261,
+      "ineligible_inputs_checked": 818,
+      "initial_ray_nonzero": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          -2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          27,
+          1
+        ],
+        [
+          28,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          42,
+          2
+        ],
+        [
+          48,
+          -1
+        ],
+        [
+          63,
+          1
+        ],
+        [
+          72,
+          -3
+        ],
+        [
+          108,
+          -1
+        ],
+        [
+          112,
+          -3
+        ],
+        [
+          128,
+          -2
+        ]
+      ]
+    },
+    {
+      "a": 5,
+      "b": 3,
+      "multiplier_max": 128,
+      "states": 9,
+      "coefficient_identities": 1152,
+      "original_quotient_pairs": 261,
+      "ineligible_inputs_checked": 818,
+      "initial_ray_nonzero": [
+        [
+          2,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          28,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          42,
+          1
+        ],
+        [
+          108,
+          1
+        ],
+        [
+          112,
+          -1
+        ]
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "multiplier_max": 128,
+      "states": 9,
+      "coefficient_identities": 1152,
+      "original_quotient_pairs": 261,
+      "ineligible_inputs_checked": 818,
+      "initial_ray_nonzero": [
+        [
+          4,
+          -1
+        ],
+        [
+          24,
+          -1
+        ],
+        [
+          36,
+          -1
+        ],
+        [
+          56,
+          -1
+        ],
+        [
+          64,
+          -1
+        ],
+        [
+          84,
+          -1
+        ]
+      ]
+    },
+    {
+      "a": 6,
+      "b": 1,
+      "multiplier_max": 128,
+      "states": 11,
+      "coefficient_identities": 1408,
+      "original_quotient_pairs": 627,
+      "ineligible_inputs_checked": 894,
+      "initial_ray_nonzero": [
+        [
+          1,
+          -2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          8,
+          -3
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          10,
+          -3
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          27,
+          1
+        ],
+        [
+          28,
+          -1
+        ],
+        [
+          32,
+          2
+        ],
+        [
+          40,
+          2
+        ],
+        [
+          44,
+          -1
+        ],
+        [
+          50,
+          1
+        ],
+        [
+          56,
+          1
+        ],
+        [
+          64,
+          -3
+        ],
+        [
+          70,
+          1
+        ],
+        [
+          80,
+          -8
+        ],
+        [
+          81,
+          -1
+        ],
+        [
+          100,
+          -3
+        ],
+        [
+          110,
+          -1
+        ],
+        [
+          128,
+          1
+        ]
+      ]
+    },
+    {
+      "a": 6,
+      "b": 5,
+      "multiplier_max": 128,
+      "states": 11,
+      "coefficient_identities": 1408,
+      "original_quotient_pairs": 627,
+      "ineligible_inputs_checked": 894,
+      "initial_ray_nonzero": [
+        [
+          2,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          16,
+          -1
+        ],
+        [
+          20,
+          -1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          40,
+          2
+        ],
+        [
+          80,
+          -1
+        ],
+        [
+          128,
+          -1
+        ]
+      ]
+    }
+  ],
+  "total_coefficient_identities": 8704,
+  "total_quotient_pairs": 2720,
+  "kernel_states": 2792
+}

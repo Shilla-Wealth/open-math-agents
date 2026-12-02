@@ -1,0 +1,14 @@
+{
+  "transition_checks": 1771,
+  "general_transition_checks": 14035,
+  "rational_initial": "(x3**2 + x3*x5 - x5 - x7 - 1)/((x3 + 1)*(x3 + x5 + 1))",
+  "rational_identity": true,
+  "rational_branch_identities": true,
+  "non_dyadic_rational_initial": "(x2**2 - 1)/(x2**2 - x2*x5 + x2 + 1)",
+  "non_dyadic_rational_identity": true,
+  "coefficient_checks": 120,
+  "parity_and_h_zero_checks": 289,
+  "odd_multiplier_cancellation_checks": 447,
+  "finite_path_injection_checks": 36,
+  "scope": "Exact fixed diagnostics and symbolic identity; not a Lean proof or interval extension"
+}

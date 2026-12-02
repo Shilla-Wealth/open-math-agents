@@ -4,16 +4,153 @@ Updated 2 December 2026. **The original conjecture remains unsolved.**
 The objective is its exact canonical Lean statement, or a checked
 counterexample. None of the partial results below constitutes completion.
 
-## Latest continuation: sharp size restriction and independently closed routes
+## Current continuation: finite-state ray formulas and complete failure audits
 
-This pass starts from the complete remote checkpoint
-`4d682d3015c7e42fa24f31bddf5eb239ef30a5ec`. It preserves all of its
+This continuation starts from remote checkpoint
+`4d682d3015c7e42fa24f31bddf5eb239ef30a5ec` and preserves all its files.
+Before saving, concurrent checkpoint
+`600d8df008dbd82acd365361c4c3414b18ab04fe` was imported and retained
+in full; its developments are recorded in the next section. This pass
+adds reviewed general proofs, exact closed formulas, and independent
+certificates. It does not extend the original consecutive verification
+range. The original nine Lean modules are byte-for-byte unchanged.
+
+The new [standalone source-path theorem](smooth_multiplier_track/formal_core/README.md)
+was compiled twice independently with Lean 4.33.1. Its theorem dependencies
+are exactly `propext`, `Classical.choice`, and `Quot.sound`. It formally
+checks the complete arithmetic path exclusion below. The connection to
+the original imported `E`/`globalKernel` remains a written argument;
+the linked build timed out while loading imports. The finite-state and
+family theorems are independently reviewed written proofs, not newly
+formalized canonical theorems.
+
+### Every primitive rational ray has a finite exact state system
+
+The [new source-path theorem](smooth_multiplier_track/README.md) proves
+that if b is nonzero and a prime q>=2a divides d, **no source path** exists
+from the kernel state (ad,bd). Hence C(ad,bd)=0, and all individual
+first-edge branch sums vanish too. Divisor sums of this ray depend only
+on the prime-power part of the multiplier supported on primes below 2a.
+
+For every fixed reduced pair 0<b<a, a>=2, the same note constructs
+exactly 2a-1 states and proves that
+
+    sum_(d>=1) C(ad,bd) X(d)
+
+is a rational formal series in the primes below 2a. The transition
+proof uses r=gcd(y,k), v=k/r and the primitive-state coprimality filter;
+it works for arbitrary a and all positive multipliers. Its constant
+transitions strictly increase the state divisor, so the formal matrix
+inverse exists. Two independent mathematical reviews accept the
+general construction. This is not a finiteness proof for all original
+inputs: a and the small-prime exponents are still unbounded.
+
+The first non-extremal dyadic ray is completely solved. Writing
+x=X(3), y=X(5), z=X(7), its series is
+
+    sum C(4d,d)X(d)=(x-1)/(1+x)-z/((1+x)(1+x+y)).
+
+Thus its nonzero odd multipliers are precisely 1, powers of three,
+and 7*3^i*5^j, with explicit signed binomial coefficients. The full
+divisor sum H(u)=sum_(d|u)C(4d,d) is zero exactly when
+v_3(u)=v_5(u)=1 and 7 divides u. The exact odd-multiplier root
+coordinate H(u)-C(4u,u) is zero precisely for u=21 or 63, or for
+v_3(u)=v_5(u)=1, 7|u, u!=105. This classifies the **complete**
+p-coordinate at n=u*(4p+sigma)+epsilon when u>1 is odd and p>4u.
+The proof of the zero classification includes a lattice-path injection;
+it does not extrapolate from a bounded table.
+
+The [general boundary-transfer theorem](smooth_multiplier_track/GENERAL_BOUNDARY_TRANSFER.md)
+also expresses C(ad,bd+/-1) through this finite system and a divisor
+sum. Once a multiplier has a prime factor at least 2a, its coordinate
+depends only on its part supported on smaller primes; the values and
+exponents of all larger prime factors, and the sign of the offset one,
+become irrelevant. The non-dyadic case a=3,b=1 gives a new complete
+three-class formula: for d=2^t*3^alpha*w with w>1 supported on primes
+at least 7, n=d*(3p+/-1)+/-1 and p>6d have denominator coordinate
+-1,+1,0 according as t is 0,1,2 modulo 3. The first two classes are
+excluded; the zero class makes no assertion about other coordinates.
+
+### Arbitrary dyadic offsets and a family with every multiplier parity
+
+The [general multiplier theorem](dyadic_multiplier_continuation/GENERAL_DYADIC_MULTIPLIERS.md)
+extends the earlier extremal-ray formula to every odd offset b inside
+a=2^s. It retains both branch sums G_-,G_+, the central boundary J,
+and every power of two in the multiplier. It proves, in particular,
+
+    n=5*2^t*(8p+3*sigma)+epsilon,  p>40*2^t,
+
+has c(n)!=n for every t>=0 and all four signs. Its exact denominator
+p-coordinate is 2 at t=0, is 2 or -1 for odd t, and is 1 or 4 for
+positive even t. This imposes no opposite-neighbor primality assumption.
+The source-path theorem further permits arbitrary factors supported on
+primes at least 17 in the even-t subfamily. The saved earlier extremal
+ray theorem has now received an independent mathematical review.
+
+### A fourth-power persistence theorem and a genuine H2 failed shortcut
+
+The [fourth-power continuation](fourth_power_continuation/README.md) proves
+
+    p^2+1=h*ell, p and ell odd primes, p>=h(h+1)
+       implies v_ell(D(p^4))=-tau(h/2)<0.
+
+It isolates the square and cubic source coefficients and proves there
+is no cubic source path. If p^4-2 is prime, the theorem excludes the
+actual H2 root p^4-1. The size bound is essential to the stated argument:
+at p=23,h=10,ell=53 the named coefficient vanishes but other aliases
+restore the cubic coordinate and the full branch coordinate cancels.
+
+The previously open proposed lemma B_p(D(p^4))!=0 is **false even with
+a prime opposite neighbor in H2**. At p=367, its three rows are
+(1,2,-3), while 367^4-2 is prime. This is not an original counterexample:
+the ordinary 367-coordinate is -1, and the new persistence theorem
+also supplies v_13469(D(367^4))=-2. A separate earlier p=269 failure
+is correctly classified as H1. Exact rational reconstruction, independent
+source arithmetic, and primality certificates verify both examples.
+
+### All own prime-basis coordinates can vanish in prime-opposite H2
+
+The [auxiliary-prime theorem](prime_basis_h2_continuation/README.md)
+proves B_p(D(p*q^2))=0 whenever odd primes r,p,q satisfy q<p and
+q^2=2*r*p-1. It retains all contracted positive edges and prime stops.
+At the certified parameters r=89,q=103651,p=60356909, the actual root
+
+    n=648446250537745110
+
+has lower neighbor p*q^2, upper neighbor prime, and lies in H2. Both
+own prime-basis columns are zero, with rows (0,1,-2,1) and (1,0,2,-3).
+The opposite prime's basis coordinate is zero as well. This defeats
+the prime-opposite H2 repair of the generic own-basis shortcut.
+
+It does not defeat a detector combining ordinary and basis coordinates:
+the ordinary q-coordinate is -2. The independently certified external
+prime R=446860998197 also gives v_R(S(n))=-2. Complete recursive Lucas
+certificates and a separate canonical source-weight calculation verify
+the example. It is not an A277439 counterexample.
+
+### Remaining obligation
+
+The canonical unrestricted theorem and the global H2 simultaneous
+noncancellation problem remain open. These results give exact formulas
+for more complete families and rule out two precise false shortcuts;
+they do not guarantee a suitable nonzero coordinate at an arbitrary
+actual neighboring-divisor support. The general squareclass-span and
+equality-dependent-descent questions remain undecided.
+
+## Concurrent continuation retained: sharp size restriction and closed routes
+
+This section preserves the parallel development recorded in `600d8df008`.
+Its H2 fourth-power detector question is superseded by the p=367
+certificate above; its original-family and global gaps remain open.
+
+That parallel pass started from the complete remote checkpoint
+`4d682d3015c7e42fa24f31bddf5eb239ef30a5ec`. It preserved all of its
 research files, including two ray-track files missing from the old
-manifest, and repairs that manifest's stale state-file digest. The
-nine Lean modules are byte-for-byte unchanged. The new results are
-reviewed written arguments and exact targeted certificates; no tenth
-Lean module, enlarged original-conjecture interval, or full proof is
-claimed.
+manifest, and repaired that manifest's stale state-file digest. It left
+the nine Lean modules unchanged and added reviewed written arguments
+and exact targeted certificates, without a new Lean module, enlarged
+original-conjecture interval, or full proof. The separate checked
+arithmetic core added in the present pass is described above.
 
 ### Sharp prime-basis bound for the remaining two-child family
 
@@ -166,6 +303,12 @@ the full special weights or preserve the actual neighboring-divisor
 structure under a genuine unit hypothesis.
 
 ## Prior 2 December continuation: all multipliers on a dyadic extremal ray
+
+**Historical checkpoints retained.** The sections from here onward record
+the state at earlier checkpoints. Their then-open proposed lemmas and
+review/build availability are superseded where the two continuations
+above supply a proof, refutation, or subsequent review.
+
 
 A new written all-parameter theorem in
 [dyadic_ray_multiplier_track/README.md](dyadic_ray_multiplier_track/README.md)

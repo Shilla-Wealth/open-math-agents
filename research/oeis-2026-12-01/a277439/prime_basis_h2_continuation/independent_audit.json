@@ -1,0 +1,89 @@
+{
+  "primality_audit": {
+    "verified_prime_roots": [
+      89,
+      103651,
+      60356909,
+      446860998197,
+      648446250537745111
+    ],
+    "certificate_nodes": 29,
+    "method": "complete recursive Lucas criterion; integer modular powers and gcd only"
+  },
+  "p": 60356909,
+  "q": 103651,
+  "auxiliary": 89,
+  "root_n": 648446250537745110,
+  "lower_neighbor": 648446250537745109,
+  "upper_neighbor": 648446250537745111,
+  "children": [
+    103651,
+    60356909,
+    10743529801,
+    6256053974759
+  ],
+  "trial_bound": 2501210,
+  "basis": [
+    {
+      "target": 60356909,
+      "terms": [
+        0,
+        1,
+        -2,
+        1
+      ],
+      "sum": 0,
+      "value_states": 57662,
+      "prime_weight_states": 2318
+    },
+    {
+      "target": 103651,
+      "terms": [
+        1,
+        0,
+        2,
+        -3
+      ],
+      "sum": 0,
+      "value_states": 424155,
+      "prime_weight_states": 32888
+    }
+  ],
+  "ordinary_own": [
+    {
+      "target": 60356909,
+      "terms": [
+        0,
+        1,
+        -2,
+        1
+      ],
+      "sum": 0
+    },
+    {
+      "target": 103651,
+      "terms": [
+        1,
+        0,
+        2,
+        -5
+      ],
+      "sum": -2
+    }
+  ],
+  "external": {
+    "prime": 446860998197,
+    "terms": [
+      0,
+      0,
+      0,
+      -2
+    ],
+    "sum": -2,
+    "root_remainder": 103652,
+    "value_states": 401
+  },
+  "factorization_count": 616730,
+  "elapsed_seconds": 11.967748641967773,
+  "status": "Both own basis coordinates vanish at an actual H2 prime-opposite root; an external ordinary valuation is -2, so S(n) is not 1."
+}

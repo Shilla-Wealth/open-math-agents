@@ -1,0 +1,22 @@
+{
+  "checked_utc": "2026-12-02T00:45:19.090161+00:00",
+  "lean_version": "4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "source": "RoughMultiplierCore.lean",
+  "source_sha256": "0a70cab7f19ef2f89ad568fec00e0f8f86af3144ff41619a4404a555f5e8b793",
+  "independent_build_exit_code": 0,
+  "compiler_output_identical_to_core_build_log": true,
+  "theorem": "ResearchCheckpoint.A277439.RoughMultiplier.no_source_path",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Standalone signed quotient-path arithmetic theorem; canonical E/globalKernel bridge is not formally certified.",
+  "canonical_import_attempt": {
+    "exit_code": 124,
+    "timeout_seconds": 300,
+    "successful_build": false
+  }
+}
