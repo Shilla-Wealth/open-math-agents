@@ -1,5 +1,12 @@
 # The fourth-power branch in the contracted prime basis
 
+**2 December update:** the unrestricted scalar in equation (1) below
+vanishes at p=269. It also vanishes at an actual H1 root with a
+semiprime opposite neighbor. See the independently reviewed
+[exact audit](../minimal_support_continuation/README.md). This does
+not refute the original conjecture or the prime-opposite/H2 restriction;
+the path and source-exclusion lemmas in this historical note remain valid.
+
 1 December 2026. **No new nonvanishing theorem or counterexample is
 claimed.** This bounded follow-up examines precisely the remaining
 `p^4` branch in

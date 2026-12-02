@@ -1,10 +1,171 @@
 # A277439 research state
 
-Updated 1 December 2026. **The original conjecture remains unsolved.**
+Updated 2 December 2026. **The original conjecture remains unsolved.**
 The objective is its exact canonical Lean statement, or a checked
 counterexample. None of the partial results below constitutes completion.
 
-## 2 December continuation: all multipliers on a dyadic extremal ray
+## Latest continuation: sharp size restriction and independently closed routes
+
+This pass starts from the complete remote checkpoint
+`4d682d3015c7e42fa24f31bddf5eb239ef30a5ec`. It preserves all of its
+research files, including two ray-track files missing from the old
+manifest, and repairs that manifest's stale state-file digest. The
+nine Lean modules are byte-for-byte unchanged. The new results are
+reviewed written arguments and exact targeted certificates; no tenth
+Lean module, enlarged original-conjecture interval, or full proof is
+claimed.
+
+### Sharp prime-basis bound for the remaining two-child family
+
+For odd primes q<p, the new theorem proves
+
+    q^2 < 10p-1  implies  B_p(D(p*q^2)) >= 1.
+
+Here B_p is the coordinate at c(p) in the integral basis 2,c(r).
+The proper children of p*q^2 give the exact reduction
+`B_p(D(p*q^2))=2+b_p(q^2)`. Below 5p, every positive b_p column has
+coefficient one and belongs to an explicitly classified short list.
+Divisibility, the condition p>q, and square residues modulo 8 and 3
+leave at most one positive selected child of q^2-1,q^2+1. Hence
+`b_p(q^2)>=-1`. Prime-index columns stop at their basis values, and
+the proof retains the resulting exceptional columns at 4p+/-2.
+
+For a prime or semiprime opposite neighbor, all its selected indices
+are primes different from p. Its B_p coordinate is zero, so the
+positive branch coordinate excludes an original equality. This
+consequence does not require H2. The previously proved family
+`q^2=10p-1` has branch coordinate zero, so the strict threshold
+cannot be included in this scalar theorem.
+
+For a **hypothetical even H2 unit with exactly two composite children**,
+the opposite neighbor must now be prime. To see the new arithmetic
+restriction, an H2 semiprime opposite could only be a lower prime
+square r^2. It cannot differ by two from p^4. In the remaining form
+`p*q^2=r^2+2` with q<p, reduction modulo 3 forces q=3; H2 then
+forces p<9, while reduction modulo 8 forces p=3 modulo 8. Neither
+p=5 nor p=7 is possible. Thus there is no such H2 semiprime
+configuration even before a unit assumption.
+
+The current surviving two-composite-child forms are therefore:
+
+    p^4, opposite a prime;
+    p*q^2, q<p<=(q^2+1)/10, opposite a prime.
+
+Both remain open in general. The qualification about remaining unit
+supports is essential: the actual H2 root 362 has neighbors 19^2 and
+3*11^2, but is already excluded by the repeated-largest-prime basis
+theorem. See `minimal_support_continuation/README.md`,
+`ray_independent_continuation/SHARP_SUPPORT_REVIEW.md`, and
+`ray_independent_continuation/MINIMAL_SEMIPRIME_REVIEW.md` for the full
+band table, exact boundary audits, and scope of this reduction.
+
+### A companion prime repairs a complete ray-coordinate cancellation
+
+The all-multiplier dyadic-ray theorem from the preceding checkpoint
+has now passed an independent mathematical review, including its
+central exception, adjacent aliases, and the half-slope bound p>2L.
+An eligible alias can have coefficient zero; the review clarifies
+that distinction without changing the theorem.
+
+For odd L>1, prime p>2L, d=2p+sigma, and n=Ld+epsilon, a zero
+p-coordinate forces 3|L and L>3. If q=3p+2sigma is prime, the
+actual child 3d and multiplier L/3 give `v_q(S(n))=-1`, excluding
+a unit. The same conclusion holds for any available prime at an
+odd step of the companion chain while its remaining multiplier
+exceeds one. This is a complete-coordinate theorem, not an
+isolated central coefficient.
+
+The necessary prime is not universally available. A fixed covering
+system modulo 5,13,7,73 makes all odd companions composite whenever
+sigma=1 and p=22216 modulo 33215. Exact recursive Lucas certificates
+place this failure inside H2 at
+
+    n=1162727533848268,
+    p=9845446441, L=3^10,
+    n-1=3^20*31^2*347,
+    n+1=1162727533848269 prime.
+
+Its complete p-coordinate is zero and the final available odd
+companion belongs to the actual maximal child. Nevertheless
+`ell=2981352650893` is prime and has `v_ell(S(n))=-4`, so this
+example is not an original counterexample. The covering proof is
+infinite in its chain parameter; the one H2 instance is certified
+without expanding its full rational denominator. See
+`ray_independent_continuation/README.md` and its exact verifier.
+
+### Odd-H2 residual-height positivity is false
+
+The residual height T with T(2)=1 and T(c(p))=0 for odd primes was
+previously known to have a negative odd-root value only in H1.
+The new exact H2 witnesses are
+
+    n=1405:    (T(D(n-1)),T(D(n+1)))=(27,-37), T(S)=-10;
+    n=243587:  (T(D(n-1)),T(D(n+1)))=(-910,-2), T(S)=-912.
+
+The latter has ordinary `v_2(S)=0` and `v_3(S)=1307`. The H2
+positive control n=99 also has zero two-coordinate. Therefore
+neither strict fixed sign works even on the odd H2 inputs left
+after the two-adic coordinate cancels. Three exact implementations
+(scalar recurrence, canonical prime-column elimination, and literal
+rational reconstruction) agree, with separate mathematical review.
+The witnesses reuse the frozen hard-input data and the already
+available 5001-domain. No new original-conjecture interval is claimed.
+
+The weaker assertion `T(S(n))!=0` for every odd H2 root is still
+unproved; do not replace the disproved sign claim with it as a lemma.
+The previously saved H2 embeddings of bad local terms have now also
+been evaluated at exactly their declared roots and have positive
+total heights. They do not rescue the sign assertion. See
+`odd_height_h2_continuation/README.md` and its independent review.
+
+### The unrestricted fourth-power basis detector can vanish
+
+At p=269, the exact prime-basis coefficients of c(p),c(p^2),c(p^3)
+are 1,2,-3, so `B_p(D(p^4))=0`. This also gives zero full B_p
+coordinate at the actual root
+
+    n=5236114320,
+    n-1=71*73748089,
+    n+1=269^4.
+
+The semiprime opposite contributes zero in this basis. This root is
+H1, with the ordinary large-prime witness 73748089, so it does not
+settle the prime-opposite or H2-restricted detector. The branch's
+ordinary p-coordinate is -4 and its residual height is -32173;
+the zero basis coordinate is not a unit. Independent ordinary-vector
+elimination agrees with two exact basis implementations. See
+`minimal_support_continuation/README.md`.
+
+### An exact smaller-index identity without a unit descent
+
+Over squareclasses, the source compression `(I+P)a` is supported
+only on squares and prime times squares, with its complete exponent
+restriction stated in `squareclass_descent_continuation/README.md`.
+It yields the well-founded recurrence `u=h+(P+LP+PLP)u`.
+
+For every odd prime p, at n=p^2+1 the p-coordinate of
+`(PL+LP)a(n)` is one, but all three classes [n-1],[n],[n+1] have
+zero p-coordinate. Thus passing to their quotient does not make
+P and L commute. This includes actual H2 roots 10 and 26.
+
+Retaining all integer multiplicities gives the exact rational
+identity `S(n)*K_n=J_n`. Here J_n is an explicit integer supported
+on the prime factors of n-1,n+1, and K_n uses only canonical terms
+with index at most floor((n+3)/4). A hypothetical unit must therefore
+satisfy K_n=J_n. The weights in K_n do not generally form any
+original neighboring-divisor support: the H2 root 28 has transformed
+parity support {3,4,5}, which belongs to no root. At 26 a smaller
+actual support appears, but it is H1 and has a nontrivial source
+correction. Neither example is a unit.
+
+The coordinating review accepts these identities and counterexamples
+to the proposed bridge. The full H2 squareclass-span assertion remains
+unproved. Its targeted reuse of 28 already saved two-coordinate-zero
+H2 inputs supplies finite evidence only. A new argument must control
+the full special weights or preserve the actual neighboring-divisor
+structure under a genuine unit hypothesis.
+
+## Prior 2 December continuation: all multipliers on a dyadic extremal ray
 
 A new written all-parameter theorem in
 [dyadic_ray_multiplier_track/README.md](dyadic_ray_multiplier_track/README.md)
@@ -26,9 +187,11 @@ multipliers and no prime-opposite-neighbor hypothesis. Its targeted
 audit checks 400 ray coefficients, 2000 closed-form parameter cases,
 and 226 root checks (some overlap) using separate exact scalar and
 literal Fraction implementations. The original finite verification
-interval is not extended. No independent mathematical reviewer or
-prepared Lean installation was available, so this is a written proof
-with algorithmically independent checks, not a new Lean-certified module.
+interval is not extended. That pass had no independent mathematical
+reviewer or prepared Lean installation, so it delivered a written proof
+with algorithmically independent checks. The latest continuation above
+adds a separate mathematical review; it remains outside the nine
+Lean-certified modules.
 
 The global H2 cancellation gap remains unresolved. The formula can be
 zero, and arbitrary roots need not have the required ray representation.
@@ -96,9 +259,10 @@ most two possible original roots. See `unit_constraint_track/README.md`.
 The new basis families exclude every even non-twin unit support with at
 most one composite child. If there are exactly two composite children,
 the only remaining forms are one branch `p^4` or `p*q^2` with `q<p`,
-opposite a prime or semiprime. Neither remaining form is excluded in
-general. This is a necessary structural reduction, not a descent to a
-smaller original unit root.
+opposite a prime or semiprime. The latest continuation above removes
+the semiprime-opposite possibility inside H2 and excludes q^2<10p-1.
+Neither surviving prime-opposite form is excluded in general. This is
+a necessary structural reduction, not a descent to a smaller unit root.
 
 The focused `prime_fourth_basis_track/` follow-up proves that no
 contracted path from a proper divisor of `p^3+/-1` can reach a terminal
@@ -107,7 +271,8 @@ p-valuation one. Its exact endpoint restrictions still permit signed
 interior paths and prime stops. The remaining scalar equation is
 `B_p(D(p^3-1))+B_p(D(p^3+1))=4+B_p(c(p^2))`; it has not been ruled out.
 Eight predeclared parameters supplied no zero, and the test set was not
-enlarged. This does not exclude the p^4 branch.
+enlarged. The latest continuation above refutes the unrestricted scalar
+at p=269, without excluding or refuting the H2 prime-opposite branch.
 
 ### The seven-band exception is completely classified
 
@@ -143,10 +308,11 @@ The unrestricted odd-root residual sign fails at `n=3^9=19683`:
 H1, not H2. The local rules fail too: `T(c(2170))=-3` and
 `T(c(165)c(330))=-13`. Both local patterns embed into actual odd H2
 parents using even L in the existing cubic construction. The full
-parent products were not evaluated. Five explicitly motivated H2
-square-family tests remain positive, so H2-only full-pair positivity
-is still unproved and is not refuted by these examples. The exact
-unresolved paired inequality is in `odd_root_pair_track/README.md`.
+parent products were not evaluated in that pass. The latest continuation
+above evaluates the two declared embeddings and independently refutes
+H2-only full-pair positivity at 1405 and 243587. The former inequality
+in `odd_root_pair_track/README.md` must no longer be used as a candidate
+lemma; its new failure certificates are in `odd_height_h2_continuation/`.
 
 Changing to the prime basis does not restore unrestricted simultaneous
 own-prime survival. At the saved branch

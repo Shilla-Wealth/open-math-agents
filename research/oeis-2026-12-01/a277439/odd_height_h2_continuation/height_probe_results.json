@@ -1,0 +1,238 @@
+{
+  "status": "Targeted exact scalar computations; no uniform conclusion.",
+  "declared_roots": [
+    19683,
+    142444169,
+    326760027859,
+    7625597484987
+  ],
+  "complete": true,
+  "factorization_method": "Complete elementary prime sieve and trial factorization.",
+  "prime_sieve_bound": 2761448,
+  "cases": [
+    {
+      "n": 19683,
+      "neighbor_factors": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            757,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            37,
+            1
+          ]
+        ]
+      ],
+      "H2": false,
+      "T_D_pair": [
+        -234,
+        233
+      ],
+      "T_S": -1,
+      "factor_states": 326,
+      "term_states": 197,
+      "prime_weight_states": 25,
+      "elapsed_seconds": 0.0032681190059520304
+    },
+    {
+      "n": 142444169,
+      "neighbor_factors": [
+        [
+          [
+            2,
+            3
+          ],
+          [
+            41,
+            1
+          ],
+          [
+            659,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            73,
+            2
+          ]
+        ]
+      ],
+      "H2": true,
+      "T_D_pair": [
+        169298,
+        -150769
+      ],
+      "T_S": 18529,
+      "factor_states": 11734,
+      "term_states": 6917,
+      "prime_weight_states": 468,
+      "elapsed_seconds": 0.09130385300522903
+    },
+    {
+      "n": 326760027859,
+      "neighbor_factors": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            263,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            31,
+            1
+          ],
+          [
+            8677,
+            2
+          ]
+        ]
+      ],
+      "H2": true,
+      "T_D_pair": [
+        -13220357,
+        20155033
+      ],
+      "T_S": 6934676,
+      "factor_states": 235286,
+      "term_states": 138563,
+      "prime_weight_states": 7028,
+      "elapsed_seconds": 2.7534129730047425
+    },
+    {
+      "n": 7625597484987,
+      "neighbor_factors": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            109,
+            1
+          ],
+          [
+            433,
+            1
+          ],
+          [
+            757,
+            1
+          ],
+          [
+            8209,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            37,
+            1
+          ],
+          [
+            19441,
+            1
+          ],
+          [
+            19927,
+            1
+          ]
+        ]
+      ],
+      "H2": true,
+      "T_D_pair": [
+        -48297163,
+        132470748
+      ],
+      "T_S": 84173585,
+      "factor_states": 874875,
+      "term_states": 514568,
+      "prime_weight_states": 22932,
+      "elapsed_seconds": 14.581101367999509
+    }
+  ]
+}

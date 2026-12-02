@@ -1,0 +1,283 @@
+{
+  "status": "Independent ray boundary checks and companion-prime theorem audits pass.",
+  "unrestricted_conjecture": "open",
+  "scope": "Declared boundary cases, six literal root checks, a fixed covering-system proof, and one short exact H2 certificate. No interval scan.",
+  "boundary_cases": [
+    {
+      "s": 1,
+      "L": 1,
+      "sigma": 1,
+      "epsilon": -1,
+      "F": -1
+    },
+    {
+      "s": 1,
+      "L": 1,
+      "sigma": 1,
+      "epsilon": 1,
+      "F": 0
+    },
+    {
+      "s": 1,
+      "L": 2,
+      "sigma": 1,
+      "epsilon": -1,
+      "F": 1
+    },
+    {
+      "s": 1,
+      "L": 2,
+      "sigma": 1,
+      "epsilon": 1,
+      "F": -1
+    },
+    {
+      "s": 1,
+      "L": 4,
+      "sigma": 1,
+      "epsilon": -1,
+      "F": -2
+    },
+    {
+      "s": 1,
+      "L": 4,
+      "sigma": 1,
+      "epsilon": 1,
+      "F": 0
+    },
+    {
+      "s": 2,
+      "L": 2,
+      "sigma": 1,
+      "epsilon": -1,
+      "F": 0
+    },
+    {
+      "s": 2,
+      "L": 2,
+      "sigma": 1,
+      "epsilon": 1,
+      "F": 1
+    },
+    {
+      "s": 2,
+      "L": 4,
+      "sigma": 1,
+      "epsilon": -1,
+      "F": 1
+    },
+    {
+      "s": 2,
+      "L": 4,
+      "sigma": 1,
+      "epsilon": 1,
+      "F": 0
+    },
+    {
+      "s": 1,
+      "L": 9,
+      "sigma": 1,
+      "epsilon": 1,
+      "F": 0
+    },
+    {
+      "s": 1,
+      "L": 15,
+      "sigma": 1,
+      "epsilon": -1,
+      "F": 0
+    },
+    {
+      "s": 1,
+      "L": 27,
+      "sigma": -1,
+      "epsilon": 1,
+      "F": -1
+    },
+    {
+      "s": 3,
+      "L": 30,
+      "sigma": 1,
+      "epsilon": -1,
+      "F": 0
+    }
+  ],
+  "eligible_but_zero_adjacent_alias": {
+    "n": 23,
+    "p": 5,
+    "rows": [
+      [
+        4,
+        3,
+        1
+      ],
+      [
+        5,
+        -2,
+        0
+      ]
+    ]
+  },
+  "companion_repairs": [
+    {
+      "n": 350,
+      "p": 19,
+      "L": 9,
+      "sigma": 1,
+      "epsilon": -1,
+      "step": 1,
+      "companion_prime": 59,
+      "S_p": 0,
+      "S_companion": -1
+    },
+    {
+      "n": 352,
+      "p": 19,
+      "L": 9,
+      "sigma": 1,
+      "epsilon": 1,
+      "step": 1,
+      "companion_prime": 59,
+      "S_p": 0,
+      "S_companion": -1
+    },
+    {
+      "n": 1574,
+      "p": 53,
+      "L": 15,
+      "sigma": -1,
+      "epsilon": -1,
+      "step": 1,
+      "companion_prime": 157,
+      "S_p": 0,
+      "S_companion": -1
+    },
+    {
+      "n": 1576,
+      "p": 53,
+      "L": 15,
+      "sigma": -1,
+      "epsilon": 1,
+      "step": 1,
+      "companion_prime": 157,
+      "S_p": 0,
+      "S_companion": -1
+    },
+    {
+      "n": 31022,
+      "p": 191,
+      "L": 81,
+      "sigma": 1,
+      "epsilon": -1,
+      "step": 3,
+      "companion_prime": 5171,
+      "S_p": 0,
+      "S_companion": -1
+    },
+    {
+      "n": 31024,
+      "p": 191,
+      "L": 81,
+      "sigma": 1,
+      "epsilon": 1,
+      "step": 3,
+      "companion_prime": 5171,
+      "S_p": 0,
+      "S_companion": -1
+    }
+  ],
+  "covering_system": [
+    [
+      5,
+      2,
+      0
+    ],
+    [
+      13,
+      3,
+      1
+    ],
+    [
+      7,
+      3,
+      2
+    ],
+    [
+      73,
+      6,
+      3
+    ]
+  ],
+  "p_residue": 22216,
+  "p_modulus": 33215,
+  "h2_all_companions_composite": {
+    "n": 1162727533848268,
+    "p": 9845446441,
+    "L": 59049,
+    "d": 19690892883,
+    "composite_neighbor_factors": [
+      [
+        3,
+        20
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        347,
+        1
+      ]
+    ],
+    "prime_opposite": 1162727533848269,
+    "complete_p_aliases": [
+      [
+        118098,
+        59050,
+        0
+      ]
+    ],
+    "witness_prime": 2981352650893,
+    "complete_witness_aliases": [
+      [
+        390,
+        -2,
+        4
+      ]
+    ],
+    "S_witness_valuation": -4,
+    "actual_odd_chain": [
+      {
+        "step": 1,
+        "half_index": 29536339325,
+        "proper_factor": 5
+      },
+      {
+        "step": 3,
+        "half_index": 265827053921,
+        "proper_factor": 13
+      },
+      {
+        "step": 5,
+        "half_index": 2392443485285,
+        "proper_factor": 5
+      },
+      {
+        "step": 7,
+        "half_index": 21531991367561,
+        "proper_factor": 73
+      },
+      {
+        "step": 9,
+        "half_index": 193787922308045,
+        "proper_factor": 5
+      }
+    ]
+  },
+  "lucas_targets_verified": [
+    9845446441,
+    1162727533848269,
+    2981352650893
+  ],
+  "all_assertions_passed": true
+}

@@ -1,0 +1,197 @@
+{
+  "status": "The H2-only positive-sign candidate fails; no unrestricted nonvanishing claim follows.",
+  "frozen_source_file": "v2_zero_non_twins.csv",
+  "selected_odd_H2_S2_zero_count": 13,
+  "selected_cases": [
+    {
+      "n": 99,
+      "T_D_pair": [
+        -1,
+        7
+      ],
+      "T_S": 6,
+      "saved_S3": -1
+    },
+    {
+      "n": 2443,
+      "T_D_pair": [
+        -150,
+        195
+      ],
+      "T_S": 45,
+      "saved_S3": 71
+    },
+    {
+      "n": 55419,
+      "T_D_pair": [
+        377,
+        -158
+      ],
+      "T_S": 219,
+      "saved_S3": -444
+    },
+    {
+      "n": 243587,
+      "T_D_pair": [
+        -910,
+        -2
+      ],
+      "T_S": -912,
+      "saved_S3": 1307
+    },
+    {
+      "n": 493043,
+      "T_D_pair": [
+        -3585,
+        3587
+      ],
+      "T_S": 2,
+      "saved_S3": 594
+    },
+    {
+      "n": 609723,
+      "T_D_pair": [
+        -674,
+        321
+      ],
+      "T_S": -353,
+      "saved_S3": -252
+    },
+    {
+      "n": 637059,
+      "T_D_pair": [
+        -1282,
+        3963
+      ],
+      "T_S": 2681,
+      "saved_S3": -2848
+    },
+    {
+      "n": 657501,
+      "T_D_pair": [
+        2327,
+        -3875
+      ],
+      "T_S": -1548,
+      "saved_S3": -1852
+    },
+    {
+      "n": 731837,
+      "T_D_pair": [
+        -423,
+        -3135
+      ],
+      "T_S": -3558,
+      "saved_S3": 95
+    },
+    {
+      "n": 4862669,
+      "T_D_pair": [
+        14463,
+        -9906
+      ],
+      "T_S": 4557,
+      "saved_S3": 1583
+    },
+    {
+      "n": 6749229,
+      "T_D_pair": [
+        20411,
+        -8943
+      ],
+      "T_S": 11468,
+      "saved_S3": -6959
+    },
+    {
+      "n": 9174653,
+      "T_D_pair": [
+        30387,
+        -23867
+      ],
+      "T_S": 6520,
+      "saved_S3": 5406
+    },
+    {
+      "n": 9920691,
+      "T_D_pair": [
+        -6643,
+        3742
+      ],
+      "T_S": -2901,
+      "saved_S3": -3599
+    }
+  ],
+  "bounded_diagnostic": {
+    "root_upper_bound": 5001,
+    "odd_H2_count": 256,
+    "negative_cases": [
+      {
+        "n": 1405,
+        "T_D_pair": [
+          27,
+          -37
+        ],
+        "T_S": -10
+      },
+      {
+        "n": 1701,
+        "T_D_pair": [
+          8,
+          -44
+        ],
+        "T_S": -36
+      },
+      {
+        "n": 2107,
+        "T_D_pair": [
+          -97,
+          77
+        ],
+        "T_S": -20
+      },
+      {
+        "n": 2737,
+        "T_D_pair": [
+          185,
+          -192
+        ],
+        "T_S": -7
+      },
+      {
+        "n": 2915,
+        "T_D_pair": [
+          35,
+          -76
+        ],
+        "T_S": -41
+      },
+      {
+        "n": 3181,
+        "T_D_pair": [
+          23,
+          -76
+        ],
+        "T_S": -53
+      },
+      {
+        "n": 4419,
+        "T_D_pair": [
+          -239,
+          226
+        ],
+        "T_S": -13
+      },
+      {
+        "n": 4957,
+        "T_D_pair": [
+          203,
+          -207
+        ],
+        "T_S": -4
+      }
+    ],
+    "zero_cases": []
+  },
+  "scope": "Thirteen already-saved hard inputs plus the existing5001-domain diagnostic. No larger prefix was searched.",
+  "all_assertions_passed": true
+}

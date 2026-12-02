@@ -1,0 +1,52 @@
+{
+  "status": "Independent review confirms both odd-H2 residual-height failures.",
+  "root_verifier_sha256": "d3a612f30ab254ea357c4c1a078e7bf5cbe706a43f00c16a4bd9120f122ed175",
+  "root_audit_sha256": "ca2d8e3dd048adeae870558f6d538c3180408481a9153e7f057b6c47022e26f2",
+  "cases": [
+    {
+      "n": 99,
+      "H2": true,
+      "T_D_pair": [
+        -1,
+        7
+      ],
+      "T_S": 6,
+      "ordinary_S2": 0,
+      "ordinary_S3": -1,
+      "independent_scalar_height_matches": true,
+      "independent_fraction_matches": true,
+      "both_saved_coordinate_reconstructions_match": true
+    },
+    {
+      "n": 1405,
+      "H2": true,
+      "T_D_pair": [
+        27,
+        -37
+      ],
+      "T_S": -10,
+      "ordinary_S2": -47,
+      "ordinary_S3": 47,
+      "independent_scalar_height_matches": true,
+      "independent_fraction_matches": true,
+      "both_saved_coordinate_reconstructions_match": true
+    },
+    {
+      "n": 243587,
+      "H2": true,
+      "T_D_pair": [
+        -910,
+        -2
+      ],
+      "T_S": -912,
+      "ordinary_S2": 0,
+      "ordinary_S3": 1307,
+      "independent_scalar_height_matches": true,
+      "independent_fraction_matches": true,
+      "both_saved_coordinate_reconstructions_match": true
+    }
+  ],
+  "height_states": 546,
+  "literal_states": 595,
+  "all_assertions_passed": true
+}

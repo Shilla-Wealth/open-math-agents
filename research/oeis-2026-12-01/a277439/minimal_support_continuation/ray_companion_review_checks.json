@@ -1,0 +1,242 @@
+{
+  "status": "Companion parity proof, infinite covering, and fixed H2 certificate accepted.",
+  "lucas_nontrivial_certificates": [
+    {
+      "n": 10477,
+      "base": 2,
+      "factorization_reconstructed": true,
+      "lucas_gcds": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "n": 30313,
+      "base": 5,
+      "factorization_reconstructed": true,
+      "lucas_gcds": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "n": 42727,
+      "base": 3,
+      "factorization_reconstructed": true,
+      "lucas_gcds": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "n": 188633,
+      "base": 3,
+      "factorization_reconstructed": true,
+      "lucas_gcds": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "n": 135061229,
+      "base": 2,
+      "factorization_reconstructed": true,
+      "lucas_gcds": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "n": 3226572133,
+      "base": 6,
+      "factorization_reconstructed": true,
+      "lucas_gcds": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "n": 9845446441,
+      "base": 7,
+      "factorization_reconstructed": true,
+      "lucas_gcds": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "n": 2981352650893,
+      "base": 5,
+      "factorization_reconstructed": true,
+      "lucas_gcds": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "n": 1162727533848269,
+      "base": 2,
+      "factorization_reconstructed": true,
+      "lucas_gcds": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "trial_division_leaves": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    17,
+    19,
+    29,
+    31,
+    41,
+    71,
+    73,
+    97,
+    179,
+    191,
+    421,
+    7121
+  ],
+  "certified_targets": [
+    9845446441,
+    1162727533848269,
+    2981352650893
+  ],
+  "crt_modulus": 33215,
+  "crt_residue": 22216,
+  "cover_period": 6,
+  "covering": [
+    {
+      "prime": 5,
+      "period": 2,
+      "class": 0,
+      "p_residue": 1
+    },
+    {
+      "prime": 13,
+      "period": 3,
+      "class": 1,
+      "p_residue": 12
+    },
+    {
+      "prime": 7,
+      "period": 3,
+      "class": 2,
+      "p_residue": 5
+    },
+    {
+      "prime": 73,
+      "period": 6,
+      "class": 3,
+      "p_residue": 24
+    }
+  ],
+  "h2_root": 1162727533848268,
+  "prime_opposite": 1162727533848269,
+  "lower_factorization": [
+    [
+      3,
+      20
+    ],
+    [
+      31,
+      2
+    ],
+    [
+      347,
+      1
+    ]
+  ],
+  "complete_source_rows": [
+    {
+      "prime": 9845446441,
+      "complete_first_source_rows": [
+        [
+          118098,
+          59050,
+          0
+        ]
+      ],
+      "c_valuation": 0
+    },
+    {
+      "prime": 2981352650893,
+      "complete_first_source_rows": [
+        [
+          390,
+          -2,
+          4
+        ]
+      ],
+      "c_valuation": 4
+    }
+  ],
+  "forward_polynomial_sizes": {
+    "118098": 98435,
+    "390": 239
+  },
+  "available_odd_step_companions": [
+    {
+      "j": 1,
+      "companion": 29536339325,
+      "proper_factor": 5,
+      "selected_child": 59072678649,
+      "cofactor": 19683
+    },
+    {
+      "j": 3,
+      "companion": 265827053921,
+      "proper_factor": 13,
+      "selected_child": 531654107841,
+      "cofactor": 2187
+    },
+    {
+      "j": 5,
+      "companion": 2392443485285,
+      "proper_factor": 5,
+      "selected_child": 4784886970569,
+      "cofactor": 243
+    },
+    {
+      "j": 7,
+      "companion": 21531991367561,
+      "proper_factor": 73,
+      "selected_child": 43063982735121,
+      "cofactor": 27
+    },
+    {
+      "j": 9,
+      "companion": 193787922308045,
+      "proper_factor": 5,
+      "selected_child": 387575844616089,
+      "cofactor": 3
+    }
+  ],
+  "full_S_ell_valuation": -4,
+  "all_checks_passed": true,
+  "scope": "Fixed-example certificate review; no conjecture interval or prime search."
+}

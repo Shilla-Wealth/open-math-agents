@@ -1,5 +1,12 @@
 # Odd original roots and the paired dyadic height
 
+**2 December update:** the H2-only positive-height inequality left open
+in this historical note is now disproved, at n=1405 and n=243587. The
+latter also has zero ordinary two-adic coordinate. See the independently
+reviewed [failure certificates](../odd_height_h2_continuation/README.md).
+The two large H2 embeddings below have now been evaluated and have
+positive heights; they do not rescue the universal sign assertion.
+
 1 December 2026. **The original theorem remains unproved.** This track
 tests whether the two even neighboring divisor products at an odd root
 admit a useful height inequality. It records an independently verified

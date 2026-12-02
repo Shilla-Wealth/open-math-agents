@@ -1,4 +1,4 @@
-# OEIS research checkpoint — 1 December 2026
+# OEIS research checkpoint — 2 December 2026
 
 This branch records an ongoing research attempt on A277439, A398769 and
 A401001. **None of the three unrestricted conjectures has been solved by
@@ -19,7 +19,59 @@ The structured A401001 search is not exhaustive through 10^18 and overlaps
 the ordinary scan. The 5/7-only A398769 bound does not apply to the mixed
 3/9 branch.
 
-## Latest A277439 continuation
+## Latest A277439 continuation: sharper minimal support and failed proof bridges
+
+This pass starts from `4d682d3015c7e42fa24f31bddf5eb239ef30a5ec` and
+preserves that complete checkpoint. **A277439 remains unsolved.** The
+nine checked Lean modules and the original consecutive verification
+interval are unchanged. The other two projects retain their earlier
+records; this continuation works only on A277439.
+
+The new [prime-basis size theorem](a277439/minimal_support_continuation/README.md)
+proves, for odd primes q<p,
+
+    q^2 < 10p-1  implies  B_p(D(p*q^2)) >= 1.
+
+It excludes the corresponding original root whenever its opposite
+neighbor is prime or semiprime. The argument classifies every positive
+prime-basis column below 5p, retains prime-index stops, and shows that
+the two neighboring divisor lists of q^2 can select at most one positive
+column. The threshold is sharp for this scalar criterion: the previously
+proved family q^2=10p-1 has coordinate zero.
+
+Together with a new elementary congruence argument, the remaining
+**even H2 unit candidate with exactly two composite children** must have
+a **prime** opposite neighbor and either a p^4 branch, or a p*q^2
+branch with q<p<=(q^2+1)/10. Every semiprime-opposite possibility in
+that H2 support class is arithmetically impossible. This tightens a
+necessary structural condition; it does not eliminate all such roots.
+
+The [independently reviewed ray theorem](a277439/ray_independent_continuation/RAY_REVIEW.md)
+now also yields a [companion-prime repair](a277439/ray_independent_continuation/README.md).
+In its odd-multiplier zero classes, any available prime at an odd step
+of the threefold companion chain gives a full denominator valuation
+of -1. A fixed covering system, however, makes every odd companion
+composite at an actual certified H2 root. Another prime detects that
+example, so the covering system limits this proof route without
+refuting the original conjecture.
+
+Two formerly open sufficient lemmas are now disproved by exact,
+independently reviewed arithmetic. [Odd-H2 height positivity](a277439/odd_height_h2_continuation/README.md)
+fails at n=1405 with height -10 and at n=243587 with height -912,
+the latter even having ordinary two-adic denominator coordinate zero.
+The [unrestricted fourth-power scalar](a277439/minimal_support_continuation/README.md)
+vanishes at p=269, including an actual semiprime opposite neighbor;
+that example is H1 and leaves the prime-opposite/H2 scalar question open.
+
+Finally, the [squareclass continuation](a277439/squareclass_descent_continuation/README.md)
+proves that the proper-divisor and neighbor operators still fail to
+commute modulo the three root source classes. It gives an exact
+smaller-index identity S(n)*K_n=J_n, but its transformed support need
+not be the divisor pair of any original root. The full H2 noncancellation
+problem remains the priority. Detailed review scopes and reproducible
+checks are linked from the [current research state](a277439/RESEARCH_STATE.md).
+
+## Prior A277439 continuation: prime-basis families and seven bands
 
 This pass began at checkpoint `2a695d6f` and preserves the parallel
 checkpoint `a226a7a2` received before saving. It adds reviewed written
@@ -44,8 +96,9 @@ uses the composite children to recover their owning neighboring divisor
 ideals and the unique required prime completion. Together with the new
 families, it rules out a non-twin even unit support with at most one
 composite child. With exactly two, only a `p^4` branch or a `p*q^2` branch
-with q<p remains, opposite a prime or semiprime. These forms remain open
-in general.
+with q<p remains, opposite a prime or semiprime. The latest continuation
+above tightens this historical reduction inside H2 and adds a sharp
+size exclusion; the surviving prime-opposite forms remain open.
 
 The [seven-band theorem](a277439/odd_root_pair_track/band_extension_review.md)
 classifies all coordinate cancellation under `p>=11`, `M<7p`, and
@@ -58,7 +111,8 @@ unit.
 
 The continuation also certifies failures that prevent overstating these
 results. The unrestricted odd-root residual sign reverses at `3^9`;
-that example is H1 and does not settle H2-only positivity. Both own
+that example is H1. The latest continuation above separately refutes
+H2-only positivity. Both own
 prime-basis coordinates vanish at the saved branch `373649*1933^2`, so
 changing basis does not prove unrestricted own-prime detection. Finally,
 `c(3)c(5)c(7)c(15)=(15/32)^2` refutes generic nonsquareness for odd
